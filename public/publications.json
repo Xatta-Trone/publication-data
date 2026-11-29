@@ -1154,7 +1154,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 139,
+    "citations_openalex": 140,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1223,7 +1223,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 24.3422,
+    "fwci": 24.4213,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1242,7 +1242,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 124,
+      "2026": 125,
       "2025": 15
     },
     "preprint_links": [
@@ -1377,7 +1377,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4415319677",
-    "fwci": 1.1536,
+    "fwci": 1.1401,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "bicycle accidents",
@@ -1512,7 +1512,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414166955",
-    "fwci": 1.1536,
+    "fwci": 1.1401,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -1550,7 +1550,7 @@
     "date_issue": "2026-01-31",
     "date_created": "2025-06-06",
     "my_position": 3,
-    "citations_openalex": 391,
+    "citations_openalex": 392,
     "citations_crossref": 195,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3743128",
@@ -1589,7 +1589,7 @@
     "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4411095744",
-    "fwci": 67.1424,
+    "fwci": 67.0063,
     "primary_topic": "Neural Networks and Applications",
     "keywords": [
       "Kolmogorov-Arnold networks",
@@ -1603,7 +1603,7 @@
       "parameter efficiency"
     ],
     "citations_by_year": {
-      "2026": 259,
+      "2026": 260,
       "2025": 128,
       "2024": 4
     },
@@ -1628,7 +1628,7 @@
     "date_issue": "2025-07",
     "date_created": "2025-04-18",
     "my_position": 1,
-    "citations_openalex": 21,
+    "citations_openalex": 22,
     "citations_crossref": 20,
     "is_open_access": false,
     "oa_url": null,
@@ -1662,7 +1662,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4409574640",
-    "fwci": 8.0755,
+    "fwci": 8.3607,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "crash risk factors",
@@ -1679,7 +1679,7 @@
       "class imbalance"
     ],
     "citations_by_year": {
-      "2026": 16,
+      "2026": 17,
       "2025": 5
     },
     "preprint_links": [],

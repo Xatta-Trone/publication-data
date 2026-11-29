@@ -1,0 +1,283 @@
+{
+  "issn": "1326-0200",
+  "title": "Australian and New Zealand Journal of Public Health",
+  "publisher": "Elsevier",
+  "issns": [
+    "1326-0200",
+    "1753-6405"
+  ],
+  "source": "crossref",
+  "record": {
+    "last-status-check-time": 1791247731702,
+    "counts": {
+      "current-dois": 458,
+      "backfile-dois": 4364,
+      "total-dois": 4822
+    },
+    "breakdowns": {
+      "dois-by-issued-year": [
+        [
+          2026,
+          296
+        ],
+        [
+          1998,
+          204
+        ],
+        [
+          2007,
+          181
+        ],
+        [
+          2010,
+          178
+        ],
+        [
+          2008,
+          176
+        ],
+        [
+          2012,
+          174
+        ],
+        [
+          2001,
+          170
+        ],
+        [
+          2011,
+          169
+        ],
+        [
+          1997,
+          168
+        ],
+        [
+          2000,
+          167
+        ],
+        [
+          2016,
+          164
+        ],
+        [
+          1996,
+          159
+        ],
+        [
+          2014,
+          157
+        ],
+        [
+          1977,
+          155
+        ],
+        [
+          2004,
+          154
+        ],
+        [
+          1999,
+          153
+        ],
+        [
+          2022,
+          150
+        ],
+        [
+          2013,
+          148
+        ],
+        [
+          2002,
+          148
+        ],
+        [
+          2015,
+          143
+        ],
+        [
+          2009,
+          142
+        ],
+        [
+          2017,
+          140
+        ],
+        [
+          2006,
+          137
+        ],
+        [
+          2018,
+          132
+        ],
+        [
+          2003,
+          130
+        ],
+        [
+          2005,
+          127
+        ],
+        [
+          2021,
+          124
+        ],
+        [
+          2020,
+          109
+        ],
+        [
+          2019,
+          105
+        ],
+        [
+          2023,
+          100
+        ],
+        [
+          2024,
+          86
+        ],
+        [
+          2025,
+          76
+        ]
+      ]
+    },
+    "publisher": "Elsevier",
+    "coverage": {
+      "affiliations-current": 0.0,
+      "affiliation-ror-ids-backfile": 0.0,
+      "similarity-checking-current": 0.0,
+      "descriptions-current": 0.0,
+      "ror-ids-current": 0.0,
+      "funders-backfile": 0.05659945004582951,
+      "licenses-backfile": 0.9825847846012832,
+      "funders-current": 0.259825327510917,
+      "affiliations-backfile": 0.000229147571035747,
+      "resource-links-backfile": 0.9825847846012832,
+      "orcids-backfile": 0.01420714940421632,
+      "funder-ror-ids-current": 0.0,
+      "update-policies-current": 1.0,
+      "ror-ids-backfile": 0.0,
+      "orcids-current": 0.4432314410480349,
+      "similarity-checking-backfile": 0.9232355637030247,
+      "references-backfile": 0.8787809349220898,
+      "descriptions-backfile": 0.0,
+      "award-numbers-backfile": 0.02864344637946838,
+      "update-policies-backfile": 0.9028414298808433,
+      "licenses-current": 1.0,
+      "award-numbers-current": 0.1397379912663755,
+      "abstracts-backfile": 0.0,
+      "resource-links-current": 1.0,
+      "affiliation-ror-ids-current": 0.0,
+      "funder-ror-ids-backfile": 0.0,
+      "abstracts-current": 0.0,
+      "references-current": 0.4716157205240175
+    },
+    "title": "Australian and New Zealand Journal of Public Health",
+    "subjects": [],
+    "coverage-type": {
+      "all": {
+        "last-status-check-time": 1791247731702,
+        "affiliations": 0.0002073398299813394,
+        "abstracts": 0.0,
+        "orcids": 0.05494505494505495,
+        "affiliation-ror-ids": 0.0,
+        "licenses": 0.9840348330914369,
+        "references": 0.839933651254406,
+        "funders": 0.07588637777317023,
+        "similarity-checking": 0.8353721749948165,
+        "funder-ror-ids": 0.0,
+        "award-numbers": 0.03918722786647315,
+        "ror-ids": 0.0,
+        "update-policies": 0.9118805722579307,
+        "resource-links": 0.9840348330914369,
+        "descriptions": 0.0
+      },
+      "backfile": {
+        "last-status-check-time": 1791247731702,
+        "affiliations": 0.000229147571035747,
+        "abstracts": 0.0,
+        "orcids": 0.01420714940421632,
+        "affiliation-ror-ids": 0.0,
+        "licenses": 0.9825847846012832,
+        "references": 0.8787809349220898,
+        "funders": 0.05659945004582951,
+        "similarity-checking": 0.9232355637030247,
+        "funder-ror-ids": 0.0,
+        "award-numbers": 0.02864344637946838,
+        "ror-ids": 0.0,
+        "update-policies": 0.9028414298808433,
+        "resource-links": 0.9825847846012832,
+        "descriptions": 0.0
+      },
+      "current": {
+        "last-status-check-time": 1791247731702,
+        "affiliations": 0.0,
+        "abstracts": 0.0,
+        "orcids": 0.4432314410480349,
+        "affiliation-ror-ids": 0.0,
+        "licenses": 1.0,
+        "references": 0.4716157205240175,
+        "funders": 0.259825327510917,
+        "similarity-checking": 0.0,
+        "funder-ror-ids": 0.0,
+        "award-numbers": 0.1397379912663755,
+        "ror-ids": 0.0,
+        "update-policies": 1.0,
+        "resource-links": 1.0,
+        "descriptions": 0.0
+      }
+    },
+    "flags": {
+      "deposits-abstracts-current": false,
+      "deposits-orcids-current": true,
+      "deposits-affiliation-ror-ids-current": false,
+      "deposits": true,
+      "deposits-affiliations-backfile": true,
+      "deposits-update-policies-backfile": true,
+      "deposits-similarity-checking-backfile": true,
+      "deposits-award-numbers-current": true,
+      "deposits-resource-links-current": true,
+      "deposits-ror-ids-current": false,
+      "deposits-articles": true,
+      "deposits-affiliations-current": false,
+      "deposits-affiliation-ror-ids-backfile": false,
+      "deposits-funders-current": true,
+      "deposits-references-backfile": true,
+      "deposits-funder-ror-ids-current": false,
+      "deposits-ror-ids-backfile": false,
+      "deposits-abstracts-backfile": false,
+      "deposits-licenses-backfile": true,
+      "deposits-award-numbers-backfile": true,
+      "deposits-descriptions-current": false,
+      "deposits-references-current": true,
+      "deposits-resource-links-backfile": true,
+      "deposits-descriptions-backfile": false,
+      "deposits-orcids-backfile": true,
+      "deposits-funders-backfile": true,
+      "deposits-funder-ror-ids-backfile": false,
+      "deposits-update-policies-current": true,
+      "deposits-similarity-checking-current": false,
+      "deposits-licenses-current": true
+    },
+    "ISSN": [
+      "1326-0200",
+      "1753-6405"
+    ],
+    "issn-type": [
+      {
+        "type": "print",
+        "value": "1326-0200"
+      },
+      {
+        "type": "electronic",
+        "value": "1753-6405"
+      }
+    ]
+  },
+  "fetched_at": "2026-11-29T15:42:08+00:00"
+}

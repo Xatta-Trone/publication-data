@@ -1,9 +1,9 @@
 {
-  "total": 43,
-  "unique_journals": 16,
+  "total": 44,
+  "unique_journals": 17,
   "by_year": {
     "2025": 11,
-    "2026": 32
+    "2026": 33
   },
   "by_journal": [
     {
@@ -107,6 +107,17 @@
       }
     },
     {
+      "journal": "Australian and New Zealand Journal of Public Health",
+      "issns": [
+        "1326-0200"
+      ],
+      "publisher": "Elsevier",
+      "reviews": 1,
+      "by_year": {
+        "2026": 1
+      }
+    },
+    {
       "journal": "Computer Science Review",
       "issns": [
         "1574-0137"
@@ -185,6 +196,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Australian and New Zealand Journal of Public Health",
+      "issn": "1326-0200",
+      "publisher": "Elsevier",
+      "date": "2026-11-28",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Journal of Public Transportation",
       "issn": "1077-291X",
@@ -517,6 +538,56 @@
     },
     {
       "journal": "Transportation Research Record Journal of the Transportation Research Board",
+      "issn": "2169-4052",
+      "publisher": "SAGE Publications",
+      "date": "2025",
+      "year": 2025,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
+    },
+    {
+      "journal": "Transportation Research Record Journal of the Transportation Research Board",
+      "issn": "2169-4052",
+      "publisher": "SAGE Publications",
+      "date": "2025",
+      "year": 2025,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
+    },
+    {
+      "journal": "Transportation Research Record Journal of the Transportation Research Board",
+      "issn": "2169-4052",
+      "publisher": "SAGE Publications",
+      "date": "2025",
+      "year": 2025,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
+    },
+    {
+      "journal": "Transportation Research Record Journal of the Transportation Research Board",
+      "issn": "2169-4052",
+      "publisher": "SAGE Publications",
+      "date": "2025",
+      "year": 2025,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
+    },
+    {
+      "journal": "Transportation Research Record Journal of the Transportation Research Board",
+      "issn": "2169-4052",
+      "publisher": "SAGE Publications",
+      "date": "2025",
+      "year": 2025,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
+    },
+    {
+      "journal": "Transportation Research Record Journal of the Transportation Research Board",
       "issn": "0361-1981",
       "publisher": "SAGE Publications",
       "date": "2025",
@@ -544,56 +615,6 @@
       "role": "reviewer",
       "type": "review",
       "verified_by": "SAGE Publishing"
-    },
-    {
-      "journal": "Transportation Research Record Journal of the Transportation Research Board",
-      "issn": "2169-4052",
-      "publisher": "SAGE Publications",
-      "date": "2025",
-      "year": 2025,
-      "role": "reviewer",
-      "type": "review",
-      "verified_by": "Web of Science Researcher Profiles"
-    },
-    {
-      "journal": "Transportation Research Record Journal of the Transportation Research Board",
-      "issn": "2169-4052",
-      "publisher": "SAGE Publications",
-      "date": "2025",
-      "year": 2025,
-      "role": "reviewer",
-      "type": "review",
-      "verified_by": "Web of Science Researcher Profiles"
-    },
-    {
-      "journal": "Transportation Research Record Journal of the Transportation Research Board",
-      "issn": "2169-4052",
-      "publisher": "SAGE Publications",
-      "date": "2025",
-      "year": 2025,
-      "role": "reviewer",
-      "type": "review",
-      "verified_by": "Web of Science Researcher Profiles"
-    },
-    {
-      "journal": "Transportation Research Record Journal of the Transportation Research Board",
-      "issn": "2169-4052",
-      "publisher": "SAGE Publications",
-      "date": "2025",
-      "year": 2025,
-      "role": "reviewer",
-      "type": "review",
-      "verified_by": "Web of Science Researcher Profiles"
-    },
-    {
-      "journal": "Transportation Research Record Journal of the Transportation Research Board",
-      "issn": "2169-4052",
-      "publisher": "SAGE Publications",
-      "date": "2025",
-      "year": 2025,
-      "role": "reviewer",
-      "type": "review",
-      "verified_by": "Web of Science Researcher Profiles"
     },
     {
       "journal": "Journal of Transportation Safety & Security",

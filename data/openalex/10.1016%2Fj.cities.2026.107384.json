@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107384",
-  "fetched_at": "2026-11-28T15:41:39+00:00",
+  "fetched_at": "2026-11-29T15:42:08+00:00",
   "work": {
     "id": "https://openalex.org/W7167729637",
     "doi": "https://doi.org/10.1016/j.cities.2026.107384",
@@ -696,27 +696,27 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/11",
         "score": 0.8787999749183655,
-        "display_name": "Sustainable cities and communities"
+        "display_name": "Sustainable cities and communities",
+        "id": "https://metadata.un.org/sdg/11"
       },
       {
-        "id": "https://metadata.un.org/sdg/3",
         "score": 0.8048999905586243,
-        "display_name": "Good health and well-being"
+        "display_name": "Good health and well-being",
+        "id": "https://metadata.un.org/sdg/3"
       },
       {
-        "id": "https://metadata.un.org/sdg/9",
         "score": 0.5378999710083008,
-        "display_name": "Industry, innovation and infrastructure"
+        "display_name": "Industry, innovation and infrastructure",
+        "id": "https://metadata.un.org/sdg/9"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 48,

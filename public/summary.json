@@ -50,7 +50,7 @@
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 642,
+      "total": 645,
       "h_index": 6,
       "i10_index": 5
     },
@@ -328,22 +328,23 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 43,
-    "unique_journals": 16,
+    "total": 44,
+    "unique_journals": 17,
     "by_journal": {
       "Transportation Research Record Journal of the Transportation Research Board": 9,
       "Accident Analysis & Prevention": 8,
       "Traffic Injury Prevention": 4,
-      "Transportation Engineering": 4,
       "Transportation Research Interdisciplinary Perspectives": 4,
+      "Transportation Engineering": 4,
       "Transport Policy": 2,
       "Biosystems": 2,
       "Journal of Transportation Safety & Security": 2,
-      "Engineering Applications of Artificial Intelligence": 1,
-      "SN Social Sciences": 1,
       "Scientific Reports": 1,
-      "Results in Engineering": 1,
       "ACM Computing Surveys": 1,
+      "Results in Engineering": 1,
+      "SN Social Sciences": 1,
+      "Engineering Applications of Artificial Intelligence": 1,
+      "Australian and New Zealand Journal of Public Health": 1,
       "Computer Science Review": 1,
       "Journal of Public Transportation": 1,
       "Journal of Transport & Health": 1

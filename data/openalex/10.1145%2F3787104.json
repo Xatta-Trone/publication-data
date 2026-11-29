@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3787104",
-  "fetched_at": "2026-11-28T15:41:39+00:00",
+  "fetched_at": "2026-11-29T15:42:08+00:00",
   "work": {
     "id": "https://openalex.org/W7125584057",
     "doi": "https://doi.org/10.1145/3787104",
@@ -869,8 +869,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 117,

@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108382",
-  "fetched_at": "2026-11-28T15:41:39+00:00",
+  "fetched_at": "2026-11-29T15:42:08+00:00",
   "work": {
     "id": "https://openalex.org/W7117994958",
     "doi": "https://doi.org/10.1016/j.aap.2025.108382",
@@ -878,9 +878,9 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/3",
         "score": 0.9391000270843506,
-        "display_name": "Good health and well-being"
+        "display_name": "Good health and well-being",
+        "id": "https://metadata.un.org/sdg/3"
       }
     ],
     "study_designs": [],
@@ -893,8 +893,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 72,

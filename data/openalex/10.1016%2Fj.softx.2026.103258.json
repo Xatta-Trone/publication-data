@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-11-28T15:41:39+00:00",
+  "fetched_at": "2026-11-29T15:42:08+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -104,7 +104,48 @@
           "US"
         ],
         "is_corresponding": true,
-        "contributor_roles": [],
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/conceptualization",
+            "display_name": "Conceptualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/data-curation",
+            "display_name": "Data curation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/formal-analysis",
+            "display_name": "Formal analysis"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/methodology",
+            "display_name": "Methodology"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/resources",
+            "display_name": "Resources"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/software",
+            "display_name": "Software"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/validation",
+            "display_name": "Validation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/visualization",
+            "display_name": "Visualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-original-draft",
+            "display_name": "Writing – original draft"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing – review & editing"
+          }
+        ],
         "raw_author_name": "Md Monzurul Islam",
         "raw_affiliation_strings": [
           "Texas State University, San Marcos, TX, 78666, USA"
@@ -147,7 +188,24 @@
           "US"
         ],
         "is_corresponding": false,
-        "contributor_roles": [],
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/conceptualization",
+            "display_name": "Conceptualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/methodology",
+            "display_name": "Methodology"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-original-draft",
+            "display_name": "Writing – original draft"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing – review & editing"
+          }
+        ],
         "raw_author_name": "Shriyank Somvanshi",
         "raw_affiliation_strings": [
           "Texas State University, San Marcos, TX, 78666, USA"
@@ -190,7 +248,32 @@
           "US"
         ],
         "is_corresponding": false,
-        "contributor_roles": [],
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/conceptualization",
+            "display_name": "Conceptualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/funding-acquisition",
+            "display_name": "Funding acquisition"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/project-administration",
+            "display_name": "Project administration"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/supervision",
+            "display_name": "Supervision"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-original-draft",
+            "display_name": "Writing – original draft"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing – review & editing"
+          }
+        ],
         "raw_author_name": "Subasish Das",
         "raw_affiliation_strings": [
           "Texas State University, San Marcos, TX, 78666, USA"
@@ -657,8 +740,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7240040549.pdf",
@@ -1223,7 +1306,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7240040549",
     "counts_by_year": [],
-    "updated_date": "2026-11-28T09:27:14.034486",
+    "updated_date": "2026-11-29T10:15:13.290424",
     "created_date": "2026-11-27T00:00:00"
   }
 }
