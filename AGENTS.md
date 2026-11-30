@@ -167,7 +167,8 @@ the next run incremental on a fresh runner.
   citations_by_year, scholar_url, is_preprint, preprint_links[{url, source}],
   cover` (relative `covers/<key>.jpg` or `.svg`, or null; journals, proceedings, reports)
   (earlier versions known to OpenAlex), and `preprint_versions[...]` when a
-  preprint from our own list was linked to it.
+  preprint from our own list was linked to it. The viewer does not show these
+  preprint links for published items that have a DOI (the data keeps them).
 - `preprints.json`: same core fields plus `listed_on` (`orcid`/`scholar`),
   `kind`, `authors_text` (Scholar's shortened list when full authors unknown).
 - `peer_reviews.json`: `total, unique_journals, by_year, by_journal[{journal,
