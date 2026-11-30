@@ -34,12 +34,14 @@ from __future__ import annotations
 import html
 import io
 import json
+import os
 import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
+from dotenv import load_dotenv
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent  # repo root (scripts live in pipeline/)
@@ -53,21 +55,70 @@ PHOTO_MAX_AGE = timedelta(days=30)
 UA = "publication-data/1.0 (journal cover thumbnails; one request per journal, cached)"
 
 
-def journals() -> dict[str, dict]:
-    """ISSN -> {journal, issns, publisher, doi} for every journal article in the cache."""
+def cover_key(m: dict) -> str | None:
+    """File name (without .jpg) for the cover of a Crossref record's venue.
+
+    Journals: first Crossref ISSN. Proceedings / books: IEEE proceedings number
+    (ieee-<punumber>), National Academies Press book (nap-<id>), ACM proceedings
+    DOI (acm-<id>), otherwise ISBN (isbn-<digits>). Shared with summarize.py.
+    """
+    doi = (m.get("DOI") or "").lower()
+    if m.get("type") == "journal-article":
+        return (m.get("ISSN") or [""])[0].upper() or None
+    links = [l.get("URL") or "" for l in m.get("link") or []]
+    pub = next((x.group(1) for l in links if (x := re.search(r"ieee\.org/ielx?\d*/(\d+)/", l))), None)
+    if pub:
+        return f"ieee-{pub}"
+    if x := re.match(r"10\.17226/(\d+)", doi):
+        return f"nap-{x.group(1)}"
+    if x := re.match(r"10\.1145/(\d+)\.\d+", doi):
+        return f"acm-{x.group(1)}"
+    isbn = re.sub(r"\D", "", (m.get("ISBN") or [""])[0])
+    return f"isbn-{isbn}" if isbn else None
+
+
+def venues() -> dict[str, dict]:
+    """key -> {name, aliases, publisher, doi, links, kind} for every published venue
+    (Crossref cache) and every journal reviewed for (data/journals/)."""
     out: dict[str, dict] = {}
     for p in sorted(CROSSREF.glob("*.json")):
         if p.name.startswith("_"):
             continue
         m = json.loads(p.read_text(encoding="utf-8")).get("message") or {}
-        if m.get("type") != "journal-article" or not m.get("ISSN"):
+        key = cover_key(m)
+        if not key or m.get("type") in ("posted-content", "preprint"):
             continue
-        issn = m["ISSN"][0].upper()
-        out.setdefault(issn, {"journal": html.unescape((m.get("container-title") or [""])[0]) or None,
-                              "issns": [i.upper() for i in m["ISSN"]],
-                              "publisher": m.get("publisher") or "", "doi": m.get("DOI") or "",
-                              "links": [l.get("URL") or "" for l in m.get("link") or []]})
+        name = html.unescape((m.get("container-title") or [""])[0]) or html.unescape((m.get("title") or [""])[0])
+        out.setdefault(key, {"name": name or key, "aliases": [i.upper() for i in m.get("ISSN") or []],
+                             "publisher": m.get("publisher") or "", "doi": m.get("DOI") or "",
+                             "links": [l.get("URL") or "" for l in m.get("link") or []], "kind": "published"})
+    known = {a for v in out.values() for a in v["aliases"]}
+    for p in sorted((ROOT / "data" / "journals").glob("*.json")):
+        j = json.loads(p.read_text(encoding="utf-8"))
+        issns = [i.upper() for i in j.get("issns") or [j["issn"]]]
+        if not j.get("title") or known & set(issns):
+            continue
+        known |= set(issns)
+        out[issns[0]] = {"name": html.unescape(j["title"]), "aliases": issns, "publisher": j.get("publisher") or "",
+                         "doi": "", "links": [], "kind": "reviewed"}
     return out
+
+
+def sample_work(session: requests.Session, issns: list[str]) -> tuple[str, list[str]]:
+    """DOI + full-text links of one article of a journal (Crossref), to find a
+    Springer journal id or IEEE publication number for a journal we only review for."""
+    mailto = os.getenv("CROSSREF_MAILTO")
+    for issn in issns:
+        try:
+            r = session.get(f"https://api.crossref.org/journals/{issn}/works",
+                            params={"rows": 1, "select": "DOI,link", **({"mailto": mailto} if mailto else {})},
+                            timeout=30)
+            items = r.json()["message"]["items"] if r.status_code == 200 else []
+        except (requests.RequestException, ValueError, KeyError):
+            items = []
+        if items:
+            return items[0].get("DOI") or "", [l.get("URL") or "" for l in items[0].get("link") or []]
+    return "", []
 
 
 def ieee_cover(session: requests.Session, links: list[str]) -> str | None:
@@ -86,10 +137,15 @@ def ieee_cover(session: requests.Session, links: list[str]) -> str | None:
 
 def candidates(j: dict, session: requests.Session) -> list[tuple[str, str]]:
     urls = []
-    if "ieee" in j["publisher"].lower() and (u := ieee_cover(session, j["links"])):
+    pubr = j["publisher"].lower()
+    if j["kind"] == "reviewed" and ("springer" in pubr or "ieee" in pubr) and not j["doi"]:
+        j["doi"], j["links"] = sample_work(session, j["aliases"])
+    if "ieee" in pubr and (u := ieee_cover(session, j["links"])):
         urls.append(("ieee", u))
-    if "elsevier" in j["publisher"].lower():
-        for issn in j["issns"]:
+    if x := re.match(r"10\.17226/(\d+)", j["doi"]):
+        urls.append(("nap", f"https://nap.nationalacademies.org/cover/{x.group(1)}/450"))
+    if "elsevier" in pubr:
+        for issn in j["aliases"]:
             urls.append(("elsevier", f"https://ars.els-cdn.com/content/image/X{issn.replace('-', '')}.jpg"))
     m = re.match(r"10\.10(?:07|38)/s(\d{5})-", j["doi"], re.I)
     if m:
@@ -130,6 +186,7 @@ def fetch_photos(session: requests.Session) -> None:
 
 
 def main() -> None:
+    load_dotenv(ROOT / ".env")
     OUT.mkdir(parents=True, exist_ok=True)
     index_p, missing_p = OUT / "index.json", OUT / "_missing.json"
     index = json.loads(index_p.read_text(encoding="utf-8")) if index_p.exists() else {}
@@ -139,25 +196,25 @@ def main() -> None:
     session.headers["User-Agent"] = UA
     fetched = skipped = 0
 
-    for issn, j in journals().items():
-        dest = OUT / f"{issn}.jpg"
-        manual = next((f for i in j["issns"] for f in MANUAL.glob(f"{i}.*")
+    for key, j in venues().items():
+        dest = OUT / f"{key}.jpg"
+        names = [key] + j["aliases"]
+        manual = next((f for n in names for f in MANUAL.glob(f"{n}.*")
                        if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")), None)
         if manual:
-            if not dest.exists() or index.get(issn, {}).get("source") != "manual" \
-                    or manual.stat().st_mtime > dest.stat().st_mtime:
+            if not dest.exists() or index.get(key, {}).get("source") != "manual"                     or manual.stat().st_mtime > dest.stat().st_mtime:
                 save(manual.read_bytes(), dest)
-                index[issn] = {"journal": j["journal"], "source": "manual"}
-                missing.pop(issn, None)
-                print(f"  manual   {j['journal']}")
+                index[key] = {"name": j["name"], "source": "manual"}
+                missing.pop(key, None)
+                print(f"  manual   {j['name']}")
                 fetched += 1
             else:
                 skipped += 1
             continue
-        if dest.exists():
+        if any((OUT / f"{n}.jpg").exists() for n in names):
             skipped += 1
             continue
-        last = missing.get(issn, {}).get("tried")
+        last = missing.get(key, {}).get("tried")
         if last and now - datetime.fromisoformat(last) < RETRY_AFTER:
             skipped += 1
             continue
@@ -166,21 +223,21 @@ def main() -> None:
                 r = session.get(url, timeout=30)
             except requests.RequestException:
                 continue
-            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image/") and len(r.content) > 2000:
+            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image/") and len(r.content) > 1500:
                 save(r.content, dest)
-                index[issn] = {"journal": j["journal"], "source": source}
-                missing.pop(issn, None)
-                print(f"  {source:9}{j['journal']}")
+                index[key] = {"name": j["name"], "source": source}
+                missing.pop(key, None)
+                print(f"  {source:9}{j['name']}")
                 fetched += 1
                 break
         else:
-            missing[issn] = {"journal": j["journal"], "publisher": j["publisher"],
-                             "tried": now.isoformat(timespec="seconds")}
+            missing[key] = {"name": j["name"], "publisher": j["publisher"], "kind": j["kind"],
+                            "tried": now.isoformat(timespec="seconds")}
 
     index_p.write_text(json.dumps(dict(sorted(index.items())), indent=2, ensure_ascii=False), encoding="utf-8")
     missing_p.write_text(json.dumps(dict(sorted(missing.items())), indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Covers: {fetched} fetched, {skipped} cached, {len(missing)} without a cover"
-          + "".join(f"\n  no cover: {m['journal']} ({i}) -> add site/covers/{i}.jpg" for i, m in missing.items()))
+          + "".join(f"\n  no cover: {m['name']} -> add site/covers/{i}.jpg" for i, m in missing.items()))
     fetch_photos(session)
 
 

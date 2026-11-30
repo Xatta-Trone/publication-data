@@ -27,7 +27,7 @@ pipeline/             one script per step (each runnable on its own)
   fetch_journals.py     journal name per peer-review ISSN   -> data/journals/<ISSN>.json
   fetch_scholar.py      Scholar profile page (1 request,    -> data/scholar/profile.json
                         SerpApi fallback when blocked)         (+ serpapi.json, serpapi_usage.json)
-  fetch_covers.py       journal covers + co-author photos   -> data/covers/<ISSN>.jpg, data/photos/<user>.jpg
+  fetch_covers.py       venue covers + co-author photos     -> data/covers/<key>.jpg, data/photos/<user>.jpg
   summarize.py          joins everything                    -> data/publications.json, preprints.json,
                                                                peer_reviews_public.json, summary.json,
                                                                other_works.json, authorship.csv
@@ -62,7 +62,7 @@ enrichment source must never block publishing.
 | OpenAlex | older than `OPENALEX_MAX_AGE_DAYS` (workflow: 0.8); misses retried daily | same as Crossref |
 | Journal names | never once saved | ISSN, uppercased |
 | Scholar (direct or SerpApi) | older than `SCHOLAR_MAX_AGE_HOURS` (workflow: 20) | single file |
-| Journal covers | never once saved (delete to refresh); misses retried after 30 days; `site/covers/<ISSN>.*` (manual) wins and is re-processed when changed | first Crossref ISSN |
+| Venue covers | never once saved (delete to refresh); misses retried after 30 days; `site/covers/<key>.*` (manual) wins and is re-processed when changed | `fetch_covers.cover_key()`: ISSN, `ieee-<punumber>`, `nap-<id>`, `acm-<id>`, `isbn-<n>` |
 | Co-author photos | older than 30 days | Scholar user id |
 | Other-works metadata | never once found; misses retried after 7 days | Scholar `citation_for_view` id |
 
@@ -115,13 +115,19 @@ the next run incremental on a fresh runner.
   with spaces removed or same first + last name. Per person: `papers`,
   `papers_i_am_not_first`, `papers_they_are_first`, plus `scholar_user` and
   `photo` (relative `photos/<id>.jpg`, or Google's URL) when Scholar lists them.
-- **Covers and photos:** covers come from Elsevier (`ars.els-cdn.com/content/image/X<ISSN>.jpg`)
+- **Covers and photos:** covers are made for every venue published in
+  (journals, proceedings, reports) and every journal reviewed for
+  (`data/journals/`; one Crossref sample-article lookup finds the Springer id /
+  IEEE number when needed). Sources: Elsevier (`ars.els-cdn.com/content/image/X<ISSN>.jpg`)
   Springer/Nature (`media.springernature.com/.../cover/journal/<id>.jpg`) and
   IEEE (punumber from the Crossref full-text link → Xplore's public
   `rest/publication/home/metadata?pubid=` → `coverImage`). Taylor & Francis,
   SAGE and ACM pages return 403 (bot protection: do not work around it) and
   their ScholarOne / Editorial Manager sites only have wordmark banners, so add
-  those by hand as `site/covers/<ISSN>.jpg`. Every cover is
+  those by hand as `site/covers/<key>.jpg` (the file name the run prints under
+  "no cover"). National Academies Press reports: `nap.nationalacademies.org/cover/<id>/450`.
+  Manual files must go in `site/covers/`, never in `data/covers/` (the output
+  folder; a file there is taken as already processed). Every cover is
   center-cropped to 240×320 (3:4); the page shows a text tile when none exists.
   Co-author photos are the people in Scholar's "Co-authors" sidebar (parsed from
   the same single profile request / SerpApi answer, never an extra Scholar page),
@@ -151,13 +157,13 @@ the next run incremental on a fresh runner.
   my_position, volume, issue, pages, citations_scholar, citations_openalex,
   citations_crossref, is_open_access, oa_url, abstract, primary_topic, keywords,
   citations_by_year, scholar_url, is_preprint, preprint_links[{url, source}],
-  cover` (relative `covers/<ISSN>.jpg` or null)
+  cover` (relative `covers/<key>.jpg` or null; journals, proceedings, reports)
   (earlier versions known to OpenAlex), and `preprint_versions[...]` when a
   preprint from our own list was linked to it.
 - `preprints.json`: same core fields plus `listed_on` (`orcid`/`scholar`),
   `kind`, `authors_text` (Scholar's shortened list when full authors unknown).
 - `peer_reviews.json`: `total, unique_journals, by_year, by_journal[{journal,
-  issns, publisher, reviews, by_year}], reviews[{journal, issn, publisher, date,
+  issns, publisher, reviews, by_year, cover}], reviews[{journal, issn, publisher, date,
   year, role, type, verified_by}]`.
 - `summary.json`: counts (`author_position`, `journals`, `by_type`),
   `co_authors{unique, unique_when_i_am_not_first, papers_i_am_not_first,
@@ -194,9 +200,9 @@ python -m http.server 8765 --directory public   # view the page at localhost:876
   the daily run uses the SerpApi fallback. If SerpApi is out of budget, the
   run reuses the last Scholar data. Check `last_run.json` → step
   `fetch_scholar.py` and `data/scholar/profile.json → source`.
-- **Covers missing** for Journal of Transportation Safety & Security
-  (1943-9962), Transportmetrica A (2324-9935), ACM Computing Surveys
-  (0360-0300) and TRR (0361-1981): add `site/covers/<ISSN>.jpg`.
+- **Covers missing** for ICDMW 2025 (`ieee-11415623`; IEEE lists a cover but
+  the file 404s), the ACM SpatialConnect '25 workshop (`acm-3764924`) and
+  Traffic Injury Prevention (`1538-9588`, reviewed for): add `site/covers/<key>.jpg`.
   `data/covers/_missing.json` always lists the current ones.
 - **Abstracts** are missing for ~half the papers (Elsevier deposits none).
   Could add a hand-maintained overrides file.

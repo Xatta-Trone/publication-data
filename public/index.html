@@ -170,7 +170,7 @@ h2 { font: 600 20px/1.3 var(--serif); margin: 0 0 4px; }
 .cover-grid .cover.ph { font-size: 13px; padding: 10px; }
 .cover-grid figcaption { font-size: 13px; line-height: 1.35; margin-top: 8px; color: var(--text); }
 .cover-grid figcaption span { display: block; color: var(--text-3); font-size: 12px; margin-top: 2px; }
-.other-venues { margin-top: 18px; font-size: 13px; color: var(--text-2); }
+.card h3.other-venues { margin: 28px 0 12px; }
 .avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; flex: none; background: var(--surface-2);
   display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: var(--text-2);
   vertical-align: middle; }
@@ -286,7 +286,9 @@ footer ul { padding-left: 18px; margin: 6px 0; }
   <section id="journals">
     <h2>Journals</h2>
     <p class="section-note">Where the counted publications appeared.</p>
-    <div class="card"><div class="cover-grid" id="journal-grid"></div><p class="other-venues" id="other-venues"></p></div>
+    <div class="card"><div class="cover-grid" id="journal-grid"></div>
+      <h3 class="other-venues" id="other-heading">Conferences &amp; reports</h3>
+      <div class="cover-grid" id="other-grid"></div></div>
   </section>
 
   <section id="coauthors">
@@ -309,6 +311,10 @@ footer ul { padding-left: 18px; margin: 6px 0; }
         <h3>Verified by</h3>
         <div class="legend" id="review-sources"></div>
       </div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <h3>Journals reviewed for</h3>
+      <div class="cover-grid" id="review-grid"></div>
     </div>
     <div class="card tbl-wrap" style="margin-top:12px"><table id="review-table"></table></div>
   </section>
@@ -504,16 +510,23 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     $("#pre-list").innerHTML = pre.length ? pre.map((p) => pubItem(p, { preprint: true })).join("") : '<li class="empty">None.</li>';
   }
 
-  function renderJournals(sum) {
+  function renderJournals(sum, pubs) {
     const rows = Object.entries(sum.journals || {});
     const max = Math.max(...rows.map((r) => r[1]), 1);
     const other = Object.entries(sum.other_venues || {});
     const covers = sum.journal_covers || {};
     $("#journal-grid").innerHTML = rows.map(([j, n]) =>
       `<figure>${coverHtml(covers[j], j)}<figcaption>${esc(j)}<span>${n} article${n === 1 ? "" : "s"}</span></figcaption></figure>`).join("");
-    $("#other-venues").innerHTML = other.length
-      ? `Also in: ` + other.map(([j, n]) => `${esc(j.replace(/^None \(([^)]+)\)$/, (_, t) => typeLabel(t)).replace(/ \(([^)]+)\)$/, (_, t) => ` (${typeLabel(t)})`))}${n > 1 ? ` ×${n}` : ""}`).join(" · ")
-      : "";
+    // Conference proceedings and reports, one tile per venue (a report has no venue: use its title).
+    const others = new Map();
+    pubs.filter((p) => p.type !== "journal-article").forEach((p) => {
+      const name = p.venue || p.title;
+      const o = others.get(name) || { name, type: p.type, cover: p.cover, n: 0 };
+      o.n += 1; o.cover = o.cover || p.cover; others.set(name, o);
+    });
+    $("#other-heading").hidden = !others.size;
+    $("#other-grid").innerHTML = [...others.values()].map((o) =>
+      `<figure>${coverHtml(o.cover, o.name)}<figcaption>${esc(o.name)}<span>${esc(typeLabel(o.type))}${o.n > 1 ? ` · ${o.n}` : ""}</span></figcaption></figure>`).join("");
   }
 
   function renderCoauthors(sum) {
@@ -547,6 +560,9 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     (rev.reviews || []).forEach((r) => { const k = r.verified_by || "Unknown"; src[k] = (src[k] || 0) + 1; });
     $("#review-sources").innerHTML = Object.entries(src).sort((a, b) => b[1] - a[1])
       .map(([k, n]) => `<div>${esc(k)}<b>${n}</b></div>`).join("");
+
+    $("#review-grid").innerHTML = (rev.by_journal || []).map((j) =>
+      `<figure>${coverHtml(j.cover, j.journal)}<figcaption>${esc(j.journal)}<span>${j.reviews} review${j.reviews === 1 ? "" : "s"}</span></figcaption></figure>`).join("");
 
     const max = Math.max(...(rev.by_journal || []).map((j) => j.reviews), 1);
     const allYears = [...new Set((rev.by_journal || []).flatMap((j) => Object.keys(j.by_year || {})))].sort();
@@ -585,7 +601,7 @@ footer ul { padding-left: 18px; margin: 6px 0; }
       renderOverview(sum, pubs, pre, rev);
       renderPubs(pubs);
       renderPreprints(pre);
-      renderJournals(sum);
+      renderJournals(sum, pubs);
       renderCoauthors(sum);
       renderReviews(rev);
       renderFooter(last, sum);

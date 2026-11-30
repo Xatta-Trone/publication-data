@@ -16,7 +16,8 @@
       "reviews": 9,
       "by_year": {
         "2025": 9
-      }
+      },
+      "cover": "covers/0361-1981.jpg"
     },
     {
       "journal": "Accident Analysis & Prevention",
@@ -27,7 +28,8 @@
       "reviews": 8,
       "by_year": {
         "2026": 8
-      }
+      },
+      "cover": "covers/0001-4575.jpg"
     },
     {
       "journal": "Traffic Injury Prevention",
@@ -38,7 +40,8 @@
       "reviews": 4,
       "by_year": {
         "2026": 4
-      }
+      },
+      "cover": null
     },
     {
       "journal": "Transportation Engineering",
@@ -49,7 +52,8 @@
       "reviews": 4,
       "by_year": {
         "2026": 4
-      }
+      },
+      "cover": "covers/2666-691X.jpg"
     },
     {
       "journal": "Transportation Research Interdisciplinary Perspectives",
@@ -60,7 +64,8 @@
       "reviews": 4,
       "by_year": {
         "2026": 4
-      }
+      },
+      "cover": "covers/2590-1982.jpg"
     },
     {
       "journal": "Biosystems",
@@ -71,7 +76,8 @@
       "reviews": 2,
       "by_year": {
         "2026": 2
-      }
+      },
+      "cover": "covers/0303-2647.jpg"
     },
     {
       "journal": "Journal of Transportation Safety & Security",
@@ -82,7 +88,8 @@
       "reviews": 2,
       "by_year": {
         "2025": 2
-      }
+      },
+      "cover": "covers/1943-9962.jpg"
     },
     {
       "journal": "Transport Policy",
@@ -93,7 +100,8 @@
       "reviews": 2,
       "by_year": {
         "2026": 2
-      }
+      },
+      "cover": "covers/0967-070X.jpg"
     },
     {
       "journal": "ACM Computing Surveys",
@@ -104,7 +112,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/0360-0300.jpg"
     },
     {
       "journal": "Australian and New Zealand Journal of Public Health",
@@ -115,7 +124,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/1326-0200.jpg"
     },
     {
       "journal": "Computer Science Review",
@@ -126,7 +136,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/1574-0137.jpg"
     },
     {
       "journal": "Engineering Applications of Artificial Intelligence",
@@ -137,7 +148,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/0952-1976.jpg"
     },
     {
       "journal": "Journal of Public Transportation",
@@ -148,7 +160,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/1077-291X.jpg"
     },
     {
       "journal": "Journal of Transport & Health",
@@ -159,7 +172,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/2214-1405.jpg"
     },
     {
       "journal": "Results in Engineering",
@@ -170,7 +184,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/2590-1230.jpg"
     },
     {
       "journal": "SN Social Sciences",
@@ -181,7 +196,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/2662-9283.jpg"
     },
     {
       "journal": "Scientific Reports",
@@ -192,7 +208,8 @@
       "reviews": 1,
       "by_year": {
         "2026": 1
-      }
+      },
+      "cover": "covers/2045-2322.jpg"
     }
   ],
   "reviews": [

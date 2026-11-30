@@ -1,46 +1,106 @@
 {
   "0001-4575": {
-    "journal": "Accident Analysis & Prevention",
+    "name": "Accident Analysis & Prevention",
     "source": "elsevier"
   },
   "0022-4375": {
-    "journal": "Journal of Safety Research",
+    "name": "Journal of Safety Research",
     "source": "elsevier"
   },
   "0264-2751": {
-    "journal": "Cities",
+    "name": "Cities",
     "source": "elsevier"
   },
+  "0303-2647": {
+    "name": "Biosystems",
+    "source": "elsevier"
+  },
+  "0360-0300": {
+    "name": "ACM Computing Surveys",
+    "source": "manual"
+  },
+  "0361-1981": {
+    "name": "Transportation Research Record: Journal of the Transportation Research Board",
+    "source": "manual"
+  },
   "0925-2312": {
-    "journal": "Neurocomputing",
+    "name": "Neurocomputing",
+    "source": "elsevier"
+  },
+  "0952-1976": {
+    "name": "Engineering Applications of Artificial Intelligence",
     "source": "elsevier"
   },
   "0967-070X": {
-    "journal": "Transport Policy",
+    "name": "Transport Policy",
+    "source": "elsevier"
+  },
+  "1077-291X": {
+    "name": "Journal of Public Transportation",
+    "source": "elsevier"
+  },
+  "1326-0200": {
+    "name": "Australian and New Zealand Journal of Public Health",
     "source": "elsevier"
   },
   "1524-9050": {
-    "journal": "IEEE Transactions on Intelligent Transportation Systems",
+    "name": "IEEE Transactions on Intelligent Transportation Systems",
     "source": "ieee"
   },
   "1570-761X": {
-    "journal": "Bulletin of Earthquake Engineering",
+    "name": "Bulletin of Earthquake Engineering",
     "source": "springer"
   },
+  "1574-0137": {
+    "name": "Computer Science Review",
+    "source": "elsevier"
+  },
+  "1943-9962": {
+    "name": "Journal of Transportation Safety & Security",
+    "source": "manual"
+  },
   "2045-2322": {
-    "journal": "Scientific Reports",
+    "name": "Scientific Reports",
     "source": "springer"
   },
   "2046-0430": {
-    "journal": "International Journal of Transportation Science and Technology",
+    "name": "International Journal of Transportation Science and Technology",
     "source": "elsevier"
   },
+  "2214-1405": {
+    "name": "Journal of Transport & Health",
+    "source": "elsevier"
+  },
+  "2324-9935": {
+    "name": "Transportmetrica A: Transport Science",
+    "source": "manual"
+  },
   "2352-7110": {
-    "journal": "SoftwareX",
+    "name": "SoftwareX",
+    "source": "elsevier"
+  },
+  "2590-1230": {
+    "name": "Results in Engineering",
+    "source": "elsevier"
+  },
+  "2590-1982": {
+    "name": "Transportation Research Interdisciplinary Perspectives",
+    "source": "elsevier"
+  },
+  "2662-9283": {
+    "name": "SN Social Sciences",
+    "source": "springer"
+  },
+  "2666-691X": {
+    "name": "Transportation Engineering",
     "source": "elsevier"
   },
   "2948-135X": {
-    "journal": "Data Science for Transportation",
+    "name": "Data Science for Transportation",
     "source": "springer"
+  },
+  "nap-29551": {
+    "name": "Traffic Analysis Practices for Nonmotorized Modes",
+    "source": "nap"
   }
 }

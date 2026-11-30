@@ -109,10 +109,12 @@ def title_key(s: str | None) -> str:
     return " ".join(re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s or "").lower()).split())
 
 
-def cover_path(cr: dict | None) -> str | None:
-    """Relative URL of the journal cover (pipeline/fetch_covers.py), if there is one."""
-    issn = ((cr or {}).get("ISSN") or [""])[0].upper()
-    return f"covers/{issn}.jpg" if issn and (DATA / "covers" / f"{issn}.jpg").exists() else None
+def cover_path(cr: dict | None, issns: list[str] | None = None) -> str | None:
+    """Relative URL of the venue's cover (pipeline/fetch_covers.py), if there is one.
+    Pass a Crossref record, or just ISSNs (journals reviewed for)."""
+    from fetch_covers import cover_key  # same folder; shares the file naming
+    names = ([cover_key(cr)] if cr else []) + [i.upper() for i in ((cr or {}).get("ISSN") or issns or [])]
+    return next((f"covers/{n}.jpg" for n in names if n and (DATA / "covers" / f"{n}.jpg").exists()), None)
 
 
 def load_scholar() -> dict | None:
@@ -396,16 +398,18 @@ def peer_reviews_public() -> dict:
             "verified_by": (r.get("source") or "").strip() or None,
         })
         j = journals.setdefault(name, {"journal": name, "issns": set(), "publisher": items[-1]["publisher"],
-                                       "reviews": 0, "by_year": Counter()})
+                                       "reviews": 0, "by_year": Counter(), "all_issns": set()})
         j["reviews"] += 1
         if issn:
             j["issns"].add(issn)
+            j["all_issns"] |= {issn, *(i.upper() for i in info.get("issns") or [])}
         if items[-1]["year"]:
             j["by_year"][items[-1]["year"]] += 1
     by_journal = sorted(journals.values(), key=lambda j: (-j["reviews"], j["journal"]))
     for j in by_journal:
         j["issns"] = sorted(j["issns"])
         j["by_year"] = dict(sorted(j["by_year"].items()))
+        j["cover"] = cover_path(None, sorted(j.pop("all_issns")))
     items.sort(key=lambda x: (x["date"] or "", x["journal"]), reverse=True)
     return {
         "total": len(items),
@@ -492,7 +496,7 @@ def main() -> None:
             "issue": (cr or {}).get("issue"),
             "pages": (cr or {}).get("page") or (cr or {}).get("article-number"),
             "publisher": (cr or {}).get("publisher"),
-            "cover": cover_path(cr) if row["type"] == "journal-article" else None,
+            "cover": cover_path(cr) if not is_preprint(row["type"], row["venue"]) else None,
             "abstract": abstract,
             "abstract_source": abstract_src,
             "openalex_id": (oa or {}).get("id"),
