@@ -13,7 +13,9 @@ the previous data):
     summarize.py          critical   (2nd pass merges them)
 
 Writes data/last_run.json (step status + changes) and public/ (site files only;
-never raw API dumps or anything from .env). Exit code is non-zero only if a
+never raw API dumps or anything from .env). public/ is rebuilt from scratch every
+time and is not kept in git; `python run_all.py --build-only` rebuilds it locally
+without fetching anything. Exit code is non-zero only if a
 critical step failed. In GitHub Actions the change report also goes to the job
 summary.
 """
@@ -106,24 +108,27 @@ def run(script: str) -> tuple[bool, str]:
 
 
 def build_public(last_run: dict) -> None:
-    PUBLIC.mkdir(exist_ok=True)
+    """Recreate public/ from data/ (generated each run, not kept in git)."""
+    if PUBLIC.exists():
+        shutil.rmtree(PUBLIC)
+    PUBLIC.mkdir()
     for name, src in PUBLIC_FILES.items():
         if (DATA / src).exists():
-            shutil.copy2(DATA / src, PUBLIC / name)
+            shutil.copy(DATA / src, PUBLIC / name)
     # Items waiting for the owner (pipeline/fetch_covers.py); the page shows a tab when any are pending.
     if (ROOT / "manual_review.json").exists():
-        shutil.copy2(ROOT / "manual_review.json", PUBLIC / "manual_review.json")
+        shutil.copy(ROOT / "manual_review.json", PUBLIC / "manual_review.json")
     (PUBLIC / "last_run.json").write_text(json.dumps(last_run, indent=2, ensure_ascii=False), encoding="utf-8")
     # The viewer page (site/index.html) reads the JSON files next to it.
-    shutil.copy2(ROOT / "site" / "index.html", PUBLIC / "index.html")
+    shutil.copy(ROOT / "site" / "index.html", PUBLIC / "index.html")
     # Journal covers (pipeline/fetch_covers.py), referenced as covers/<ISSN>.jpg.
     (PUBLIC / "covers").mkdir(exist_ok=True)
     for f in [*(DATA / "covers").glob("*.jpg"), *(DATA / "covers").glob("*.svg")]:
-        shutil.copy2(f, PUBLIC / "covers" / f.name)
+        shutil.copy(f, PUBLIC / "covers" / f.name)
     # Co-author profile photos (same step), referenced as photos/<scholar user>.jpg.
     (PUBLIC / "photos").mkdir(exist_ok=True)
     for f in (DATA / "photos").glob("*.jpg"):
-        shutil.copy2(f, PUBLIC / "photos" / f.name)
+        shutil.copy(f, PUBLIC / "photos" / f.name)
     (PUBLIC / ".nojekyll").write_text("", encoding="utf-8")
 
 
@@ -145,6 +150,10 @@ def report_md(last_run: dict) -> str:
 
 
 def main() -> None:
+    if "--build-only" in sys.argv[1:]:  # rebuild public/ from the current data, no network
+        build_public(load("last_run.json", {"steps": [], "changes": {}}))
+        print(f"Built {PUBLIC}")
+        return
     started = datetime.now(timezone.utc).isoformat(timespec="seconds")
     before = snapshot()
     steps, failed_critical = [], False

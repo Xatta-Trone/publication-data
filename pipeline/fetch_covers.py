@@ -23,8 +23,9 @@ landscape wordmark banners, not covers. Add those by hand (1.).
 
 Each cover is center-cropped to 3:4 and saved as data/covers/<ISSN>.jpg
 (240 x 320 px). Saved covers are never re-downloaded (delete the file to
-refresh). Journals with no cover are listed in data/covers/_missing.json and
-retried after 30 days. data/covers/index.json maps ISSN -> {journal, source}.
+refresh). Venues with no cover are listed in manual_review.json (the single
+record of what is pending) and the automatic sources are retried after 30 days.
+data/covers/index.json records where each saved cover came from.
 
 Also saves the Google Scholar profile photos of the co-authors listed in
 data/scholar/profile.json ("Co-authors" sidebar) as data/photos/<user>.jpg
@@ -299,6 +300,10 @@ def write_review(all_venues: dict, index: dict, missing: dict, urls: dict, error
             "image_url": urls.get(k, ""),
             "put_file_at": f"site/covers/{k}.jpg   (or .png / .webp / .gif / .svg)",
             "status": "done" if done else errors.get(k, "needed"),
+            # bookkeeping for the script (when the automatic sources were last tried,
+            # and which image_url failed so it isn't retried until you change it)
+            **({} if done else {"last_tried": missing.get(k, {}).get("tried"),
+                                "failed_url": missing.get(k, {}).get("failed_url")}),
         })
     text = json.dumps({"how_to": HOW_TO, "covers": entries}, indent=2, ensure_ascii=False) + "\n"
     if not REVIEW.exists() or REVIEW.read_text(encoding="utf-8") != text:
@@ -308,15 +313,18 @@ def write_review(all_venues: dict, index: dict, missing: dict, urls: dict, error
 def main() -> None:
     load_dotenv(ROOT / ".env")
     OUT.mkdir(parents=True, exist_ok=True)
-    index_p, missing_p = OUT / "index.json", OUT / "_missing.json"
+    index_p = OUT / "index.json"
     index = json.loads(index_p.read_text(encoding="utf-8")) if index_p.exists() else {}
-    missing = json.loads(missing_p.read_text(encoding="utf-8")) if missing_p.exists() else {}
     now = datetime.now(timezone.utc)
     session = requests.Session()
     session.headers["User-Agent"] = UA
     fetched = skipped = 0
     review = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else {}
     urls = {e["key"]: (e.get("image_url") or "").strip() for e in review.get("covers", []) if e.get("key")}
+    # manual_review.json is the only record of what is still missing (no separate state file)
+    missing = {e["key"]: {"name": e.get("name"), "tried": e.get("last_tried"), "failed_url": e.get("failed_url"),
+                          "failed_error": e.get("status") if str(e.get("status", "")).startswith("error") else None}
+               for e in review.get("covers", []) if e.get("key") and e.get("status") != "done"}
     errors: dict[str, str] = {}
     all_venues = venues()
 
@@ -389,7 +397,6 @@ def main() -> None:
                             "tried": now.isoformat(timespec="seconds")}
 
     index_p.write_text(json.dumps(dict(sorted(index.items())), indent=2, ensure_ascii=False), encoding="utf-8")
-    missing_p.write_text(json.dumps(dict(sorted(missing.items())), indent=2, ensure_ascii=False), encoding="utf-8")
     write_review(all_venues, index, missing, urls, errors)
     print(f"Covers: {fetched} fetched, {skipped} cached, {len(missing)} without a cover"
           + "".join(f"\n  no cover: {m['name']} -> see manual_review.json ({i})" for i, m in missing.items())

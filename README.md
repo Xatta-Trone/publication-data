@@ -13,10 +13,11 @@ For how it works internally (caching, matching, rules, next steps) see
 ```
 run_all.py     runs everything below, reports changes, builds public/
 pipeline/      fetch_orcid, fetch_crossref, fetch_openalex, fetch_journals,
-               fetch_scholar, summarize, fetch_other_works
-site/          index.html viewer page
-data/          cached records (committed, so daily runs only fetch what's new)
-public/        published to GitHub Pages
+               fetch_scholar, fetch_covers, summarize, fetch_other_works
+site/          index.html viewer page; site/covers/ = covers you add by hand
+data/          cached records + processed covers (committed, so daily runs only fetch what's new)
+manual_review.json   things that need you (see below); the only place to look
+public/        built every run and published to GitHub Pages (not in git)
 ```
 
 ## What runs (`python run_all.py`)
@@ -74,6 +75,6 @@ do instead.
 
 ```
 pip install -r requirements.txt
-python run_all.py
+python run_all.py                 # or: python run_all.py --build-only (no network)
 python -m http.server 8765 --directory public   # then open http://localhost:8765
 ```

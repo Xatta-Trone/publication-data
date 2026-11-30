@@ -34,8 +34,13 @@ pipeline/             one script per step (each runnable on its own)
                                                                other_works.json, authorship.csv
   fetch_other_works.py  full authors for Scholar-only works -> data/other_works_meta/<scholar_id>.json
 site/index.html       viewer page (plain HTML/CSS/JS, no build, no dependencies)
-public/               what GitHub Pages serves (generated; do not hand-edit)
+site/covers/          covers added by hand (originals; the owner's only input folder)
+manual_review.json    what still needs the owner (single source; rewritten by fetch_covers.py)
 data/                 cache + intermediate outputs, committed so runs are incremental
+  data/covers/          processed covers (240x320) + index.json (where each came from)
+public/               built from data/ + site/ every run (run_all.build_public); NOT in git
+                      (.gitignore), deployed as the Pages artifact. Rebuild locally:
+                      python run_all.py --build-only
 .github/workflows/update.yml   daily 06:23 UTC + manual "Run workflow"
 ```
 
@@ -67,8 +72,10 @@ enrichment source must never block publishing.
 | Co-author photos | older than 30 days | Scholar user id |
 | Other-works metadata | never once found; misses retried after 7 days | Scholar `citation_for_view` id |
 
-The workflow commits `data/` back to the repo after each run; that is what makes
-the next run incremental on a fresh runner.
+The workflow commits `data/` and `manual_review.json` back to the repo after
+each run; that is what makes the next run incremental on a fresh runner.
+`public/` is not committed: it is rebuilt from scratch (old files removed) and
+uploaded as the Pages artifact in the same job.
 
 ## Rules that must hold
 
@@ -135,7 +142,10 @@ the next run incremental on a fresh runner.
   retried until it changes. SVGs are sanitized (scripts, `on*` handlers,
   `foreignObject`, non-local `href` removed) and stored as `<key>.svg`. National Academies Press reports: `nap.nationalacademies.org/cover/<id>/450`.
   Manual files must go in `site/covers/`, never in `data/covers/` (the output
-  folder; a file there is taken as already processed). Every cover is
+  folder; a file there is taken as already processed) or `public/` (rebuilt and
+  not committed). `manual_review.json` is also the only record of pending
+  covers: `last_tried` (automatic sources retried after 30 days) and
+  `failed_url` (a broken link isn't retried until changed) live in its entries. Every cover is
   center-cropped to 240×320 (3:4); the page shows a text tile when none exists.
   Co-author photos are the people in Scholar's "Co-authors" sidebar (parsed from
   the same single profile request / SerpApi answer, never an extra Scholar page),
@@ -194,11 +204,11 @@ any site reading these files — update both together.
 pip install -r requirements.txt
 python run_all.py                      # full run (needs .env, see .env.example)
 python pipeline/summarize.py           # rebuild outputs from cache, no network
+python run_all.py --build-only         # rebuild public/ from data/, no network
 python -m http.server 8765 --directory public   # view the page at localhost:8765
 ```
 
-- After changing `site/index.html`, re-run `run_all.py` (or copy it to
-  `public/index.html`) and check the page in a browser, light and dark mode and
+- After changing `site/index.html`, run `python run_all.py --build-only` and check the page in a browser, light and dark mode and
   at phone width. It must not be opened via `file://` (fetch needs HTTP).
 - After changing a pipeline step, run it twice: the second run should fetch
   nothing new (check the "fetched / skipped" counts).
