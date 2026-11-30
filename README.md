@@ -51,6 +51,17 @@ or when the account has fewer than `SERPAPI_RESERVE` (20) searches left. Run
 - `summary.json` – author-position counts, journals, citation metrics, peer reviews by journal
 - `last_run.json` – step status and what changed in the last run
 
+## Things that need you: `manual_review.json`
+
+Covers the pipeline can't fetch by itself (publisher sites that block scripts,
+broken links) are listed in `manual_review.json` at the repo root. For each
+entry, either paste a direct image link into `image_url`, or save the image at
+the `put_file_at` path (`site/covers/<key>.jpg`, `.png`, `.webp`, `.gif` or
+`.svg`). Then `git pull`, commit, push. The next run (daily, or
+`gh workflow run update.yml`) crops it to the same 3:4 size as the other covers
+and sets `status` to `done`, or to an `error: ...` message explaining what to
+do instead.
+
 ## Setup
 
 1. Copy `.env.example` to `.env` and fill it in (for local runs).

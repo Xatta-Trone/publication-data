@@ -49,6 +49,11 @@
     "name": "IEEE Transactions on Intelligent Transportation Systems",
     "source": "ieee"
   },
+  "1538-9588": {
+    "name": "Traffic Injury Prevention",
+    "source": "manual",
+    "sha": "92e8d94a2733a793"
+  },
   "1570-761X": {
     "name": "Bulletin of Earthquake Engineering",
     "source": "springer"
@@ -102,6 +107,16 @@
   "2948-135X": {
     "name": "Data Science for Transportation",
     "source": "springer"
+  },
+  "acm-3764924": {
+    "name": "Proceedings of the 1st ACM SIGSPATIAL International Workshop on Spatial Intelligence for Smart and Connected Communities",
+    "source": "manual",
+    "sha": "a2fec947ceb59f76"
+  },
+  "ieee-11415623": {
+    "name": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
+    "source": "manual",
+    "sha": "14a099ed578c63d9"
   },
   "nap-29551": {
     "name": "Traffic Analysis Practices for Nonmotorized Modes",

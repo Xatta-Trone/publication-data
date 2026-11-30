@@ -115,7 +115,7 @@ def build_public(last_run: dict) -> None:
     shutil.copy2(ROOT / "site" / "index.html", PUBLIC / "index.html")
     # Journal covers (pipeline/fetch_covers.py), referenced as covers/<ISSN>.jpg.
     (PUBLIC / "covers").mkdir(exist_ok=True)
-    for f in (DATA / "covers").glob("*.jpg"):
+    for f in [*(DATA / "covers").glob("*.jpg"), *(DATA / "covers").glob("*.svg")]:
         shutil.copy2(f, PUBLIC / "covers" / f.name)
     # Co-author profile photos (same step), referenced as photos/<scholar user>.jpg.
     (PUBLIC / "photos").mkdir(exist_ok=True)

@@ -114,7 +114,8 @@ def cover_path(cr: dict | None, issns: list[str] | None = None) -> str | None:
     Pass a Crossref record, or just ISSNs (journals reviewed for)."""
     from fetch_covers import cover_key  # same folder; shares the file naming
     names = ([cover_key(cr)] if cr else []) + [i.upper() for i in ((cr or {}).get("ISSN") or issns or [])]
-    return next((f"covers/{n}.jpg" for n in names if n and (DATA / "covers" / f"{n}.jpg").exists()), None)
+    return next((f"covers/{n}{ext}" for n in names if n for ext in (".jpg", ".svg")
+                 if (DATA / "covers" / f"{n}{ext}").exists()), None)
 
 
 def load_scholar() -> dict | None:

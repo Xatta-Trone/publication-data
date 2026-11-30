@@ -27,7 +27,8 @@ pipeline/             one script per step (each runnable on its own)
   fetch_journals.py     journal name per peer-review ISSN   -> data/journals/<ISSN>.json
   fetch_scholar.py      Scholar profile page (1 request,    -> data/scholar/profile.json
                         SerpApi fallback when blocked)         (+ serpapi.json, serpapi_usage.json)
-  fetch_covers.py       venue covers + co-author photos     -> data/covers/<key>.jpg, data/photos/<user>.jpg
+  fetch_covers.py       venue covers + co-author photos     -> data/covers/<key>.jpg|.svg, data/photos/<user>.jpg,
+                                                               manual_review.json (repo root)
   summarize.py          joins everything                    -> data/publications.json, preprints.json,
                                                                peer_reviews_public.json, summary.json,
                                                                other_works.json, authorship.csv
@@ -124,8 +125,15 @@ the next run incremental on a fresh runner.
   `rest/publication/home/metadata?pubid=` → `coverImage`). Taylor & Francis,
   SAGE and ACM pages return 403 (bot protection: do not work around it) and
   their ScholarOne / Editorial Manager sites only have wordmark banners, so add
-  those by hand as `site/covers/<key>.jpg` (the file name the run prints under
-  "no cover"). National Academies Press reports: `nap.nationalacademies.org/cover/<id>/450`.
+  those by hand. **`manual_review.json`** (repo root) lists every venue still
+  without a cover (`status: needed` / `error: ...`): the owner either pastes a
+  direct image link into `image_url` or saves a file at `put_file_at`
+  (`site/covers/<key>.jpg|png|webp|gif|svg`); the next run processes it and
+  sets `status: done` (link-based entries stay listed so the link can be
+  changed). The script rewrites the file only when something changes and keeps
+  the owner's `image_url` values; the workflow commits it. A failed link is not
+  retried until it changes. SVGs are sanitized (scripts, `on*` handlers,
+  `foreignObject`, non-local `href` removed) and stored as `<key>.svg`. National Academies Press reports: `nap.nationalacademies.org/cover/<id>/450`.
   Manual files must go in `site/covers/`, never in `data/covers/` (the output
   folder; a file there is taken as already processed). Every cover is
   center-cropped to 240×320 (3:4); the page shows a text tile when none exists.
@@ -157,7 +165,7 @@ the next run incremental on a fresh runner.
   my_position, volume, issue, pages, citations_scholar, citations_openalex,
   citations_crossref, is_open_access, oa_url, abstract, primary_topic, keywords,
   citations_by_year, scholar_url, is_preprint, preprint_links[{url, source}],
-  cover` (relative `covers/<key>.jpg` or null; journals, proceedings, reports)
+  cover` (relative `covers/<key>.jpg` or `.svg`, or null; journals, proceedings, reports)
   (earlier versions known to OpenAlex), and `preprint_versions[...]` when a
   preprint from our own list was linked to it.
 - `preprints.json`: same core fields plus `listed_on` (`orcid`/`scholar`),
@@ -200,10 +208,8 @@ python -m http.server 8765 --directory public   # view the page at localhost:876
   the daily run uses the SerpApi fallback. If SerpApi is out of budget, the
   run reuses the last Scholar data. Check `last_run.json` → step
   `fetch_scholar.py` and `data/scholar/profile.json → source`.
-- **Covers missing** for ICDMW 2025 (`ieee-11415623`; IEEE lists a cover but
-  the file 404s), the ACM SpatialConnect '25 workshop (`acm-3764924`) and
-  Traffic Injury Prevention (`1538-9588`, reviewed for): add `site/covers/<key>.jpg`.
-  `data/covers/_missing.json` always lists the current ones.
+- **Covers missing:** see `manual_review.json` (currently ICDMW 2025, the ACM
+  SpatialConnect '25 workshop and Traffic Injury Prevention).
 - **Abstracts** are missing for ~half the papers (Elsevier deposits none).
   Could add a hand-maintained overrides file.
 - **Manual overrides** (featured papers, code/data links, corresponding

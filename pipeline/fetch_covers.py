@@ -3,9 +3,12 @@
 For every journal article in the Crossref cache (data/crossref/), the journal is
 keyed by its first Crossref ISSN. Covers come from, in order:
 
-  1. site/covers/<ISSN>.(jpg|jpeg|png|webp)   a file you add by hand (any of the
-     journal's ISSNs); use this for publishers without a public cover URL
-     (Taylor & Francis, SAGE, IEEE, ACM). Re-processed when the file content changes.
+  1. By hand, for anything listed in manual_review.json (repo root, rewritten by
+     this script): a file site/covers/<key>.(jpg|jpeg|png|webp|gif|svg), or a
+     direct image link in that entry's "image_url". Files are re-processed when
+     their content changes; links when the link changes (a link that failed is
+     not retried until it is changed). SVGs are sanitized (no scripts, event
+     handlers or external references) and kept as SVG, drawn 240x320 "slice".
   2. Elsevier      https://ars.els-cdn.com/content/image/X<ISSN digits>.jpg
   3. Springer / Nature (DOI 10.1007/sNNNNN-... or 10.1038/sNNNNN-...)
                    https://media.springernature.com/w306/springer-static/cover/journal/NNNNN.jpg
@@ -54,6 +57,9 @@ RETRY_AFTER = timedelta(days=30)
 PHOTOS = ROOT / "data" / "photos"
 PHOTO_MAX_AGE = timedelta(days=30)
 UA = "publication-data/1.0 (journal cover thumbnails; one request per journal, cached)"
+# Only for links you paste into manual_review.json (some image hosts refuse non-browser agents).
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 
 
 def cover_key(m: dict) -> str | None:
@@ -92,7 +98,8 @@ def venues() -> dict[str, dict]:
         name = html.unescape((m.get("container-title") or [""])[0]) or html.unescape((m.get("title") or [""])[0])
         out.setdefault(key, {"name": name or key, "aliases": [i.upper() for i in m.get("ISSN") or []],
                              "publisher": m.get("publisher") or "", "doi": m.get("DOI") or "",
-                             "links": [l.get("URL") or "" for l in m.get("link") or []], "kind": "published"})
+                             "links": [l.get("URL") or "" for l in m.get("link") or []], "kind": "published",
+                             "type": m.get("type") or ""})
     known = {a for v in out.values() for a in v["aliases"]}
     for p in sorted((ROOT / "data" / "journals").glob("*.json")):
         j = json.loads(p.read_text(encoding="utf-8"))
@@ -101,7 +108,7 @@ def venues() -> dict[str, dict]:
             continue
         known |= set(issns)
         out[issns[0]] = {"name": html.unescape(j["title"]), "aliases": issns, "publisher": j.get("publisher") or "",
-                         "doi": "", "links": [], "kind": "reviewed"}
+                         "doi": "", "links": [], "kind": "reviewed", "type": "journal-article"}
     return out
 
 
@@ -161,6 +168,93 @@ def save(img_bytes: bytes, dest: Path, size: tuple[int, int] = SIZE) -> None:
         .save(dest, "JPEG", quality=84, optimize=True)
 
 
+SVG_NS = "http://www.w3.org/2000/svg"
+XLINK_NS = "http://www.w3.org/1999/xlink"
+RASTER_EXT = (".jpg", ".jpeg", ".png", ".webp", ".gif")
+
+
+def clean_svg(raw: bytes) -> bytes:
+    """Make an SVG safe to serve and the same 3:4 shape as the other covers:
+    no scripts, event handlers, embedded HTML or external links; drawn at
+    240x320 and center-cropped like the JPEG covers ("slice")."""
+    import xml.etree.ElementTree as ET
+    text = raw.decode("utf-8", errors="replace")
+    if "<!ENTITY" in text or "<!DOCTYPE" in text.upper() and "[" in text.split(">", 2)[0]:
+        raise ValueError("SVG with DOCTYPE entities is not accepted")
+    ET.register_namespace("", SVG_NS)
+    ET.register_namespace("xlink", XLINK_NS)
+    root = ET.fromstring(text)
+    if root.tag.rsplit("}", 1)[-1] != "svg":
+        raise ValueError("not an SVG")
+    for parent in list(root.iter()):
+        for child in list(parent):
+            if child.tag.rsplit("}", 1)[-1].lower() in ("script", "foreignobject", "iframe", "object", "embed"):
+                parent.remove(child)
+    for el in root.iter():
+        for a in list(el.attrib):
+            local = a.rsplit("}", 1)[-1].lower()
+            v = el.attrib[a].strip().lower()
+            if local.startswith("on") or (local == "href" and not (v.startswith("#") or v.startswith("data:image/"))):
+                del el.attrib[a]
+    if "viewBox" not in root.attrib:
+        w, h = (re.match(r"[\d.]+", root.attrib.get(k, "")) for k in ("width", "height"))
+        if w and h:
+            root.set("viewBox", f"0 0 {w.group()} {h.group()}")
+    root.set("width", str(SIZE[0]))
+    root.set("height", str(SIZE[1]))
+    root.set("preserveAspectRatio", "xMidYMid slice")
+    return ET.tostring(root, encoding="utf-8", xml_declaration=True)
+
+
+def is_svg(raw: bytes, hint: str = "") -> bool:
+    return "svg" in hint.lower() or raw.lstrip()[:200].lower().startswith((b"<svg", b"<?xml"))
+
+
+def store(raw: bytes, key: str, hint: str = "") -> str:
+    """Save a cover as data/covers/<key>.jpg (any raster image, incl. WebP / GIF)
+    or data/covers/<key>.svg (sanitized). Returns the file name."""
+    jpg, svg = OUT / f"{key}.jpg", OUT / f"{key}.svg"
+    if is_svg(raw, hint):
+        svg.write_bytes(clean_svg(raw))
+        jpg.unlink(missing_ok=True)
+        return svg.name
+    save(raw, jpg)
+    svg.unlink(missing_ok=True)
+    return jpg.name
+
+
+def has_cover(name: str) -> bool:
+    return (OUT / f"{name}.jpg").exists() or (OUT / f"{name}.svg").exists()
+
+
+REVIEW = ROOT / "manual_review.json"
+HOW_TO = [
+    "Covers the pipeline could not find by itself. For each entry, either:",
+    "  (a) paste a direct link to the image into image_url (jpg, png, webp, gif or svg), or",
+    "  (b) save the image at the path in put_file_at (any of those extensions).",
+    "Commit + push (git pull first: the daily run also updates this file). The next run picks it up,",
+    "crops it to the same 3:4 size as the other covers, and sets status to done.",
+    "A done entry stays so you can change its image_url later. If status says error, use (b) instead:",
+    "some publisher sites (Taylor & Francis, SAGE, ACM) block downloads by scripts.",
+]
+
+
+def why(j: dict) -> str:
+    p = j["publisher"].lower()
+    if any(x in p for x in ("taylor", "informa", "sage", "association for computing", "acm")):
+        return "Publisher site blocks automated downloads"
+    if "ieee" in p:
+        return "IEEE lists no working cover image for it"
+    return "No automatic cover source for this publisher"
+
+
+def kind_label(j: dict) -> str:
+    if j["kind"] == "reviewed":
+        return "journal you review for"
+    return {"journal-article": "journal you published in", "proceedings-article": "conference",
+            "edited-book": "report / book", "book-chapter": "book"}.get(j["type"], j["type"] or "venue")
+
+
 def fetch_photos(session: requests.Session) -> None:
     prof_p = ROOT / "data" / "scholar" / "profile.json"
     people = json.loads(prof_p.read_text(encoding="utf-8")).get("co_authors") or [] if prof_p.exists() else []
@@ -186,6 +280,31 @@ def fetch_photos(session: requests.Session) -> None:
     print(f"Co-author photos: {got} fetched, {kept} kept")
 
 
+def write_review(all_venues: dict, index: dict, missing: dict, urls: dict, errors: dict) -> None:
+    """manual_review.json: venues still without a cover (status needed / error),
+    plus those covered from a link you gave (status done, so the link can be changed).
+    Your image_url values are kept. Written only when something changed."""
+    keys = sorted(set(missing) | set(errors) | {k for k, v in index.items() if v.get("source") == "manual-url"})
+    entries = []
+    for k in keys:
+        j = all_venues.get(k)
+        if not j:
+            continue
+        done = k not in missing and k not in errors
+        entries.append({
+            "key": k,
+            "name": j["name"],
+            "kind": kind_label(j),
+            "why": "Cover added from your image_url" if done else why(j),
+            "image_url": urls.get(k, ""),
+            "put_file_at": f"site/covers/{k}.jpg   (or .png / .webp / .gif / .svg)",
+            "status": "done" if done else errors.get(k, "needed"),
+        })
+    text = json.dumps({"how_to": HOW_TO, "covers": entries}, indent=2, ensure_ascii=False) + "\n"
+    if not REVIEW.exists() or REVIEW.read_text(encoding="utf-8") != text:
+        REVIEW.write_text(text, encoding="utf-8")
+
+
 def main() -> None:
     load_dotenv(ROOT / ".env")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -196,17 +315,24 @@ def main() -> None:
     session = requests.Session()
     session.headers["User-Agent"] = UA
     fetched = skipped = 0
+    review = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else {}
+    urls = {e["key"]: (e.get("image_url") or "").strip() for e in review.get("covers", []) if e.get("key")}
+    errors: dict[str, str] = {}
+    all_venues = venues()
 
-    for key, j in venues().items():
-        dest = OUT / f"{key}.jpg"
+    for key, j in all_venues.items():
         names = [key] + j["aliases"]
         manual = next((f for n in names for f in MANUAL.glob(f"{n}.*")
-                       if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")), None)
+                       if f.suffix.lower() in RASTER_EXT + (".svg",)), None)
         if manual:
             raw = manual.read_bytes()
             digest = hashlib.sha256(raw).hexdigest()[:16]  # content, not mtime (fresh checkouts)
-            if not dest.exists() or index.get(key, {}).get("sha") != digest:
-                save(raw, dest)
+            if not has_cover(key) or index.get(key, {}).get("sha") != digest:
+                try:
+                    store(raw, key, manual.suffix)
+                except Exception as e:  # unreadable image / rejected SVG
+                    errors[key] = f"error: {manual.name} could not be read ({type(e).__name__}: {e})"[:200]
+                    continue
                 index[key] = {"name": j["name"], "source": "manual", "sha": digest}
                 missing.pop(key, None)
                 print(f"  manual   {j['name']}")
@@ -214,7 +340,32 @@ def main() -> None:
             else:
                 skipped += 1
             continue
-        if any((OUT / f"{n}.jpg").exists() for n in names):
+        url = urls.get(key)
+        if url and missing.get(key, {}).get("failed_url") == url:  # same broken link: wait for a new one
+            errors[key] = missing[key].get("failed_error") or "error: image_url failed"
+            skipped += 1
+            continue
+        if url and not (index.get(key, {}).get("url") == url and has_cover(key)):
+            try:
+                r = session.get(url, timeout=30, headers={"User-Agent": BROWSER_UA})
+                ok = r.status_code == 200 and (r.headers.get("content-type", "").startswith("image/")
+                                               or is_svg(r.content))
+                if not ok:
+                    raise ValueError(f"HTTP {r.status_code}, {r.headers.get('content-type', '?').split(';')[0]}"
+                                     " (not an image; the site may block scripts: save the file instead)")
+                store(r.content, key, r.headers.get("content-type", "") + url.split("?")[0][-4:])
+            except Exception as e:
+                errors[key] = f"error: image_url failed: {e}"[:200]
+                missing.setdefault(key, {"name": j["name"], "publisher": j["publisher"], "kind": j["kind"],
+                                         "tried": now.isoformat(timespec="seconds")})
+                missing[key].update({"failed_url": url, "failed_error": errors[key]})
+                continue
+            index[key] = {"name": j["name"], "source": "manual-url", "url": url}
+            missing.pop(key, None)
+            print(f"  link     {j['name']}")
+            fetched += 1
+            continue
+        if any(has_cover(n) for n in names):
             skipped += 1
             continue
         last = missing.get(key, {}).get("tried")
@@ -227,7 +378,7 @@ def main() -> None:
             except requests.RequestException:
                 continue
             if r.status_code == 200 and r.headers.get("content-type", "").startswith("image/") and len(r.content) > 1500:
-                save(r.content, dest)
+                store(r.content, key, r.headers.get("content-type", ""))
                 index[key] = {"name": j["name"], "source": source}
                 missing.pop(key, None)
                 print(f"  {source:9}{j['name']}")
@@ -239,8 +390,10 @@ def main() -> None:
 
     index_p.write_text(json.dumps(dict(sorted(index.items())), indent=2, ensure_ascii=False), encoding="utf-8")
     missing_p.write_text(json.dumps(dict(sorted(missing.items())), indent=2, ensure_ascii=False), encoding="utf-8")
+    write_review(all_venues, index, missing, urls, errors)
     print(f"Covers: {fetched} fetched, {skipped} cached, {len(missing)} without a cover"
-          + "".join(f"\n  no cover: {m['name']} -> add site/covers/{i}.jpg" for i, m in missing.items()))
+          + "".join(f"\n  no cover: {m['name']} -> see manual_review.json ({i})" for i, m in missing.items())
+          + "".join(f"\n  {k}: {e}" for k, e in errors.items()))
     fetch_photos(session)
 
 
