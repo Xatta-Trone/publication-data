@@ -5,7 +5,7 @@ keyed by its first Crossref ISSN. Covers come from, in order:
 
   1. site/covers/<ISSN>.(jpg|jpeg|png|webp)   a file you add by hand (any of the
      journal's ISSNs); use this for publishers without a public cover URL
-     (Taylor & Francis, SAGE, IEEE, ACM). Re-processed when the file changes.
+     (Taylor & Francis, SAGE, IEEE, ACM). Re-processed when the file content changes.
   2. Elsevier      https://ars.els-cdn.com/content/image/X<ISSN digits>.jpg
   3. Springer / Nature (DOI 10.1007/sNNNNN-... or 10.1038/sNNNNN-...)
                    https://media.springernature.com/w306/springer-static/cover/journal/NNNNN.jpg
@@ -31,6 +31,7 @@ Refreshed after 30 days; on failure the old photo (or the remote URL) is used.
 
 from __future__ import annotations
 
+import hashlib
 import html
 import io
 import json
@@ -202,9 +203,11 @@ def main() -> None:
         manual = next((f for n in names for f in MANUAL.glob(f"{n}.*")
                        if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")), None)
         if manual:
-            if not dest.exists() or index.get(key, {}).get("source") != "manual"                     or manual.stat().st_mtime > dest.stat().st_mtime:
-                save(manual.read_bytes(), dest)
-                index[key] = {"name": j["name"], "source": "manual"}
+            raw = manual.read_bytes()
+            digest = hashlib.sha256(raw).hexdigest()[:16]  # content, not mtime (fresh checkouts)
+            if not dest.exists() or index.get(key, {}).get("sha") != digest:
+                save(raw, dest)
+                index[key] = {"name": j["name"], "source": "manual", "sha": digest}
                 missing.pop(key, None)
                 print(f"  manual   {j['name']}")
                 fetched += 1

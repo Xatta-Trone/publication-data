@@ -17,11 +17,13 @@
   },
   "0360-0300": {
     "name": "ACM Computing Surveys",
-    "source": "manual"
+    "source": "manual",
+    "sha": "f50ec582d8607949"
   },
   "0361-1981": {
     "name": "Transportation Research Record: Journal of the Transportation Research Board",
-    "source": "manual"
+    "source": "manual",
+    "sha": "10e8471f8eb38780"
   },
   "0925-2312": {
     "name": "Neurocomputing",
@@ -57,7 +59,8 @@
   },
   "1943-9962": {
     "name": "Journal of Transportation Safety & Security",
-    "source": "manual"
+    "source": "manual",
+    "sha": "95b285ae5eef836f"
   },
   "2045-2322": {
     "name": "Scientific Reports",
@@ -73,7 +76,8 @@
   },
   "2324-9935": {
     "name": "Transportmetrica A: Transport Science",
-    "source": "manual"
+    "source": "manual",
+    "sha": "b2358d995896356b"
   },
   "2352-7110": {
     "name": "SoftwareX",
