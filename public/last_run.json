@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-30T19:29:14+00:00",
-  "finished_at": "2026-11-30T19:29:18+00:00",
+  "started_at": "2026-11-30T20:58:45+00:00",
+  "finished_at": "2026-11-30T20:58:47+00:00",
   "ok": true,
   "steps": [
     {
@@ -31,7 +31,13 @@
       "step": "fetch_scholar.py",
       "critical": false,
       "ok": true,
-      "last_line": "}"
+      "last_line": "Cached copy is 1.5 h old (< 20 h); not contacting Scholar. Use --refresh to force."
+    },
+    {
+      "step": "fetch_covers.py",
+      "critical": false,
+      "ok": true,
+      "last_line": "Co-author photos: 0 fetched, 3 kept"
     },
     {
       "step": "summarize.py",
@@ -59,26 +65,9 @@
     "preprints_moved_off": [],
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics": {
-        "from": null,
-        "to": 0
-      },
-      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
-        "from": 61,
-        "to": 62
-      },
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 143,
-        "to": 147
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 420,
-        "to": 425
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 818,
+      "from": 828,
       "to": 828
     }
   }
