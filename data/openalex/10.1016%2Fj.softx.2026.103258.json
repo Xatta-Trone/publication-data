@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-11-29T15:42:08+00:00",
+  "fetched_at": "2026-11-30T19:29:15+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -79,7 +79,7 @@
       {
         "author_position": "first",
         "author": {
-          "id": "https://openalex.org/A5117855305",
+          "id": "https://openalex.org/A5121749537",
           "display_name": "Md Monzurul Islam",
           "type": null,
           "orcid": "https://orcid.org/0009-0007-3670-6100",
@@ -293,7 +293,7 @@
     "countries_distinct_count": 1,
     "institutions_distinct_count": 1,
     "corresponding_author_ids": [
-      "https://openalex.org/A5117855305"
+      "https://openalex.org/A5121749537"
     ],
     "corresponding_institution_ids": [
       "https://openalex.org/I13511017"
@@ -1306,7 +1306,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7240040549",
     "counts_by_year": [],
-    "updated_date": "2026-11-29T10:15:13.290424",
+    "updated_date": "2026-11-30T10:53:49.223530",
     "created_date": "2026-11-27T00:00:00"
   }
 }

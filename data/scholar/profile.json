@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 818,
-      "recent": 816
+      "all": 828,
+      "recent": 826
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 193,
-    "2026": 592
+    "2026": 601
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 420,
+      "citations": 425,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -38,7 +38,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "venue": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "year": 2025,
-      "citations": 143,
+      "citations": 147,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
       "scholar_id": "edkjFpwAAAAJ:Se3iqnhoufwC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC"
@@ -58,7 +58,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "venue": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "year": 2026,
-      "citations": 61,
+      "citations": 62,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
       "scholar_id": "edkjFpwAAAAJ:9ZlFYXVOiuMC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC"
@@ -204,6 +204,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:aqlVkmm33-oC"
     },
     {
+      "title": "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics",
+      "authors": "MM Islam, S Somvanshi, S Das",
+      "venue": "SoftwareX 36, 103258, 2026",
+      "year": 2026,
+      "citations": null,
+      "cited_by_url": null,
+      "scholar_id": "edkjFpwAAAAJ:O3NaXMp0MMsC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:O3NaXMp0MMsC"
+    },
+    {
       "title": "Crash Severity in Automated Vehicle Collisions: A Texas-Based Investigation Across Automation Levels",
       "authors": "G Chhetri, MM Islam, S Das",
       "venue": "Data Science for Transportation 8 (3), 28, 2026",
@@ -324,8 +334,8 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:-f6ydRqryjwC"
     }
   ],
-  "article_count": 30,
+  "article_count": 31,
   "maybe_truncated": false,
   "source": "serpapi",
-  "fetched_at": "2026-11-28T17:35:50+00:00"
+  "fetched_at": "2026-11-30T19:29:18+00:00"
 }

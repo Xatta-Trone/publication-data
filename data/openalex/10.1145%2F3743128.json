@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-11-29T15:42:08+00:00",
+  "fetched_at": "2026-11-30T19:29:15+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -169,7 +169,7 @@
       {
         "author_position": "middle",
         "author": {
-          "id": "https://openalex.org/A5117855305",
+          "id": "https://openalex.org/A5121749537",
           "display_name": "Md Monzurul Islam",
           "type": null,
           "orcid": "https://orcid.org/0009-0007-3670-6100",
@@ -305,18 +305,18 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 67.0063,
+    "fwci": 67.0454,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 392,
+    "cited_by_count": 394,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99946571,
+      "value": 0.99946569,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
     "cited_by_percentile_year": {
-      "min": 96,
+      "min": 99,
       "max": 100
     },
     "biblio": {
@@ -1231,7 +1231,7 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 260
+        "cited_by_count": 262
       },
       {
         "year": 2025,
@@ -1242,7 +1242,7 @@
         "cited_by_count": 4
       }
     ],
-    "updated_date": "2026-11-29T10:15:13.290424",
+    "updated_date": "2026-11-30T10:53:49.223530",
     "created_date": "2025-10-10T00:00:00"
   }
 }

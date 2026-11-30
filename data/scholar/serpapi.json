@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 420,
+        "value": 425,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -54,7 +54,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "publication": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "cited_by": {
-        "value": 143,
+        "value": 147,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
         "serpapi_link": "https://serpapi.com/search.json?cites=12968088412087250640&engine=google_scholar&hl=en",
         "cites_id": "12968088412087250640"
@@ -82,7 +82,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "publication": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "cited_by": {
-        "value": 61,
+        "value": 62,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
         "serpapi_link": "https://serpapi.com/search.json?cites=16180889669264754033&engine=google_scholar&hl=en",
         "cites_id": "16180889669264754033"
@@ -286,6 +286,17 @@
       "year": "2026"
     },
     {
+      "title": "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:O3NaXMp0MMsC",
+      "citation_id": "edkjFpwAAAAJ:O3NaXMp0MMsC",
+      "authors": "MM Islam, S Somvanshi, S Das",
+      "publication": "SoftwareX 36, 103258, 2026",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2026"
+    },
+    {
       "title": "Crash Severity in Automated Vehicle Collisions: A Texas-Based Investigation Across Automation Levels",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:isC4tDSrTZIC",
       "citation_id": "edkjFpwAAAAJ:isC4tDSrTZIC",
@@ -420,8 +431,8 @@
     "table": [
       {
         "citations": {
-          "all": 818,
-          "since_2021": 816
+          "all": 828,
+          "since_2021": 826
         }
       },
       {
@@ -448,7 +459,7 @@
       },
       {
         "year": 2026,
-        "citations": 592
+        "citations": 601
       }
     ]
   },
