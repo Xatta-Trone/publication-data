@@ -156,6 +156,25 @@ h2 { font: 600 20px/1.3 var(--serif); margin: 0 0 4px; }
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 14px 16px; box-shadow: var(--shadow);
 }
+.pub.has-cover { display: grid; grid-template-columns: 60px 1fr; gap: 14px; }
+.pub-body { min-width: 0; }
+/* Journal covers: every image is 3:4 (cropped by pipeline/fetch_covers.py) */
+.cover { display: block; width: 60px; aspect-ratio: 3 / 4; border-radius: 4px; object-fit: cover;
+  background: var(--surface-2); border: 1px solid var(--border); }
+.cover.ph { display: flex; align-items: center; justify-content: center; padding: 4px; overflow: hidden;
+  font: 600 8.5px/1.2 var(--serif); color: var(--text-2); text-align: center; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .pub.has-cover { grid-template-columns: 44px 1fr; gap: 10px; } .cover { width: 44px; } .cover.ph { font-size: 6.5px; } }
+.cover-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 16px 14px; }
+.cover-grid figure { margin: 0; }
+.cover-grid .cover { width: 100%; border-radius: 6px; box-shadow: var(--shadow); }
+.cover-grid .cover.ph { font-size: 13px; padding: 10px; }
+.cover-grid figcaption { font-size: 13px; line-height: 1.35; margin-top: 8px; color: var(--text); }
+.cover-grid figcaption span { display: block; color: var(--text-3); font-size: 12px; margin-top: 2px; }
+.other-venues { margin-top: 18px; font-size: 13px; color: var(--text-2); }
+.avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; flex: none; background: var(--surface-2);
+  display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: var(--text-2);
+  vertical-align: middle; }
+.who { display: inline-flex; align-items: center; gap: 8px; }
 .pub .t { font: 600 16px/1.4 var(--serif); margin: 0 0 4px; }
 .pub .t a { color: var(--text); }
 .pub .t a:hover { color: var(--accent-ink); }
@@ -267,7 +286,7 @@ footer ul { padding-left: 18px; margin: 6px 0; }
   <section id="journals">
     <h2>Journals</h2>
     <p class="section-note">Where the counted publications appeared.</p>
-    <div class="card tbl-wrap"><table id="journal-table"></table></div>
+    <div class="card"><div class="cover-grid" id="journal-grid"></div><p class="other-venues" id="other-venues"></p></div>
   </section>
 
   <section id="coauthors">
@@ -394,11 +413,30 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     const pre = preLinks.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener" title="${esc(l.label || "")}">Preprint${l.label ? ` (${esc(l.label.replace(/ Electronic Journal$/, ""))})` : ""}</a>`).join("");
     const abs = p.abstract ? `<details class="abs"><summary>Abstract</summary><p>${esc(p.abstract)}</p></details>` : "";
     const href = p.url || (p.doi ? `https://doi.org/${p.doi}` : p.scholar_url);
-    return `<li class="pub">
+    const cover = preprint ? "" : coverHtml(p.cover, p.venue);
+    return `<li class="pub${cover ? " has-cover" : ""}">${cover}<div class="pub-body">
       <p class="t">${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</p>
       <p class="au">${authorsHtml(p)}</p>
       <div class="meta">${venue}${vol ? `<span>${vol}</span>` : ""}${date ? `<span>${esc(date)}</span>` : ""}
-        ${kind}${posChip}${citeTxt}${oa}${doi}${pre}${sch}</div>${abs}</li>`;
+        ${kind}${posChip}${citeTxt}${oa}${doi}${pre}${sch}</div>${abs}</div></li>`;
+  }
+
+  // Journal cover, or a plain tile with the venue name when there is none.
+  function coverHtml(src, venue) {
+    if (!venue && !src) return "";
+    const ph = `<span class="cover ph" aria-hidden="true">${esc((venue || "").replace(/:.*$/, ""))}</span>`;
+    return src
+      ? `<img class="cover" src="${esc(src)}" alt="" loading="lazy" onerror="this.outerHTML=this.dataset.ph" data-ph="${esc(ph)}">`
+      : ph;
+  }
+
+  // Co-author photo from their Google Scholar profile, or initials.
+  function avatarHtml(r, size = 28) {
+    const ini = esc(r.name.split(/\s+/).filter(Boolean).map((w) => w[0]).filter((c) => /\p{Lu}/u.test(c)).slice(0, 2).join(""));
+    const ph = `<span class="avatar" style="width:${size}px;height:${size}px" aria-hidden="true">${ini}</span>`;
+    return r.photo
+      ? `<img class="avatar" style="width:${size}px;height:${size}px" src="${esc(r.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.dataset.ph" data-ph="${esc(ph)}">`
+      : ph;
   }
 
   function renderOverview(sum, pubs, pre, rev) {
@@ -441,7 +479,7 @@ footer ul { padding-left: 18px; margin: 6px 0; }
       .sort((a, b) => b.papers_they_are_first - a.papers_they_are_first || b.papers - a.papers).slice(0, 2);
     $("#top-coauthors").innerHTML = top.length
       ? `<h4>Most often first author when I'm not</h4>` + top.map((r) =>
-          `<div><span>${esc(r.name)}</span><b>${r.papers_they_are_first} <span class="s" style="font-weight:400">papers</span></b></div>`).join("") +
+          `<div style="align-items:center"><span class="who">${avatarHtml(r, 32)}${esc(r.name)}</span><b>${r.papers_they_are_first} <span class="s" style="font-weight:400">papers</span></b></div>`).join("") +
         `<a href="#coauthors" style="font-size:12px">All ${fmt(sum.co_authors.unique)} co-authors →</a>`
       : "";
   }
@@ -470,11 +508,12 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     const rows = Object.entries(sum.journals || {});
     const max = Math.max(...rows.map((r) => r[1]), 1);
     const other = Object.entries(sum.other_venues || {});
-    $("#journal-table").innerHTML =
-      `<thead><tr><th>Journal</th><th class="n">Articles</th></tr></thead><tbody>` +
-      rows.map(([j, n]) => `<tr><td>${esc(j)}</td><td class="n"><span class="inline-bar" style="width:${(n / max) * 80}px"></span>${n}</td></tr>`).join("") +
-      other.map(([j, n]) => `<tr><td style="color:var(--text-2)">${esc(j.replace(/ \(([^)]+)\)$/, (_, t) => ` (${typeLabel(t)})`))}</td><td class="n">${n}</td></tr>`).join("") +
-      `</tbody>`;
+    const covers = sum.journal_covers || {};
+    $("#journal-grid").innerHTML = rows.map(([j, n]) =>
+      `<figure>${coverHtml(covers[j], j)}<figcaption>${esc(j)}<span>${n} article${n === 1 ? "" : "s"}</span></figcaption></figure>`).join("");
+    $("#other-venues").innerHTML = other.length
+      ? `Also in: ` + other.map(([j, n]) => `${esc(j.replace(/^None \(([^)]+)\)$/, (_, t) => typeLabel(t)).replace(/ \(([^)]+)\)$/, (_, t) => ` (${typeLabel(t)})`))}${n > 1 ? ` ×${n}` : ""}`).join(" · ")
+      : "";
   }
 
   function renderCoauthors(sum) {
@@ -488,7 +527,7 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     const max = Math.max(...ca.list.map((r) => r.papers), 1);
     $("#coauthor-table").innerHTML =
       `<thead><tr><th>Co-author</th><th class="n">Papers together</th><th class="n">When I'm not first</th><th class="n">They're first author</th></tr></thead><tbody>` +
-      ca.list.map((r) => `<tr><td>${r.orcid ? `<a href="https://orcid.org/${esc(r.orcid)}">${esc(r.name)}</a>` : esc(r.name)}</td>` +
+      ca.list.map((r) => `<tr><td><span class="who">${avatarHtml(r, 24)}${r.orcid ? `<a href="https://orcid.org/${esc(r.orcid)}">${esc(r.name)}</a>` : esc(r.name)}</span></td>` +
         `<td class="n"><span class="inline-bar" style="width:${(r.papers / max) * 80}px"></span>${r.papers}</td>` +
         `<td class="n">${r.papers_i_am_not_first || ""}</td><td class="n">${r.papers_they_are_first || ""}</td></tr>`).join("") +
       `</tbody>`;

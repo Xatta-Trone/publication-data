@@ -109,6 +109,12 @@ def title_key(s: str | None) -> str:
     return " ".join(re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s or "").lower()).split())
 
 
+def cover_path(cr: dict | None) -> str | None:
+    """Relative URL of the journal cover (pipeline/fetch_covers.py), if there is one."""
+    issn = ((cr or {}).get("ISSN") or [""])[0].upper()
+    return f"covers/{issn}.jpg" if issn and (DATA / "covers" / f"{issn}.jpg").exists() else None
+
+
 def load_scholar() -> dict | None:
     p = DATA / "scholar" / "profile.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
@@ -265,7 +271,7 @@ def author_list(work: dict, cr: dict | None) -> tuple[list[dict], str]:
             if (c.get("role") or "author") == "author"], "orcid"
 
 
-def co_author_counts(pubs: list[dict]) -> dict:
+def co_author_counts(pubs: list[dict], scholar_co: list[dict] | None = None) -> dict:
     """Count papers per co-author (counted works only; organisations skipped).
 
     The same person is grouped by ORCID iD; otherwise by name, matched with
@@ -307,6 +313,19 @@ def co_author_counts(pubs: list[dict]) -> dict:
              **{k: e[k] for k in ("papers", "papers_i_am_not_first", "papers_they_are_first")}}
             for e in people.values()]
     rows.sort(key=lambda r: (-r["papers"], -r["papers_i_am_not_first"], r["name"]))
+
+    # Photo and profile link from the Scholar "Co-authors" sidebar, matched by
+    # first + last name ("Mahmuda Mimi" = "Mahmuda Sultana Mimi"; ", Ph.D." dropped).
+    def fl(name: str) -> str | None:
+        t = norm_name(name.split(",")[0]).split()
+        return f"{t[0]} {t[-1]}" if len(t) > 1 else None
+    by_fl = {fl(c["name"]): c for c in scholar_co or [] if c.get("name") and fl(c["name"])}
+    for r in rows:
+        c = by_fl.get(fl(r["name"]))
+        r["scholar_user"] = c.get("scholar_user") if c else None
+        # own copy (pipeline/fetch_covers.py) when there is one, else Google's URL
+        local = c and c.get("scholar_user") and DATA / "photos" / f"{c['scholar_user']}.jpg"
+        r["photo"] = f"photos/{local.name}" if local and local.exists() else (c.get("photo") if c else None)
     return {
         "unique": len(rows),
         "unique_when_i_am_not_first": sum(r["papers_i_am_not_first"] > 0 for r in rows),
@@ -473,6 +492,7 @@ def main() -> None:
             "issue": (cr or {}).get("issue"),
             "pages": (cr or {}).get("page") or (cr or {}).get("article-number"),
             "publisher": (cr or {}).get("publisher"),
+            "cover": cover_path(cr) if row["type"] == "journal-article" else None,
             "abstract": abstract,
             "abstract_source": abstract_src,
             "openalex_id": (oa or {}).get("id"),
@@ -574,9 +594,10 @@ def main() -> None:
         "by_type": dict(Counter(r["type"] for r in rows)),
         "unique_journals": len({r["venue"] for r in journals if r["venue"]}),
         "journals": dict(Counter(r["venue"] for r in journals).most_common()),
+        "journal_covers": {p["venue"]: p["cover"] for p in pubs if p.get("cover")},
         "other_venues": dict(Counter(f'{r["venue"]} ({r["type"]})' for r in other).most_common()),
         "citations": citation_summary(rows),
-        "co_authors": co_author_counts(pubs),
+        "co_authors": co_author_counts(pubs, (scholar or {}).get("co_authors")),
         "scholar_profile": {k: scholar[k] for k in ("name", "profile_url", "metrics", "citations_per_year",
                                                     "article_count", "fetched_at")} if scholar else None,
         "scholar_only_works": {"total": len(scholar_only),

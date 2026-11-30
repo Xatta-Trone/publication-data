@@ -1,0 +1,42 @@
+{
+  "0001-4575": {
+    "journal": "Accident Analysis & Prevention",
+    "source": "elsevier"
+  },
+  "0022-4375": {
+    "journal": "Journal of Safety Research",
+    "source": "elsevier"
+  },
+  "0264-2751": {
+    "journal": "Cities",
+    "source": "elsevier"
+  },
+  "0925-2312": {
+    "journal": "Neurocomputing",
+    "source": "elsevier"
+  },
+  "0967-070X": {
+    "journal": "Transport Policy",
+    "source": "elsevier"
+  },
+  "1570-761X": {
+    "journal": "Bulletin of Earthquake Engineering",
+    "source": "springer"
+  },
+  "2045-2322": {
+    "journal": "Scientific Reports",
+    "source": "springer"
+  },
+  "2046-0430": {
+    "journal": "International Journal of Transportation Science and Technology",
+    "source": "elsevier"
+  },
+  "2352-7110": {
+    "journal": "SoftwareX",
+    "source": "elsevier"
+  },
+  "2948-135X": {
+    "journal": "Data Science for Transportation",
+    "source": "springer"
+  }
+}

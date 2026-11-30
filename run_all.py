@@ -7,6 +7,7 @@ the previous data):
     fetch_openalex.py     optional   citations / abstracts (refetched when stale)
     fetch_journals.py     optional   names for new peer-review ISSNs (cached)
     fetch_scholar.py      optional   Scholar profile: citations + new preprints
+    fetch_covers.py       optional   journal covers + co-author photos (cached)
     summarize.py          critical   (1st pass writes the Scholar-only list)
     fetch_other_works.py  optional   full authors for new Scholar-only works (cached)
     summarize.py          critical   (2nd pass merges them)
@@ -39,6 +40,7 @@ STEPS = [
     ("fetch_openalex.py", False),
     ("fetch_journals.py", False),
     ("fetch_scholar.py", False),
+    ("fetch_covers.py", False),
     ("summarize.py", True),
     ("fetch_other_works.py", False),
     ("summarize.py", True),
@@ -111,6 +113,14 @@ def build_public(last_run: dict) -> None:
     (PUBLIC / "last_run.json").write_text(json.dumps(last_run, indent=2, ensure_ascii=False), encoding="utf-8")
     # The viewer page (site/index.html) reads the JSON files next to it.
     shutil.copy2(ROOT / "site" / "index.html", PUBLIC / "index.html")
+    # Journal covers (pipeline/fetch_covers.py), referenced as covers/<ISSN>.jpg.
+    (PUBLIC / "covers").mkdir(exist_ok=True)
+    for f in (DATA / "covers").glob("*.jpg"):
+        shutil.copy2(f, PUBLIC / "covers" / f.name)
+    # Co-author profile photos (same step), referenced as photos/<scholar user>.jpg.
+    (PUBLIC / "photos").mkdir(exist_ok=True)
+    for f in (DATA / "photos").glob("*.jpg"):
+        shutil.copy2(f, PUBLIC / "photos" / f.name)
     (PUBLIC / ".nojekyll").write_text("", encoding="utf-8")
 
 

@@ -95,6 +95,21 @@ def parse(html: str, user: str) -> dict:
             "scholar_url": urljoin(BASE, href) if href else None,
         })
 
+    # The "Co-authors" sidebar: people the owner listed, with their profile photo.
+    co_authors = []
+    for li in soup.select("#gsc_rsb_co li"):
+        a = li.select_one(".gsc_rsb_a_desc a")
+        if not a:
+            continue
+        img = li.select_one("img")
+        ext = li.select_one(".gsc_rsb_a_ext")
+        co_authors.append({
+            "name": a.get_text(strip=True),
+            "scholar_user": (parse_qs(urlparse(a.get("href") or "").query).get("user") or [None])[0],
+            "affiliation": ext.get_text(strip=True) if ext else None,
+            "photo": photo_url((img.get("data-src") or img.get("src")) if img else None),
+        })
+
     name = soup.select_one("#gsc_prf_in")
     return {
         "user": user,
@@ -105,7 +120,15 @@ def parse(html: str, user: str) -> dict:
         "articles": articles,
         "article_count": len(articles),
         "maybe_truncated": len(articles) >= PAGE_SIZE,
+        "co_authors": co_authors,
     }
+
+
+def photo_url(src: str | None) -> str | None:
+    """Scholar profile photo (googleusercontent), or None for the default avatar."""
+    if not src or "view_op=" not in src:
+        return None
+    return urljoin(BASE, src).replace("view_op=tiny_photo", "view_op=view_photo").replace("view_op=small_photo", "view_op=view_photo")
 
 
 def parse_serpapi(j: dict, user: str) -> dict:
@@ -142,6 +165,9 @@ def parse_serpapi(j: dict, user: str) -> dict:
         "articles": articles,
         "article_count": len(articles),
         "maybe_truncated": len(articles) >= PAGE_SIZE,
+        "co_authors": [{"name": c.get("name"), "scholar_user": c.get("author_id"),
+                        "affiliation": c.get("affiliations"), "photo": photo_url(c.get("thumbnail"))}
+                       for c in j.get("co_authors") or []],
     }
 
 

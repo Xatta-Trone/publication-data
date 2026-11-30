@@ -337,5 +337,25 @@
   "article_count": 31,
   "maybe_truncated": false,
   "source": "serpapi",
-  "fetched_at": "2026-11-30T19:29:18+00:00"
+  "fetched_at": "2026-11-30T19:29:18+00:00",
+  "co_authors": [
+    {
+      "name": "Subasish Das",
+      "scholar_user": "qK-YgxAAAAAJ",
+      "affiliation": "Associate Professor, Texas State University and GBD Senior Collaborator (2016-2023)",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=qK-YgxAAAAAJ&citpid=6"
+    },
+    {
+      "name": "Shriyank Somvanshi, Ph.D.",
+      "scholar_user": "JecpxeUAAAAJ",
+      "affiliation": "Engineer II, AtkinsRéalis | Ph.D., Texas State University",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=JecpxeUAAAAJ&citpid=41"
+    },
+    {
+      "name": "Mahmuda Mimi",
+      "scholar_user": "CUmpUkAAAAAJ",
+      "affiliation": "Traffic Mobility Engineer at INDOT",
+      "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=CUmpUkAAAAAJ&citpid=6"
+    }
+  ]
 }

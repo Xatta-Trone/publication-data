@@ -27,6 +27,7 @@ pipeline/             one script per step (each runnable on its own)
   fetch_journals.py     journal name per peer-review ISSN   -> data/journals/<ISSN>.json
   fetch_scholar.py      Scholar profile page (1 request,    -> data/scholar/profile.json
                         SerpApi fallback when blocked)         (+ serpapi.json, serpapi_usage.json)
+  fetch_covers.py       journal covers + co-author photos   -> data/covers/<ISSN>.jpg, data/photos/<user>.jpg
   summarize.py          joins everything                    -> data/publications.json, preprints.json,
                                                                peer_reviews_public.json, summary.json,
                                                                other_works.json, authorship.csv
@@ -42,13 +43,13 @@ and loads `.env` from there. Run them from anywhere.
 
 ## Run order and why
 
-`run_all.py` runs: orcid → crossref → openalex → journals → scholar →
+`run_all.py` runs: orcid → crossref → openalex → journals → scholar → covers →
 **summarize → other_works → summarize**. Summarize runs twice because the first
 pass writes `data/other_works.json` (Scholar entries not on ORCID), which
 `fetch_other_works.py` reads; the second pass merges the looked-up authors.
 
 Critical steps (`fetch_orcid`, `fetch_crossref`, `summarize`) fail the run.
-Optional steps (`openalex`, `journals`, `scholar`, `other_works`) are marked
+Optional steps (`openalex`, `journals`, `scholar`, `covers`, `other_works`) are marked
 "skipped" and the previous cached data is used. Keep that split: a flaky
 enrichment source must never block publishing.
 
@@ -61,6 +62,8 @@ enrichment source must never block publishing.
 | OpenAlex | older than `OPENALEX_MAX_AGE_DAYS` (workflow: 0.8); misses retried daily | same as Crossref |
 | Journal names | never once saved | ISSN, uppercased |
 | Scholar (direct or SerpApi) | older than `SCHOLAR_MAX_AGE_HOURS` (workflow: 20) | single file |
+| Journal covers | never once saved (delete to refresh); misses retried after 30 days; `site/covers/<ISSN>.*` (manual) wins and is re-processed when changed | first Crossref ISSN |
+| Co-author photos | older than 30 days | Scholar user id |
 | Other-works metadata | never once found; misses retried after 7 days | Scholar `citation_for_view` id |
 
 The workflow commits `data/` back to the repo after each run; that is what makes
@@ -110,13 +113,23 @@ the next run incremental on a fresh runner.
   counted publications only; group authors (Crossref author without `family`,
   flagged `org: true`) are skipped. One person = same ORCID iD, else same name
   with spaces removed or same first + last name. Per person: `papers`,
-  `papers_i_am_not_first`, `papers_they_are_first`.
+  `papers_i_am_not_first`, `papers_they_are_first`, plus `scholar_user` and
+  `photo` (relative `photos/<id>.jpg`, or Google's URL) when Scholar lists them.
+- **Covers and photos:** covers come from Elsevier (`ars.els-cdn.com/content/image/X<ISSN>.jpg`)
+  and Springer/Nature (`media.springernature.com/.../cover/journal/<id>.jpg`)
+  only; Taylor & Francis, SAGE, IEEE and ACM have no public URL (T&F returns
+  403), so add those by hand as `site/covers/<ISSN>.jpg`. Every cover is
+  center-cropped to 240×320 (3:4); the page shows a text tile when none exists.
+  Co-author photos are the people in Scholar's "Co-authors" sidebar (parsed from
+  the same single profile request / SerpApi answer, never an extra Scholar page),
+  saved at 96×96 and served from `public/photos/`, matched to `co_authors` by
+  first + last name. Both are copied into `public/` by `build_public`.
 - **Matching Scholar to ORCID works:** normalized title, `SequenceMatcher`
   ratio ≥ 0.92, each Scholar entry used once.
 - **Peer reviews:** publish journal/date/role/publisher only. The reviewed
   manuscript is confidential and is not in the data anyway.
 - **Public output:** only the files in `run_all.PUBLIC_FILES` plus
-  `last_run.json`, `index.html`, `.nojekyll`. No raw API dumps.
+  `last_run.json`, `index.html`, `.nojekyll`, `covers/*.jpg`, `photos/*.jpg`. No raw API dumps.
 
 ## Dates
 
@@ -134,7 +147,8 @@ the next run incremental on a fresh runner.
   date_online, date_issue, date_created, url, authors[{name, orcid, is_me}],
   my_position, volume, issue, pages, citations_scholar, citations_openalex,
   citations_crossref, is_open_access, oa_url, abstract, primary_topic, keywords,
-  citations_by_year, scholar_url, is_preprint, preprint_links[{url, source}]`
+  citations_by_year, scholar_url, is_preprint, preprint_links[{url, source}],
+  cover` (relative `covers/<ISSN>.jpg` or null)
   (earlier versions known to OpenAlex), and `preprint_versions[...]` when a
   preprint from our own list was linked to it.
 - `preprints.json`: same core fields plus `listed_on` (`orcid`/`scholar`),
@@ -144,7 +158,8 @@ the next run incremental on a fresh runner.
   year, role, type, verified_by}]`.
 - `summary.json`: counts (`author_position`, `journals`, `by_type`),
   `co_authors{unique, unique_when_i_am_not_first, papers_i_am_not_first,
-  list[{name, orcid, papers, papers_i_am_not_first, papers_they_are_first}]}`,
+  list[{name, orcid, papers, papers_i_am_not_first, papers_they_are_first,
+  scholar_user, photo}]}`, `journal_covers{venue: path}`,
   `citations{scholar, openalex, crossref}`, `scholar_profile`, `peer_reviews`.
 - `last_run.json`: per-step status and `changes` (new works/preprints/reviews,
   citation changes).
@@ -176,6 +191,10 @@ python -m http.server 8765 --directory public   # view the page at localhost:876
   the daily run uses the SerpApi fallback. If SerpApi is out of budget, the
   run reuses the last Scholar data. Check `last_run.json` → step
   `fetch_scholar.py` and `data/scholar/profile.json → source`.
+- **Covers missing** for Journal of Transportation Safety & Security
+  (1943-9962), Transportmetrica A (2324-9935), IEEE T-ITS (1524-9050), ACM
+  Computing Surveys (0360-0300) and TRR (0361-1981): add `site/covers/<ISSN>.jpg`.
+  `data/covers/_missing.json` always lists the current ones.
 - **Abstracts** are missing for ~half the papers (Elsevier deposits none).
   Could add a hand-maintained overrides file.
 - **Manual overrides** (featured papers, code/data links, corresponding
