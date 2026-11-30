@@ -1,0 +1,12 @@
+{
+  "how_to": [
+    "Covers the pipeline could not find by itself. For each entry, either:",
+    "  (a) paste a direct link to the image into image_url (jpg, png, webp, gif or svg), or",
+    "  (b) save the image at the path in put_file_at (any of those extensions).",
+    "Commit + push (git pull first: the daily run also updates this file). The next run picks it up,",
+    "crops it to the same 3:4 size as the other covers, and sets status to done.",
+    "A done entry stays so you can change its image_url later. If status says error, use (b) instead:",
+    "some publisher sites (Taylor & Francis, SAGE, ACM) block downloads by scripts."
+  ],
+  "covers": []
+}

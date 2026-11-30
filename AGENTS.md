@@ -146,7 +146,10 @@ the next run incremental on a fresh runner.
 - **Peer reviews:** publish journal/date/role/publisher only. The reviewed
   manuscript is confidential and is not in the data anyway.
 - **Public output:** only the files in `run_all.PUBLIC_FILES` plus
-  `last_run.json`, `index.html`, `.nojekyll`, `covers/*.jpg`, `photos/*.jpg`. No raw API dumps.
+  `last_run.json`, `manual_review.json`, `index.html`, `.nojekyll`,
+  `covers/*.jpg|svg`, `photos/*.jpg`. The page shows a "Needs review" tab
+  (with a count) only while `manual_review.json` has entries whose status is
+  not `done`. No raw API dumps.
 
 ## Dates
 

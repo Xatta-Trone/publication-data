@@ -110,6 +110,9 @@ def build_public(last_run: dict) -> None:
     for name, src in PUBLIC_FILES.items():
         if (DATA / src).exists():
             shutil.copy2(DATA / src, PUBLIC / name)
+    # Items waiting for the owner (pipeline/fetch_covers.py); the page shows a tab when any are pending.
+    if (ROOT / "manual_review.json").exists():
+        shutil.copy2(ROOT / "manual_review.json", PUBLIC / "manual_review.json")
     (PUBLIC / "last_run.json").write_text(json.dumps(last_run, indent=2, ensure_ascii=False), encoding="utf-8")
     # The viewer page (site/index.html) reads the JSON files next to it.
     shutil.copy2(ROOT / "site" / "index.html", PUBLIC / "index.html")

@@ -24,6 +24,8 @@
   --chip: #ebe9e4;
   --good: #0b7a3e;
   --good-bg: #e3f3e9;
+  --warn: #8a5300;
+  --warn-bg: #fbefd9;
   --radius: 10px;
   --shadow: 0 1px 2px rgba(0,0,0,.04), 0 1px 1px rgba(0,0,0,.03);
   --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -48,6 +50,8 @@
     --chip: #2a2927;
     --good: #5fd08f;
     --good-bg: #15301f;
+    --warn: #f0b45a;
+    --warn-bg: #33270f;
     --shadow: none;
   }
 }
@@ -57,7 +61,7 @@
   --text: #f0efec; --text-2: #c3c2b7; --text-3: #8e8d85;
   --accent: #6aa7f0; --accent-ink: #8dbcf4; --bar: #3987e5; --bar-hover: #6aa7f0;
   --pos-1: #3987e5; --pos-2: #2b64a8; --pos-3: #24456d;
-  --grid: #2b2a27; --chip: #2a2927; --good: #5fd08f; --good-bg: #15301f; --shadow: none;
+  --grid: #2b2a27; --chip: #2a2927; --good: #5fd08f; --good-bg: #15301f; --warn: #f0b45a; --warn-bg: #33270f; --shadow: none;
 }
 
 * { box-sizing: border-box; }
@@ -207,6 +211,11 @@ tr:last-child td { border-bottom: none; }
 footer { color: var(--text-3); font-size: 13px; padding: 32px 0 48px; border-top: 1px solid var(--border); margin-top: 32px; }
 footer ul { padding-left: 18px; margin: 6px 0; }
 .status-ok { color: var(--good); }
+.chip.warn { background: var(--warn-bg); color: var(--warn); }
+.nav-count { display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 4px; border-radius: 9px;
+  background: var(--warn-bg); color: var(--warn); font-size: 11px; font-weight: 600; text-align: center; line-height: 18px; }
+.review-item .fix { font-size: 13px; color: var(--text-2); margin: 6px 0 0; }
+.review-item code { font-size: 12px; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 .status-skip { color: var(--text-3); }
 .empty { color: var(--text-3); font-style: italic; }
 .err { background: var(--surface); border: 1px solid var(--border); padding: 16px; border-radius: var(--radius); }
@@ -231,6 +240,7 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     <a href="#journals">Journals</a>
     <a href="#coauthors">Co-authors</a>
     <a href="#reviews">Peer reviews</a>
+    <a href="#needs-review" id="nav-review" hidden>Needs review<span class="nav-count" id="nav-review-count"></span></a>
   </div>
 </nav>
 
@@ -317,6 +327,13 @@ footer ul { padding-left: 18px; margin: 6px 0; }
       <div class="cover-grid" id="review-grid"></div>
     </div>
     <div class="card tbl-wrap" style="margin-top:12px"><table id="review-table"></table></div>
+  </section>
+
+  <section id="needs-review" hidden>
+    <h2>Needs review</h2>
+    <p class="section-note">Things the daily run could not do by itself (from <code>manual_review.json</code> in the repo).
+      This section disappears once nothing is pending.</p>
+    <ul class="pubs" id="review-list"></ul>
   </section>
 </main>
 
@@ -597,9 +614,30 @@ footer ul { padding-left: 18px; margin: 6px 0; }
     document.querySelectorAll("main section").forEach((s) => io.observe(s));
   }
 
+  // Pending items from manual_review.json; the tab and section stay hidden when there are none.
+  function renderNeedsReview(mr) {
+    const pending = (mr?.covers || []).filter((e) => e.status !== "done");
+    if (!pending.length) return;
+    $("#nav-review").hidden = false;
+    $("#needs-review").hidden = false;
+    $("#nav-review-count").textContent = pending.length;
+    $("#review-list").innerHTML = pending.map((e) => {
+      const err = e.status && e.status.startsWith("error");
+      return `<li class="pub review-item has-cover">${coverHtml(null, e.name)}<div class="pub-body">
+        <p class="t">${esc(e.name)}</p>
+        <div class="meta"><span class="chip">Cover missing</span><span class="chip">${esc(e.kind || "")}</span>
+          <span class="chip warn">${esc(err ? "Link failed" : "Needed")}</span><span>${esc(e.why || "")}</span></div>
+        ${err ? `<p class="fix">${esc(e.status.replace(/^error:\s*/, ""))}</p>` : ""}
+        <p class="fix">Fix: paste a direct image link into <code>image_url</code> for <code>${esc(e.key)}</code> in
+          <code>manual_review.json</code>, or save the image as <code>${esc((e.put_file_at || "").split(/\s/)[0])}</code>
+          (jpg, png, webp, gif or svg). The next run picks it up.</p></div></li>`;
+    }).join("");
+  }
+
   Promise.all([load("summary.json"), load("publications.json"), load("preprints.json"), load("peer_reviews.json"),
-               load("last_run.json").catch(() => null)])
-    .then(([sum, pubs, pre, rev, last]) => {
+               load("last_run.json").catch(() => null), load("manual_review.json").catch(() => null)])
+    .then(([sum, pubs, pre, rev, last, mr]) => {
+      renderNeedsReview(mr);
       renderOverview(sum, pubs, pre, rev);
       renderPubs(pubs);
       renderPreprints(pre);
