@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-30T20:58:45+00:00",
-  "finished_at": "2026-11-30T20:58:47+00:00",
+  "started_at": "2026-11-30T21:03:18+00:00",
+  "finished_at": "2026-11-30T21:03:20+00:00",
   "ok": true,
   "steps": [
     {
@@ -31,7 +31,7 @@
       "step": "fetch_scholar.py",
       "critical": false,
       "ok": true,
-      "last_line": "Cached copy is 1.5 h old (< 20 h); not contacting Scholar. Use --refresh to force."
+      "last_line": "Cached copy is 1.6 h old (< 20 h); not contacting Scholar. Use --refresh to force."
     },
     {
       "step": "fetch_covers.py",
