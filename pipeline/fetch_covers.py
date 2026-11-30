@@ -9,6 +9,14 @@ keyed by its first Crossref ISSN. Covers come from, in order:
   2. Elsevier      https://ars.els-cdn.com/content/image/X<ISSN digits>.jpg
   3. Springer / Nature (DOI 10.1007/sNNNNN-... or 10.1038/sNNNNN-...)
                    https://media.springernature.com/w306/springer-static/cover/journal/NNNNN.jpg
+  4. IEEE          the journal's number from the Crossref full-text link
+                   (.../ielx8/<punumber>/...), then IEEE Xplore's public
+                   /rest/publication/home/metadata?pubid=<punumber> -> coverImage
+
+Not available automatically (checked 2026-11): Taylor & Francis, SAGE and ACM
+journal pages answer 403 to scripts (bot protection; not worked around), and
+their ScholarOne / Editorial Manager submission sites only have small
+landscape wordmark banners, not covers. Add those by hand (1.).
 
 Each cover is center-cropped to 3:4 and saved as data/covers/<ISSN>.jpg
 (240 x 320 px). Saved covers are never re-downloaded (delete the file to
@@ -57,12 +65,29 @@ def journals() -> dict[str, dict]:
         issn = m["ISSN"][0].upper()
         out.setdefault(issn, {"journal": html.unescape((m.get("container-title") or [""])[0]) or None,
                               "issns": [i.upper() for i in m["ISSN"]],
-                              "publisher": m.get("publisher") or "", "doi": m.get("DOI") or ""})
+                              "publisher": m.get("publisher") or "", "doi": m.get("DOI") or "",
+                              "links": [l.get("URL") or "" for l in m.get("link") or []]})
     return out
 
 
-def candidates(j: dict) -> list[tuple[str, str]]:
+def ieee_cover(session: requests.Session, links: list[str]) -> str | None:
+    pub = next((m.group(1) for l in links if (m := re.search(r"ieee\.org/ielx?\d*/(\d+)/", l))), None)
+    if not pub:
+        return None
+    try:
+        r = session.get("https://ieeexplore.ieee.org/rest/publication/home/metadata", params={"pubid": pub},
+                        headers={"Referer": f"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber={pub}"},
+                        timeout=30)
+        path = r.json().get("coverImage") if r.status_code == 200 else None
+    except (requests.RequestException, ValueError):
+        return None
+    return f"https://ieeexplore.ieee.org{path}" if path and path.startswith("/") else None
+
+
+def candidates(j: dict, session: requests.Session) -> list[tuple[str, str]]:
     urls = []
+    if "ieee" in j["publisher"].lower() and (u := ieee_cover(session, j["links"])):
+        urls.append(("ieee", u))
     if "elsevier" in j["publisher"].lower():
         for issn in j["issns"]:
             urls.append(("elsevier", f"https://ars.els-cdn.com/content/image/X{issn.replace('-', '')}.jpg"))
@@ -136,7 +161,7 @@ def main() -> None:
         if last and now - datetime.fromisoformat(last) < RETRY_AFTER:
             skipped += 1
             continue
-        for source, url in candidates(j):
+        for source, url in candidates(j, session):
             try:
                 r = session.get(url, timeout=30)
             except requests.RequestException:

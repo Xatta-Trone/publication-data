@@ -116,9 +116,12 @@ the next run incremental on a fresh runner.
   `papers_i_am_not_first`, `papers_they_are_first`, plus `scholar_user` and
   `photo` (relative `photos/<id>.jpg`, or Google's URL) when Scholar lists them.
 - **Covers and photos:** covers come from Elsevier (`ars.els-cdn.com/content/image/X<ISSN>.jpg`)
-  and Springer/Nature (`media.springernature.com/.../cover/journal/<id>.jpg`)
-  only; Taylor & Francis, SAGE, IEEE and ACM have no public URL (T&F returns
-  403), so add those by hand as `site/covers/<ISSN>.jpg`. Every cover is
+  Springer/Nature (`media.springernature.com/.../cover/journal/<id>.jpg`) and
+  IEEE (punumber from the Crossref full-text link → Xplore's public
+  `rest/publication/home/metadata?pubid=` → `coverImage`). Taylor & Francis,
+  SAGE and ACM pages return 403 (bot protection: do not work around it) and
+  their ScholarOne / Editorial Manager sites only have wordmark banners, so add
+  those by hand as `site/covers/<ISSN>.jpg`. Every cover is
   center-cropped to 240×320 (3:4); the page shows a text tile when none exists.
   Co-author photos are the people in Scholar's "Co-authors" sidebar (parsed from
   the same single profile request / SerpApi answer, never an extra Scholar page),
@@ -192,8 +195,8 @@ python -m http.server 8765 --directory public   # view the page at localhost:876
   run reuses the last Scholar data. Check `last_run.json` → step
   `fetch_scholar.py` and `data/scholar/profile.json → source`.
 - **Covers missing** for Journal of Transportation Safety & Security
-  (1943-9962), Transportmetrica A (2324-9935), IEEE T-ITS (1524-9050), ACM
-  Computing Surveys (0360-0300) and TRR (0361-1981): add `site/covers/<ISSN>.jpg`.
+  (1943-9962), Transportmetrica A (2324-9935), ACM Computing Surveys
+  (0360-0300) and TRR (0361-1981): add `site/covers/<ISSN>.jpg`.
   `data/covers/_missing.json` always lists the current ones.
 - **Abstracts** are missing for ~half the papers (Elsevier deposits none).
   Could add a hand-maintained overrides file.
