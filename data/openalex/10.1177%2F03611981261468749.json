@@ -1,6 +1,6 @@
 {
   "doi": "10.1177/03611981261468749",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W7203599571",
     "doi": "https://doi.org/10.1177/03611981261468749",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2026,
     "publication_date": "2026-08-16",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W7203599571",
       "doi": "https://doi.org/10.1177/03611981261468749"
@@ -636,27 +637,27 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.7646999955177307,
+        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "score": 0.7646999955177307
       },
       {
-        "score": 0.5683000087738037,
+        "id": "https://metadata.un.org/sdg/3",
         "display_name": "Good health and well-being",
-        "id": "https://metadata.un.org/sdg/3"
+        "score": 0.5683000087738037
       },
       {
-        "score": 0.4074000120162964,
+        "id": "https://metadata.un.org/sdg/10",
         "display_name": "Reduced inequalities",
-        "id": "https://metadata.un.org/sdg/10"
+        "score": 0.4074000120162964
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 32,
@@ -674,10 +675,10 @@
       "https://openalex.org/W2943891375",
       "https://openalex.org/W2948997170",
       "https://openalex.org/W2951501516",
+      "https://openalex.org/W2969724595",
       "https://openalex.org/W3092522434",
       "https://openalex.org/W3127806572",
       "https://openalex.org/W3174082502",
-      "https://openalex.org/W3174086521",
       "https://openalex.org/W3189646258",
       "https://openalex.org/W3216626874",
       "https://openalex.org/W4280576042",
@@ -1130,7 +1131,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7203599571",
     "counts_by_year": [],
-    "updated_date": "2026-11-16T12:05:36.265796",
+    "updated_date": "2026-12-01T09:48:08.866793",
     "created_date": "2026-08-18T00:00:00"
   }
 }

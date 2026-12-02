@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s10518-022-01488-8",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W4293216355",
     "doi": "https://doi.org/10.1007/s10518-022-01488-8",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2022,
     "publication_date": "2022-08-24",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W4293216355",
       "doi": "https://doi.org/10.1007/s10518-022-01488-8"
@@ -179,8 +180,8 @@
       {
         "author_position": "middle",
         "author": {
-          "id": null,
-          "display_name": "Yuji Haga",
+          "id": "https://openalex.org/A5164907843",
+          "display_name": "Yuji HAGA",
           "type": null,
           "orcid": null,
           "observed_orcids": []
@@ -341,19 +342,19 @@
       "value_usd": 3390
     },
     "apc_paid": null,
-    "fwci": 0.3966,
+    "fwci": 0.414,
     "is_authors_truncated": false,
     "has_fulltext": false,
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.5004205,
+      "value": 0.50433194,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 86,
-      "max": 94
+      "min": 71,
+      "max": 74
     },
     "biblio": {
       "volume": "20",
@@ -645,9 +646,9 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.428600013256073,
+        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "score": 0.428600013256073
       }
     ],
     "study_designs": [],
@@ -678,8 +679,8 @@
       }
     ],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 41,
@@ -742,6 +743,10 @@
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4293216355",
     "counts_by_year": [
       {
+        "year": 2026,
+        "cited_by_count": 1
+      },
+      {
         "year": 2025,
         "cited_by_count": 1
       },
@@ -754,7 +759,7 @@
         "cited_by_count": 1
       }
     ],
-    "updated_date": "2026-11-22T12:46:00.618207",
+    "updated_date": "2026-12-01T09:48:08.866793",
     "created_date": "2022-08-27T00:00:00"
   }
 }

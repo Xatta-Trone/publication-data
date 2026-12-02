@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108048",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W4409574640",
     "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2025,
     "publication_date": "2025-04-18",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W4409574640",
       "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -266,19 +267,19 @@
       "value_usd": 4150
     },
     "apc_paid": null,
-    "fwci": 8.3607,
+    "fwci": 8.4623,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 22,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.98296848,
+      "value": 0.98350572,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
     "cited_by_percentile_year": {
-      "min": 97,
-      "max": 100
+      "min": 98,
+      "max": 99
     },
     "biblio": {
       "volume": "217",
@@ -658,17 +659,17 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.651199996471405,
+        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "score": 0.651199996471405
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 30,

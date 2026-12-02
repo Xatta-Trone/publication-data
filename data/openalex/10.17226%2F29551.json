@@ -1,6 +1,6 @@
 {
   "doi": "10.17226/29551",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W7222639796",
     "doi": "https://doi.org/10.17226/29551",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2026,
     "publication_date": "2026-10-16",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W7222639796",
       "doi": "https://doi.org/10.17226/29551"
@@ -362,17 +363,17 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.761900007724762,
+        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "score": 0.761900007724762
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 0,

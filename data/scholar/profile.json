@@ -336,8 +336,6 @@
   ],
   "article_count": 31,
   "maybe_truncated": false,
-  "source": "serpapi",
-  "fetched_at": "2026-11-30T19:29:18+00:00",
   "co_authors": [
     {
       "name": "Subasish Das",
@@ -357,5 +355,7 @@
       "affiliation": "Traffic Mobility Engineer at INDOT",
       "photo": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=CUmpUkAAAAAJ&citpid=6"
     }
-  ]
+  ],
+  "source": "serpapi",
+  "fetched_at": "2026-12-02T03:02:41+00:00"
 }

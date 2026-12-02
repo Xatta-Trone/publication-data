@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107038",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W4414201927",
     "doi": "https://doi.org/10.1016/j.cities.2026.107038",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2026,
     "publication_date": "2026-04-13",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W4414201927",
       "doi": "https://doi.org/10.1016/j.cities.2026.107038"
@@ -353,19 +354,19 @@
       "value_usd": 3000
     },
     "apc_paid": null,
-    "fwci": 3.7054,
+    "fwci": 3.6412,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 1,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.87043212,
+      "value": 0.86885683,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 89,
-      "max": 93
+      "min": 90,
+      "max": 95
     },
     "biblio": {
       "volume": "174",
@@ -783,22 +784,22 @@
     },
     "sustainable_development_goals": [
       {
-        "score": 0.5142999887466431,
+        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "score": 0.5142999887466431
       }
     ],
     "study_designs": [
       {
-        "display_name": "Observational Study",
-        "id": "https://openalex.org/study-designs/observational-study"
+        "id": "https://openalex.org/study-designs/observational-study",
+        "display_name": "Observational Study"
       }
     ],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 75,

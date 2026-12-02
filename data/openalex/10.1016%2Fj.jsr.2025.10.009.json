@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.jsr.2025.10.009",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W4415319677",
     "doi": "https://doi.org/10.1016/j.jsr.2025.10.009",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2025,
     "publication_date": "2025-10-18",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W4415319677",
       "doi": "https://doi.org/10.1016/j.jsr.2025.10.009",
@@ -271,19 +272,19 @@
       "value_usd": 3220
     },
     "apc_paid": null,
-    "fwci": 1.1401,
+    "fwci": 1.1539,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 3,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.73626124,
+      "value": 0.7365927,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 87,
-      "max": 95
+      "min": 84,
+      "max": 87
     },
     "biblio": {
       "volume": "95",
@@ -789,27 +790,27 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.8787999749183655,
+        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "score": 0.8787999749183655
       },
       {
-        "score": 0.8048999905586243,
+        "id": "https://metadata.un.org/sdg/3",
         "display_name": "Good health and well-being",
-        "id": "https://metadata.un.org/sdg/3"
+        "score": 0.8048999905586243
       },
       {
-        "score": 0.7207000255584717,
+        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "score": 0.7207000255584717
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 54,

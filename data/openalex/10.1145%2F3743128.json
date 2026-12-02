@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2025,
     "publication_date": "2025-09-10",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W4411095744",
       "doi": "https://doi.org/10.1145/3743128",
@@ -305,13 +306,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 67.0454,
+    "fwci": 68.3715,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 394,
+    "cited_by_count": 397,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99946569,
+      "value": 0.9994734,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -593,8 +594,8 @@
       }
     ],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4411095744.pdf",
@@ -1231,7 +1232,7 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 262
+        "cited_by_count": 265
       },
       {
         "year": 2025,
@@ -1242,7 +1243,7 @@
         "cited_by_count": 4
       }
     ],
-    "updated_date": "2026-11-30T10:53:49.223530",
+    "updated_date": "2026-12-01T09:48:08.866793",
     "created_date": "2025-10-10T00:00:00"
   }
 }

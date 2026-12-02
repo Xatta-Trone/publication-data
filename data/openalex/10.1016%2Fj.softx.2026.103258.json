@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-11-30T19:29:15+00:00",
+  "fetched_at": "2026-12-02T03:02:39+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -9,6 +9,7 @@
     "alternate_titles": [],
     "publication_year": 2026,
     "publication_date": "2026-11-26",
+    "publication_date_precision": "day",
     "ids": {
       "openalex": "https://openalex.org/W7240040549",
       "doi": "https://doi.org/10.1016/j.softx.2026.103258"
@@ -67,7 +68,8 @@
     "type": "software-paper",
     "is_traditional": true,
     "indexed_in": [
-      "crossref"
+      "crossref",
+      "doaj"
     ],
     "open_access": {
       "is_oa": true,
@@ -644,7 +646,7 @@
       }
     ],
     "mesh": [],
-    "locations_count": 1,
+    "locations_count": 2,
     "locations": [
       {
         "id": "doi:10.1016/j.softx.2026.103258",
@@ -689,6 +691,35 @@
         "is_published": true,
         "raw_source_name": "SoftwareX",
         "raw_type": "journal-article"
+      },
+      {
+        "id": "pmh:oai:doaj.org/article:c809c07b82cb4b6c9c40cbc6a5ebad8c",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://doaj.org/article/c809c07b82cb4b6c9c40cbc6a5ebad8c",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306401280",
+          "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "SoftwareX, Vol 36, Iss , Pp 103258- (2026)",
+        "raw_type": "article"
       }
     ],
     "best_oa_location": {
@@ -740,8 +771,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7240040549.pdf",
@@ -1306,7 +1337,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7240040549",
     "counts_by_year": [],
-    "updated_date": "2026-11-30T10:53:49.223530",
+    "updated_date": "2026-12-01T09:48:08.866793",
     "created_date": "2026-11-27T00:00:00"
   }
 }
