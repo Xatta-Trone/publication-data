@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-02T03:02:37+00:00",
-  "finished_at": "2026-12-02T03:02:42+00:00",
+  "started_at": "2026-12-03T07:49:02+00:00",
+  "finished_at": "2026-12-03T07:49:07+00:00",
   "ok": true,
   "steps": [
     {
@@ -63,12 +63,25 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 0,
+    "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
-    "citation_changes": {},
+    "citation_changes": {
+      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
+        "from": 84,
+        "to": 85
+      },
+      "A Survey on Kolmogorov-Arnold Network": {
+        "from": 425,
+        "to": 427
+      },
+      "Evaluating crash risk factors of farm equipment vehicles on county and non-county roads using interpretable tabular deep learning (TabNet)": {
+        "from": 25,
+        "to": 26
+      }
+    },
     "scholar_total": {
       "from": 828,
-      "to": 828
+      "to": 832
     }
   }
 }

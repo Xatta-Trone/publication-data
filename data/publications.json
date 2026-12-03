@@ -137,7 +137,7 @@
     "keywords": [],
     "citations_by_year": {},
     "preprint_links": [],
-    "citations_scholar": 84,
+    "citations_scholar": 85,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC",
     "is_preprint": false
   },
@@ -687,7 +687,7 @@
     "date_issue": "2026-07",
     "date_created": "2026-04-13",
     "my_position": 4,
-    "citations_openalex": 1,
+    "citations_openalex": 2,
     "citations_crossref": 0,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5489583",
@@ -727,7 +727,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414201927",
-    "fwci": 3.6412,
+    "fwci": 7.2367,
     "primary_topic": "Disaster Management and Resilience",
     "keywords": [
       "wildfire evacuation",
@@ -742,7 +742,7 @@
       "Oregon"
     ],
     "citations_by_year": {
-      "2026": 1
+      "2026": 2
     },
     "preprint_links": [
       {
@@ -993,7 +993,7 @@
     "date_issue": "2026-06-30",
     "date_created": "2026-01-23",
     "my_position": 2,
-    "citations_openalex": 56,
+    "citations_openalex": 57,
     "citations_crossref": 19,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5345552",
@@ -1058,7 +1058,7 @@
     "abstract": "Mechanistic interpretability seeks to reverse-engineer the internal logic of neural networks by uncovering human-understandable circuits, algorithms, and causal structures that drive model behavior. Unlike post hoc explanations that describe what models do, this paradigm focuses on why and how they compute, tracing information flow through neurons, attention heads, and activation pathways. This survey provides a high-level synthesis of the field-highlighting its motivation, conceptual foundations, and methodological taxonomy rather than enumerating individual techniques. We organize mechanistic interpretability across three abstraction layers— neurons , circuits , and algorithms —and three evaluation perspectives: behavioral , counterfactual , and causal . We further discuss representative approaches and toolchains that enable structural analysis of modern AI systems, outlining how mechanistic interpretability bridges theoretical insights with practical transparency. Despite rapid progress, challenges persist in scaling these analyses to frontier models, resolving polysemantic representations, and establishing standardized causal benchmarks. By connecting historical evolution, current methodologies, and emerging research directions, this survey aims to provide an integrative framework for understanding how mechanistic interpretability can support transparency, reliability, and governance in large-scale AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7125584057",
-    "fwci": 53.7211,
+    "fwci": 55.9504,
     "primary_topic": "Explainable Artificial Intelligence (XAI)",
     "keywords": [
       "mechanistic interpretability",
@@ -1072,8 +1072,7 @@
       "model reliability"
     ],
     "citations_by_year": {
-      "2026": 55,
-      "2025": 1
+      "2026": 57
     },
     "preprint_links": [
       {
@@ -1174,7 +1173,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 141,
+    "citations_openalex": 142,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1244,7 +1243,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 24.7413,
+    "fwci": 24.8973,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1263,7 +1262,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 126,
+      "2026": 127,
       "2025": 15
     },
     "preprint_links": [
@@ -1615,7 +1614,7 @@
     "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4411095744",
-    "fwci": 68.3715,
+    "fwci": 69.066,
     "primary_topic": "Neural Networks and Applications",
     "keywords": [
       "Kolmogorov-Arnold networks",
@@ -1639,7 +1638,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 425,
+    "citations_scholar": 427,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },
@@ -1710,7 +1709,7 @@
       "2025": 5
     },
     "preprint_links": [],
-    "citations_scholar": 25,
+    "citations_scholar": 26,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:zYLM7Y9cAGgC",
     "is_preprint": false
   },

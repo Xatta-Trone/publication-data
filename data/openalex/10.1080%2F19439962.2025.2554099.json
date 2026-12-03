@@ -1,6 +1,6 @@
 {
   "doi": "10.1080/19439962.2025.2554099",
-  "fetched_at": "2026-12-02T03:02:39+00:00",
+  "fetched_at": "2026-12-03T07:49:04+00:00",
   "work": {
     "id": "https://openalex.org/W4414340863",
     "doi": "https://doi.org/10.1080/19439962.2025.2554099",
@@ -692,8 +692,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 33,

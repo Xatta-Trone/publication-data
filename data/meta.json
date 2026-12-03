@@ -1,9 +1,9 @@
 {
   "orcid_id": "0009-0007-3670-6100",
   "environment": "production",
-  "fetched_at": "2026-12-02T03:02:38+00:00",
+  "fetched_at": "2026-12-03T07:49:03+00:00",
   "works": 23,
   "work_records_all_sources": 33,
-  "peer_reviews": 44,
+  "peer_reviews": 45,
   "peer_review_venues": 18
 }

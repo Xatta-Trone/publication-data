@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s42421-026-00171-7",
-  "fetched_at": "2026-12-02T03:02:39+00:00",
+  "fetched_at": "2026-12-03T07:49:04+00:00",
   "work": {
     "id": "https://openalex.org/W7172492174",
     "doi": "https://doi.org/10.1007/s42421-026-00171-7",
@@ -616,8 +616,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7172492174.pdf",

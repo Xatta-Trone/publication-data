@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 828,
-      "recent": 826
+      "all": 832,
+      "recent": 830
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 193,
-    "2026": 601
+    "2026": 604
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 425,
+      "citations": 427,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -48,7 +48,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "venue": "Neurocomputing, 135736, 2026",
       "year": 2026,
-      "citations": 84,
+      "citations": 85,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
       "scholar_id": "edkjFpwAAAAJ:GnPB-g6toBAC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC"
@@ -68,7 +68,7 @@
       "authors": "MM Islam, J Liu, R Chakraborty, S Das",
       "venue": "Accident Analysis & Prevention 217, 108048, 2025",
       "year": 2025,
-      "citations": 25,
+      "citations": 26,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16085420807383821288",
       "scholar_id": "edkjFpwAAAAJ:zYLM7Y9cAGgC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:zYLM7Y9cAGgC"
@@ -357,5 +357,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-02T03:02:41+00:00"
+  "fetched_at": "2026-12-03T07:49:06+00:00"
 }

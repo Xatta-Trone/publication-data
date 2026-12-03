@@ -1,9 +1,9 @@
 {
-  "total": 44,
+  "total": 45,
   "unique_journals": 17,
   "by_year": {
     "2025": 11,
-    "2026": 33
+    "2026": 34
   },
   "by_journal": [
     {
@@ -37,9 +37,9 @@
         "1538-957X"
       ],
       "publisher": "Informa UK (Taylor & Francis)",
-      "reviews": 4,
+      "reviews": 5,
       "by_year": {
-        "2026": 4
+        "2026": 5
       },
       "cover": "covers/1538-9588.jpg"
     },
@@ -452,6 +452,16 @@
       "role": "reviewer",
       "type": "review",
       "verified_by": "Elsevier Editorial"
+    },
+    {
+      "journal": "Traffic Injury Prevention",
+      "issn": "1538-957X",
+      "publisher": "Informa UK (Taylor & Francis)",
+      "date": "2026",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
     },
     {
       "journal": "Traffic Injury Prevention",

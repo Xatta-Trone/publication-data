@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107384",
-  "fetched_at": "2026-12-02T03:02:39+00:00",
+  "fetched_at": "2026-12-03T07:49:04+00:00",
   "work": {
     "id": "https://openalex.org/W7167729637",
     "doi": "https://doi.org/10.1016/j.cities.2026.107384",
@@ -716,8 +716,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 48,
