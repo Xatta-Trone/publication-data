@@ -2,7 +2,7 @@
   "scholar_id": "edkjFpwAAAAJ:M3ejUd6NZC8C",
   "scholar_title": "Model context protocols in adaptive transport systems: A survey",
   "found": true,
-  "fetched_at": "2026-11-27T06:35:25+00:00",
+  "fetched_at": "2026-12-04T15:03:56+00:00",
   "source": "arxiv",
   "title": "Model Context Protocols in Adaptive Transport Systems: A Survey",
   "authors": [
@@ -41,6 +41,7 @@
   ],
   "date": "2025-08-26",
   "doi": "10.48550/arxiv.2508.19239",
+  "published_doi": null,
   "url": "https://arxiv.org/abs/2508.19239",
   "venue": "arXiv",
   "type": "preprint",

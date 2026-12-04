@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 427,
+        "value": 429,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -68,7 +68,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "publication": "Neurocomputing, 135736, 2026",
       "cited_by": {
-        "value": 85,
+        "value": 86,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
         "serpapi_link": "https://serpapi.com/search.json?cites=3749797434443778160%2C12017054761158178655%2C6142543338840008355%2C10441399232676666373&engine=google_scholar&hl=en",
         "cites_id": "3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373"
@@ -166,7 +166,7 @@
       "authors": "SMN Adnan, K Matsukawa, Y Haga, MM Islam, Y Nakano",
       "publication": "Bulletin of Earthquake Engineering 20 (13), 7347-7379, 2022",
       "cited_by": {
-        "value": 7,
+        "value": 8,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13762133715543525747",
         "serpapi_link": "https://serpapi.com/search.json?cites=13762133715543525747&engine=google_scholar&hl=en",
         "cites_id": "13762133715543525747"
@@ -431,8 +431,8 @@
     "table": [
       {
         "citations": {
-          "all": 832,
-          "since_2021": 830
+          "all": 836,
+          "since_2021": 834
         }
       },
       {
@@ -459,7 +459,7 @@
       },
       {
         "year": 2026,
-        "citations": 604
+        "citations": 608
       }
     ]
   },

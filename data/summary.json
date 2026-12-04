@@ -64,13 +64,13 @@
   "citations": {
     "scholar": {
       "papers_with_data": 23,
-      "total": 797,
-      "h_index": 7,
+      "total": 801,
+      "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 656,
+      "total": 662,
       "h_index": 6,
       "i10_index": 5
     },
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 832,
-        "recent": 830
+        "all": 836,
+        "recent": 834
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -397,10 +397,10 @@
     "citations_per_year": {
       "2024": 13,
       "2025": 193,
-      "2026": 604
+      "2026": 608
     },
     "article_count": 31,
-    "fetched_at": "2026-12-03T07:49:06+00:00"
+    "fetched_at": "2026-12-04T15:03:49+00:00"
   },
   "scholar_only_works": {
     "total": 8,
@@ -412,22 +412,23 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 45,
-    "unique_journals": 17,
+    "total": 46,
+    "unique_journals": 18,
     "by_journal": {
       "Transportation Research Record Journal of the Transportation Research Board": 9,
       "Accident Analysis & Prevention": 8,
       "Traffic Injury Prevention": 5,
-      "Transportation Research Interdisciplinary Perspectives": 4,
       "Transportation Engineering": 4,
+      "Transportation Research Interdisciplinary Perspectives": 4,
       "Transport Policy": 2,
       "Biosystems": 2,
       "Journal of Transportation Safety & Security": 2,
-      "Results in Engineering": 1,
-      "Scientific Reports": 1,
-      "Engineering Applications of Artificial Intelligence": 1,
-      "SN Social Sciences": 1,
       "ACM Computing Surveys": 1,
+      "Scientific Reports": 1,
+      "SN Social Sciences": 1,
+      "Engineering Applications of Artificial Intelligence": 1,
+      "Transportation Research Part F Traffic Psychology and Behaviour": 1,
+      "Results in Engineering": 1,
       "Australian and New Zealand Journal of Public Health": 1,
       "Computer Science Review": 1,
       "Journal of Public Transportation": 1,

@@ -1,8 +1,507 @@
 {
   "last-modified-date": {
-    "value": 1796190003366
+    "value": 1796366508900
   },
   "group": [
+    {
+      "last-modified-date": {
+        "value": 1794119200908
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:2666-691X",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1790834393721
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
+                "external-id-normalized": {
+                  "value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1790834393721
+              },
+              "last-modified-date": {
+                "value": 1790834393721
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
+                    "external-id-normalized": {
+                      "value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": {
+                  "value": "09"
+                },
+                "day": {
+                  "value": "30"
+                }
+              },
+              "review-group-id": "issn:2666-691X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 29340611,
+              "path": "/0009-0007-3670-6100/peer-review/29340611",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1790401615892
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
+                "external-id-normalized": {
+                  "value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1790401615892
+              },
+              "last-modified-date": {
+                "value": 1790401615892
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
+                    "external-id-normalized": {
+                      "value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": {
+                  "value": "09"
+                },
+                "day": {
+                  "value": "25"
+                }
+              },
+              "review-group-id": "issn:2666-691X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 29206237,
+              "path": "/0009-0007-3670-6100/peer-review/29206237",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1786687082693
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
+                "external-id-normalized": {
+                  "value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1786687082693
+              },
+              "last-modified-date": {
+                "value": 1786687082693
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
+                    "external-id-normalized": {
+                      "value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": {
+                  "value": "08"
+                },
+                "day": {
+                  "value": "13"
+                }
+              },
+              "review-group-id": "issn:2666-691X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 28500796,
+              "path": "/0009-0007-3670-6100/peer-review/28500796",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1794119200908
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
+                "external-id-normalized": {
+                  "value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794119200908
+              },
+              "last-modified-date": {
+                "value": 1794119200908
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
+                    "external-id-normalized": {
+                      "value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2666-691X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 29975013,
+              "path": "/0009-0007-3670-6100/peer-review/29975013",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1794876470179
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:1557-7341",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1794876470179
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "G7elDL0g",
+                "external-id-normalized": {
+                  "value": "g7eldl0g",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/G7elDL0g/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876470179
+              },
+              "last-modified-date": {
+                "value": 1794876470179
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "G7elDL0g",
+                    "external-id-normalized": {
+                      "value": "g7eldl0g",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/G7elDL0g/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/G7elDL0g/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:1557-7341",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105434,
+              "path": "/0009-0007-3670-6100/peer-review/30105434",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
     {
       "last-modified-date": {
         "value": 1796190003366
@@ -469,13 +968,13 @@
     },
     {
       "last-modified-date": {
-        "value": 1789796767293
+        "value": 1791791744841
       },
       "external-ids": {
         "external-id": [
           {
             "external-id-type": "peer-review",
-            "external-id-value": "issn:0967-070X",
+            "external-id-value": "issn:2045-2322",
             "external-id-normalized": null,
             "external-id-normalized-error": null,
             "external-id-url": null,
@@ -486,21 +985,19 @@
       "peer-review-group": [
         {
           "last-modified-date": {
-            "value": 1789796767293
+            "value": 1791791744841
           },
           "external-ids": {
             "external-id": [
               {
                 "external-id-type": "source-work-id",
-                "external-id-value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                "external-id-value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
                 "external-id-normalized": {
-                  "value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                  "value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
                   "transient": true
                 },
                 "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
+                "external-id-url": null,
                 "external-id-relationship": "self"
               }
             ]
@@ -508,20 +1005,20 @@
           "peer-review-summary": [
             {
               "created-date": {
-                "value": 1789796767293
+                "value": 1791791744841
               },
               "last-modified-date": {
-                "value": 1789796767293
+                "value": 1791791744841
               },
               "source": {
                 "source-orcid": null,
                 "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
+                  "uri": "https://orcid.org/client/APP-GBMYP31RJF9ISSZB",
+                  "path": "APP-GBMYP31RJF9ISSZB",
                   "host": "orcid.org"
                 },
                 "source-name": {
-                  "value": "Elsevier Editorial "
+                  "value": "Springer Nature"
                 },
                 "assertion-origin-orcid": null,
                 "assertion-origin-client-id": null,
@@ -532,15 +1029,13 @@
                 "external-id": [
                   {
                     "external-id-type": "source-work-id",
-                    "external-id-value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                    "external-id-value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
                     "external-id-normalized": {
-                      "value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                      "value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
                       "transient": true
                     },
                     "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
+                    "external-id-url": null,
                     "external-id-relationship": "self"
                   }
                 ]
@@ -554,37 +1049,161 @@
                 "month": null,
                 "day": null
               },
-              "review-group-id": "issn:0967-070X",
+              "review-group-id": "issn:2045-2322",
               "convening-organization": {
-                "name": "Elsevier, Inc.",
+                "name": "Springer Nature",
                 "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
+                  "city": "London",
+                  "region": "England",
+                  "country": "GB"
                 },
                 "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
+                  "disambiguated-organization-identifier": "https://ror.org/03dsk4d59",
+                  "disambiguation-source": "ROR"
                 }
               },
               "visibility": "public",
-              "put-code": 29092091,
-              "path": "/0009-0007-3670-6100/peer-review/29092091",
+              "put-code": 29511472,
+              "path": "/0009-0007-3670-6100/peer-review/29511472",
               "display-index": "1"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1794819512286
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:2662-9283",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
         {
           "last-modified-date": {
-            "value": 1778394461016
+            "value": 1794819512286
           },
           "external-ids": {
             "external-id": [
               {
                 "external-id-type": "source-work-id",
-                "external-id-value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                "external-id-value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
                 "external-id-normalized": {
-                  "value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                  "value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": null,
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794819512286
+              },
+              "last-modified-date": {
+                "value": 1794819512286
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-GBMYP31RJF9ISSZB",
+                  "path": "APP-GBMYP31RJF9ISSZB",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Springer Nature"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
+                    "external-id-normalized": {
+                      "value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": null,
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2662-9283",
+              "convening-organization": {
+                "name": "Springer Nature",
+                "address": {
+                  "city": "London",
+                  "region": "England",
+                  "country": "GB"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "https://ror.org/03dsk4d59",
+                  "disambiguation-source": "ROR"
+                }
+              },
+              "visibility": "public",
+              "put-code": 30099378,
+              "path": "/0009-0007-3670-6100/peer-review/30099378",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1792470888573
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:0952-1976",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1792470888573
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
+                "external-id-normalized": {
+                  "value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
                   "transient": true
                 },
                 "external-id-normalized-error": null,
@@ -598,10 +1217,10 @@
           "peer-review-summary": [
             {
               "created-date": {
-                "value": 1778394461016
+                "value": 1792470888573
               },
               "last-modified-date": {
-                "value": 1778394461016
+                "value": 1792470888573
               },
               "source": {
                 "source-orcid": null,
@@ -622,9 +1241,9 @@
                 "external-id": [
                   {
                     "external-id-type": "source-work-id",
-                    "external-id-value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                    "external-id-value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
                     "external-id-normalized": {
-                      "value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                      "value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
                       "transient": true
                     },
                     "external-id-normalized-error": null,
@@ -644,7 +1263,7 @@
                 "month": null,
                 "day": null
               },
-              "review-group-id": "issn:0967-070X",
+              "review-group-id": "issn:0952-1976",
               "convening-organization": {
                 "name": "Elsevier, Inc.",
                 "address": {
@@ -658,8 +1277,8 @@
                 }
               },
               "visibility": "public",
-              "put-code": 26945822,
-              "path": "/0009-0007-3670-6100/peer-review/26945822",
+              "put-code": 29627153,
+              "path": "/0009-0007-3670-6100/peer-review/29627153",
               "display-index": "1"
             }
           ]
@@ -1051,6 +1670,314 @@
     },
     {
       "last-modified-date": {
+        "value": 1796366508900
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:1369-8478",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1796366508900
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "7397b989-d629-4d09-81c7-b52d6965ddb9",
+                "external-id-normalized": {
+                  "value": "7397b989-d629-4d09-81c7-b52d6965ddb9",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1796366508900
+              },
+              "last-modified-date": {
+                "value": 1796366508900
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "7397b989-d629-4d09-81c7-b52d6965ddb9",
+                    "external-id-normalized": {
+                      "value": "7397b989-d629-4d09-81c7-b52d6965ddb9",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:1369-8478",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 30424047,
+              "path": "/0009-0007-3670-6100/peer-review/30424047",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1789796767293
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:0967-070X",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1789796767293
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                "external-id-normalized": {
+                  "value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1789796767293
+              },
+              "last-modified-date": {
+                "value": 1789796767293
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                    "external-id-normalized": {
+                      "value": "aadfc17f-0f2c-486c-b852-cb9a54e3b308",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:0967-070X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 29092091,
+              "path": "/0009-0007-3670-6100/peer-review/29092091",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1778394461016
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                "external-id-normalized": {
+                  "value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1778394461016
+              },
+              "last-modified-date": {
+                "value": 1778394461016
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                    "external-id-normalized": {
+                      "value": "9f994c32-9ddb-471a-b8d7-7b5e672fbfad",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:0967-070X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 26945822,
+              "path": "/0009-0007-3670-6100/peer-review/26945822",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
         "value": 1785394384226
       },
       "external-ids": {
@@ -1152,824 +2079,6 @@
               "visibility": "public",
               "put-code": 28217593,
               "path": "/0009-0007-3670-6100/peer-review/28217593",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1791791744841
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:2045-2322",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1791791744841
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
-                "external-id-normalized": {
-                  "value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": null,
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1791791744841
-              },
-              "last-modified-date": {
-                "value": 1791791744841
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-GBMYP31RJF9ISSZB",
-                  "path": "APP-GBMYP31RJF9ISSZB",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Springer Nature"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
-                    "external-id-normalized": {
-                      "value": "72bf6f90-b237-11f1-9623-294d9b7a8e63",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": null,
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2045-2322",
-              "convening-organization": {
-                "name": "Springer Nature",
-                "address": {
-                  "city": "London",
-                  "region": "England",
-                  "country": "GB"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "https://ror.org/03dsk4d59",
-                  "disambiguation-source": "ROR"
-                }
-              },
-              "visibility": "public",
-              "put-code": 29511472,
-              "path": "/0009-0007-3670-6100/peer-review/29511472",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1792470888573
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:0952-1976",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1792470888573
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
-                "external-id-normalized": {
-                  "value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1792470888573
-              },
-              "last-modified-date": {
-                "value": 1792470888573
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
-                    "external-id-normalized": {
-                      "value": "a1bd5b6f-4111-41fe-9f00-56047e60453d",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:0952-1976",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 29627153,
-              "path": "/0009-0007-3670-6100/peer-review/29627153",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1794119200908
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:2666-691X",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1790834393721
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
-                "external-id-normalized": {
-                  "value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1790834393721
-              },
-              "last-modified-date": {
-                "value": 1790834393721
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
-                    "external-id-normalized": {
-                      "value": "b6a1590a-640c-48ab-86ba-c08224db9f29",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": {
-                  "value": "09"
-                },
-                "day": {
-                  "value": "30"
-                }
-              },
-              "review-group-id": "issn:2666-691X",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 29340611,
-              "path": "/0009-0007-3670-6100/peer-review/29340611",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1790401615892
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
-                "external-id-normalized": {
-                  "value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1790401615892
-              },
-              "last-modified-date": {
-                "value": 1790401615892
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
-                    "external-id-normalized": {
-                      "value": "cde2ca3a-2416-4a00-8510-0a06834c444f",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": {
-                  "value": "09"
-                },
-                "day": {
-                  "value": "25"
-                }
-              },
-              "review-group-id": "issn:2666-691X",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 29206237,
-              "path": "/0009-0007-3670-6100/peer-review/29206237",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1786687082693
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
-                "external-id-normalized": {
-                  "value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1786687082693
-              },
-              "last-modified-date": {
-                "value": 1786687082693
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
-                    "external-id-normalized": {
-                      "value": "e0d0d385-7527-46ea-aa19-5f4e438079b7",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": {
-                  "value": "08"
-                },
-                "day": {
-                  "value": "13"
-                }
-              },
-              "review-group-id": "issn:2666-691X",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 28500796,
-              "path": "/0009-0007-3670-6100/peer-review/28500796",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1794119200908
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
-                "external-id-normalized": {
-                  "value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794119200908
-              },
-              "last-modified-date": {
-                "value": 1794119200908
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
-                    "external-id-normalized": {
-                      "value": "338970ab-d684-47fd-a71b-faab2ddcfd62",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2666-691X",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 29975013,
-              "path": "/0009-0007-3670-6100/peer-review/29975013",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1794819512286
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:2662-9283",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1794819512286
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
-                "external-id-normalized": {
-                  "value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": null,
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794819512286
-              },
-              "last-modified-date": {
-                "value": 1794819512286
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-GBMYP31RJF9ISSZB",
-                  "path": "APP-GBMYP31RJF9ISSZB",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Springer Nature"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
-                    "external-id-normalized": {
-                      "value": "47d85d80-ce9f-11f1-a973-7136c421f48d",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": null,
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2662-9283",
-              "convening-organization": {
-                "name": "Springer Nature",
-                "address": {
-                  "city": "London",
-                  "region": "England",
-                  "country": "GB"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "https://ror.org/03dsk4d59",
-                  "disambiguation-source": "ROR"
-                }
-              },
-              "visibility": "public",
-              "put-code": 30099378,
-              "path": "/0009-0007-3670-6100/peer-review/30099378",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1794876470179
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:1557-7341",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1794876470179
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "G7elDL0g",
-                "external-id-normalized": {
-                  "value": "g7eldl0g",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/G7elDL0g/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876470179
-              },
-              "last-modified-date": {
-                "value": 1794876470179
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "G7elDL0g",
-                    "external-id-normalized": {
-                      "value": "g7eldl0g",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/G7elDL0g/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/G7elDL0g/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:1557-7341",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105434,
-              "path": "/0009-0007-3670-6100/peer-review/30105434",
               "display-index": "1"
             }
           ]
@@ -2083,6 +2192,232 @@
               "visibility": "public",
               "put-code": 30294290,
               "path": "/0009-0007-3670-6100/peer-review/30294290",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1795411967802
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:1574-0137",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1795411967802
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
+                "external-id-normalized": {
+                  "value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1795411967802
+              },
+              "last-modified-date": {
+                "value": 1795411967802
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
+                    "external-id-normalized": {
+                      "value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": {
+                  "value": "11"
+                },
+                "day": {
+                  "value": "22"
+                }
+              },
+              "review-group-id": "issn:1574-0137",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 30198147,
+              "path": "/0009-0007-3670-6100/peer-review/30198147",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1795328316392
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:1077-291X",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1795328316392
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "source-work-id",
+                "external-id-value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
+                "external-id-normalized": {
+                  "value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": ""
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1795328316392
+              },
+              "last-modified-date": {
+                "value": 1795328316392
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
+                  "path": "0000-0002-7423-0090",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Elsevier Editorial "
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "source-work-id",
+                    "external-id-value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
+                    "external-id-normalized": {
+                      "value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": ""
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": null,
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2026"
+                },
+                "month": {
+                  "value": "11"
+                },
+                "day": {
+                  "value": "22"
+                }
+              },
+              "review-group-id": "issn:1077-291X",
+              "convening-organization": {
+                "name": "Elsevier, Inc.",
+                "address": {
+                  "city": "New York",
+                  "region": "NY",
+                  "country": "US"
+                },
+                "disambiguated-organization": {
+                  "disambiguated-organization-identifier": "5953",
+                  "disambiguation-source": "RINGGOLD"
+                }
+              },
+              "visibility": "public",
+              "put-code": 30189044,
+              "path": "/0009-0007-3670-6100/peer-review/30189044",
               "display-index": "1"
             }
           ]
@@ -2862,232 +3197,6 @@
     },
     {
       "last-modified-date": {
-        "value": 1795411967802
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:1574-0137",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1795411967802
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
-                "external-id-normalized": {
-                  "value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1795411967802
-              },
-              "last-modified-date": {
-                "value": 1795411967802
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
-                    "external-id-normalized": {
-                      "value": "7425e62b-f314-4cb5-b5a6-be3b1aefc650",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": {
-                  "value": "11"
-                },
-                "day": {
-                  "value": "22"
-                }
-              },
-              "review-group-id": "issn:1574-0137",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 30198147,
-              "path": "/0009-0007-3670-6100/peer-review/30198147",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1795328316392
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:1077-291X",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1795328316392
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "source-work-id",
-                "external-id-value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
-                "external-id-normalized": {
-                  "value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": ""
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1795328316392
-              },
-              "last-modified-date": {
-                "value": 1795328316392
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/0000-0002-7423-0090",
-                  "path": "0000-0002-7423-0090",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Elsevier Editorial "
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "source-work-id",
-                    "external-id-value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
-                    "external-id-normalized": {
-                      "value": "fb8791ca-313c-4be8-b894-ef9347a6a060",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": ""
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": null,
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2026"
-                },
-                "month": {
-                  "value": "11"
-                },
-                "day": {
-                  "value": "22"
-                }
-              },
-              "review-group-id": "issn:1077-291X",
-              "convening-organization": {
-                "name": "Elsevier, Inc.",
-                "address": {
-                  "city": "New York",
-                  "region": "NY",
-                  "country": "US"
-                },
-                "disambiguated-organization": {
-                  "disambiguated-organization-identifier": "5953",
-                  "disambiguation-source": "RINGGOLD"
-                }
-              },
-              "visibility": "public",
-              "put-code": 30189044,
-              "path": "/0009-0007-3670-6100/peer-review/30189044",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
         "value": 1792817366202
       },
       "external-ids": {
@@ -3400,667 +3509,6 @@
               "visibility": "public",
               "put-code": 29084830,
               "path": "/0009-0007-3670-6100/peer-review/29084830",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1794876466729
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:1943-9970",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1794876466729
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "eWWugU9o",
-                "external-id-normalized": {
-                  "value": "ewwugu9o",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/eWWugU9o/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876466729
-              },
-              "last-modified-date": {
-                "value": 1794876466729
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "eWWugU9o",
-                    "external-id-normalized": {
-                      "value": "ewwugu9o",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/eWWugU9o/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/eWWugU9o/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:1943-9970",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105428,
-              "path": "/0009-0007-3670-6100/peer-review/30105428",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1794876464717
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "c67GYTZw",
-                "external-id-normalized": {
-                  "value": "c67gytzw",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/c67GYTZw/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876464717
-              },
-              "last-modified-date": {
-                "value": 1794876464717
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "c67GYTZw",
-                    "external-id-normalized": {
-                      "value": "c67gytzw",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/c67GYTZw/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/c67GYTZw/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:1943-9970",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105425,
-              "path": "/0009-0007-3670-6100/peer-review/30105425",
-              "display-index": "1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "last-modified-date": {
-        "value": 1794876468471
-      },
-      "external-ids": {
-        "external-id": [
-          {
-            "external-id-type": "peer-review",
-            "external-id-value": "issn:2169-4052",
-            "external-id-normalized": null,
-            "external-id-normalized-error": null,
-            "external-id-url": null,
-            "external-id-relationship": null
-          }
-        ]
-      },
-      "peer-review-group": [
-        {
-          "last-modified-date": {
-            "value": 1794876465748
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "WnzMyEsP",
-                "external-id-normalized": {
-                  "value": "wnzmyesp",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/WnzMyEsP/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876465748
-              },
-              "last-modified-date": {
-                "value": 1794876465748
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "WnzMyEsP",
-                    "external-id-normalized": {
-                      "value": "wnzmyesp",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/WnzMyEsP/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/WnzMyEsP/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2169-4052",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105427,
-              "path": "/0009-0007-3670-6100/peer-review/30105427",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1794876465261
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "290WNXpt",
-                "external-id-normalized": {
-                  "value": "290wnxpt",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/290WNXpt/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876465261
-              },
-              "last-modified-date": {
-                "value": 1794876465261
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "290WNXpt",
-                    "external-id-normalized": {
-                      "value": "290wnxpt",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/290WNXpt/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/290WNXpt/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2169-4052",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105426,
-              "path": "/0009-0007-3670-6100/peer-review/30105426",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1794876467442
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "TL6oAFKr",
-                "external-id-normalized": {
-                  "value": "tl6oafkr",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/TL6oAFKr/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876467442
-              },
-              "last-modified-date": {
-                "value": 1794876467442
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "TL6oAFKr",
-                    "external-id-normalized": {
-                      "value": "tl6oafkr",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/TL6oAFKr/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/TL6oAFKr/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2169-4052",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105430,
-              "path": "/0009-0007-3670-6100/peer-review/30105430",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1794876466993
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "OBcvvJOg",
-                "external-id-normalized": {
-                  "value": "obcvvjog",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/OBcvvJOg/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876466993
-              },
-              "last-modified-date": {
-                "value": 1794876466993
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "OBcvvJOg",
-                    "external-id-normalized": {
-                      "value": "obcvvjog",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/OBcvvJOg/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/OBcvvJOg/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2169-4052",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105429,
-              "path": "/0009-0007-3670-6100/peer-review/30105429",
-              "display-index": "1"
-            }
-          ]
-        },
-        {
-          "last-modified-date": {
-            "value": 1794876468471
-          },
-          "external-ids": {
-            "external-id": [
-              {
-                "external-id-type": "other-id",
-                "external-id-value": "7Hv9t4Ab",
-                "external-id-normalized": {
-                  "value": "7hv9t4ab",
-                  "transient": true
-                },
-                "external-id-normalized-error": null,
-                "external-id-url": {
-                  "value": "https://publons.com/wos-op/review/author/7Hv9t4Ab/"
-                },
-                "external-id-relationship": "self"
-              }
-            ]
-          },
-          "peer-review-summary": [
-            {
-              "created-date": {
-                "value": 1794876468471
-              },
-              "last-modified-date": {
-                "value": 1794876468471
-              },
-              "source": {
-                "source-orcid": null,
-                "source-client-id": {
-                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
-                  "path": "APP-PIPD3W8Z8DY9GESR",
-                  "host": "orcid.org"
-                },
-                "source-name": {
-                  "value": "Web of Science Researcher Profiles"
-                },
-                "assertion-origin-orcid": null,
-                "assertion-origin-client-id": null,
-                "assertion-origin-name": null
-              },
-              "reviewer-role": "reviewer",
-              "external-ids": {
-                "external-id": [
-                  {
-                    "external-id-type": "other-id",
-                    "external-id-value": "7Hv9t4Ab",
-                    "external-id-normalized": {
-                      "value": "7hv9t4ab",
-                      "transient": true
-                    },
-                    "external-id-normalized-error": null,
-                    "external-id-url": {
-                      "value": "https://publons.com/wos-op/review/author/7Hv9t4Ab/"
-                    },
-                    "external-id-relationship": "self"
-                  }
-                ]
-              },
-              "review-url": {
-                "value": "https://publons.com/wos-op/review/author/7Hv9t4Ab/"
-              },
-              "review-type": "review",
-              "completion-date": {
-                "year": {
-                  "value": "2025"
-                },
-                "month": null,
-                "day": null
-              },
-              "review-group-id": "issn:2169-4052",
-              "convening-organization": {
-                "name": "Clarivate PLC",
-                "address": {
-                  "city": "London",
-                  "region": null,
-                  "country": "GB"
-                },
-                "disambiguated-organization": null
-              },
-              "visibility": "public",
-              "put-code": 30105431,
-              "path": "/0009-0007-3670-6100/peer-review/30105431",
               "display-index": "1"
             }
           ]
@@ -4442,6 +3890,667 @@
               "visibility": "public",
               "put-code": 22662477,
               "path": "/0009-0007-3670-6100/peer-review/22662477",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1794876466729
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:1943-9970",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1794876466729
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "eWWugU9o",
+                "external-id-normalized": {
+                  "value": "ewwugu9o",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/eWWugU9o/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876466729
+              },
+              "last-modified-date": {
+                "value": 1794876466729
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "eWWugU9o",
+                    "external-id-normalized": {
+                      "value": "ewwugu9o",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/eWWugU9o/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/eWWugU9o/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:1943-9970",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105428,
+              "path": "/0009-0007-3670-6100/peer-review/30105428",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1794876464717
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "c67GYTZw",
+                "external-id-normalized": {
+                  "value": "c67gytzw",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/c67GYTZw/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876464717
+              },
+              "last-modified-date": {
+                "value": 1794876464717
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "c67GYTZw",
+                    "external-id-normalized": {
+                      "value": "c67gytzw",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/c67GYTZw/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/c67GYTZw/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:1943-9970",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105425,
+              "path": "/0009-0007-3670-6100/peer-review/30105425",
+              "display-index": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1794876468471
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "peer-review",
+            "external-id-value": "issn:2169-4052",
+            "external-id-normalized": null,
+            "external-id-normalized-error": null,
+            "external-id-url": null,
+            "external-id-relationship": null
+          }
+        ]
+      },
+      "peer-review-group": [
+        {
+          "last-modified-date": {
+            "value": 1794876465261
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "290WNXpt",
+                "external-id-normalized": {
+                  "value": "290wnxpt",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/290WNXpt/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876465261
+              },
+              "last-modified-date": {
+                "value": 1794876465261
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "290WNXpt",
+                    "external-id-normalized": {
+                      "value": "290wnxpt",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/290WNXpt/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/290WNXpt/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2169-4052",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105426,
+              "path": "/0009-0007-3670-6100/peer-review/30105426",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1794876465748
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "WnzMyEsP",
+                "external-id-normalized": {
+                  "value": "wnzmyesp",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/WnzMyEsP/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876465748
+              },
+              "last-modified-date": {
+                "value": 1794876465748
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "WnzMyEsP",
+                    "external-id-normalized": {
+                      "value": "wnzmyesp",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/WnzMyEsP/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/WnzMyEsP/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2169-4052",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105427,
+              "path": "/0009-0007-3670-6100/peer-review/30105427",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1794876467442
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "TL6oAFKr",
+                "external-id-normalized": {
+                  "value": "tl6oafkr",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/TL6oAFKr/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876467442
+              },
+              "last-modified-date": {
+                "value": 1794876467442
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "TL6oAFKr",
+                    "external-id-normalized": {
+                      "value": "tl6oafkr",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/TL6oAFKr/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/TL6oAFKr/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2169-4052",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105430,
+              "path": "/0009-0007-3670-6100/peer-review/30105430",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1794876466993
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "OBcvvJOg",
+                "external-id-normalized": {
+                  "value": "obcvvjog",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/OBcvvJOg/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876466993
+              },
+              "last-modified-date": {
+                "value": 1794876466993
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "OBcvvJOg",
+                    "external-id-normalized": {
+                      "value": "obcvvjog",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/OBcvvJOg/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/OBcvvJOg/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2169-4052",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105429,
+              "path": "/0009-0007-3670-6100/peer-review/30105429",
+              "display-index": "1"
+            }
+          ]
+        },
+        {
+          "last-modified-date": {
+            "value": 1794876468471
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "other-id",
+                "external-id-value": "7Hv9t4Ab",
+                "external-id-normalized": {
+                  "value": "7hv9t4ab",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://publons.com/wos-op/review/author/7Hv9t4Ab/"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "peer-review-summary": [
+            {
+              "created-date": {
+                "value": 1794876468471
+              },
+              "last-modified-date": {
+                "value": 1794876468471
+              },
+              "source": {
+                "source-orcid": null,
+                "source-client-id": {
+                  "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+                  "path": "APP-PIPD3W8Z8DY9GESR",
+                  "host": "orcid.org"
+                },
+                "source-name": {
+                  "value": "Web of Science Researcher Profiles"
+                },
+                "assertion-origin-orcid": null,
+                "assertion-origin-client-id": null,
+                "assertion-origin-name": null
+              },
+              "reviewer-role": "reviewer",
+              "external-ids": {
+                "external-id": [
+                  {
+                    "external-id-type": "other-id",
+                    "external-id-value": "7Hv9t4Ab",
+                    "external-id-normalized": {
+                      "value": "7hv9t4ab",
+                      "transient": true
+                    },
+                    "external-id-normalized-error": null,
+                    "external-id-url": {
+                      "value": "https://publons.com/wos-op/review/author/7Hv9t4Ab/"
+                    },
+                    "external-id-relationship": "self"
+                  }
+                ]
+              },
+              "review-url": {
+                "value": "https://publons.com/wos-op/review/author/7Hv9t4Ab/"
+              },
+              "review-type": "review",
+              "completion-date": {
+                "year": {
+                  "value": "2025"
+                },
+                "month": null,
+                "day": null
+              },
+              "review-group-id": "issn:2169-4052",
+              "convening-organization": {
+                "name": "Clarivate PLC",
+                "address": {
+                  "city": "London",
+                  "region": null,
+                  "country": "GB"
+                },
+                "disambiguated-organization": null
+              },
+              "visibility": "public",
+              "put-code": 30105431,
+              "path": "/0009-0007-3670-6100/peer-review/30105431",
               "display-index": "1"
             }
           ]

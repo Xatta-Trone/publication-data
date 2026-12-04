@@ -2,7 +2,7 @@
   "scholar_id": "edkjFpwAAAAJ:hC7cP41nSMkC",
   "scholar_title": "A Review on Influx of Bio-Inspired Algorithms: Critique and Improvement Needs",
   "found": true,
-  "fetched_at": "2026-11-27T06:35:21+00:00",
+  "fetched_at": "2026-12-04T15:03:53+00:00",
   "source": "arxiv",
   "title": "A Review on Influx of Bio-Inspired Algorithms: Critique and Improvement Needs",
   "authors": [
@@ -45,6 +45,7 @@
   ],
   "date": "2025-05-26",
   "doi": "10.48550/arxiv.2506.04238",
+  "published_doi": null,
   "url": "https://arxiv.org/abs/2506.04238",
   "venue": "arXiv",
   "type": "preprint",

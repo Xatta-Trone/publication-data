@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-03T07:49:02+00:00",
-  "finished_at": "2026-12-03T07:49:07+00:00",
+  "started_at": "2026-12-04T15:03:44+00:00",
+  "finished_at": "2026-12-04T15:04:10+00:00",
   "ok": true,
   "steps": [
     {
@@ -67,21 +67,21 @@
     "removed_peer_reviews": 0,
     "citation_changes": {
       "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
-        "from": 84,
-        "to": 85
+        "from": 85,
+        "to": 86
       },
       "A Survey on Kolmogorov-Arnold Network": {
-        "from": 425,
-        "to": 427
+        "from": 427,
+        "to": 429
       },
-      "Evaluating crash risk factors of farm equipment vehicles on county and non-county roads using interpretable tabular deep learning (TabNet)": {
-        "from": 25,
-        "to": 26
+      "A nonlinear macromodel for simulating the in-plane behavior of unreinforced masonry (URM) infilled frames": {
+        "from": 7,
+        "to": 8
       }
     },
     "scholar_total": {
-      "from": 828,
-      "to": 832
+      "from": 832,
+      "to": 836
     }
   }
 }

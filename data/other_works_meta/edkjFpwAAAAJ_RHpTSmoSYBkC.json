@@ -2,7 +2,7 @@
   "scholar_id": "edkjFpwAAAAJ:RHpTSmoSYBkC",
   "scholar_title": "HERMES: Heterogeneous Edge-Relational Multi-Head Embedded SSM Attention for Traffic Conflict Prediction at Signalized Intersections",
   "found": true,
-  "fetched_at": "2026-11-27T06:35:39+00:00",
+  "fetched_at": "2026-12-04T15:04:08+00:00",
   "source": "arxiv",
   "title": "HERMES: Heterogeneous Edge-Relational Multi-Head Embedded SSM Attention for Traffic Conflict Prediction at Signalized Intersections",
   "authors": [
@@ -17,6 +17,7 @@
   ],
   "date": "2026-07-02",
   "doi": "10.48550/arxiv.2607.20505",
+  "published_doi": null,
   "url": "https://arxiv.org/abs/2607.20505",
   "venue": "arXiv",
   "type": "preprint",

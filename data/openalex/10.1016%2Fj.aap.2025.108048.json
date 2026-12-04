@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108048",
-  "fetched_at": "2026-12-03T07:49:04+00:00",
+  "fetched_at": "2026-12-04T15:03:46+00:00",
   "work": {
     "id": "https://openalex.org/W4409574640",
     "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -267,13 +267,13 @@
       "value_usd": 4150
     },
     "apc_paid": null,
-    "fwci": 8.4623,
+    "fwci": 8.3749,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 22,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.98350572,
+      "value": 0.98346015,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -659,8 +659,8 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
+        "id": "https://metadata.un.org/sdg/9",
         "score": 0.651199996471405
       }
     ],

@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3776588",
-  "fetched_at": "2026-12-03T07:49:04+00:00",
+  "fetched_at": "2026-12-04T15:03:46+00:00",
   "work": {
     "id": "https://openalex.org/W4415164192",
     "doi": "https://doi.org/10.1145/3776588",
@@ -564,13 +564,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 24.8973,
+    "fwci": 24.6483,
     "is_authors_truncated": false,
     "has_fulltext": true,
     "cited_by_count": 142,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99817536,
+      "value": 0.998148,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
