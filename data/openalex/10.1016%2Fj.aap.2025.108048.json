@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108048",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W4409574640",
     "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -33,6 +33,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "abdc-a-star",
           "anvur-scientific",
@@ -593,6 +594,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "abdc-a-star",
             "anvur-scientific",
@@ -638,6 +640,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1299303238",
           "host_organization_name": "National Institutes of Health",
@@ -659,17 +662,17 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.651199996471405,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.651199996471405
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 30,

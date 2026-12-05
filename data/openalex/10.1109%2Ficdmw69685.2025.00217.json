@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/icdmw69685.2025.00217",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7134911408",
     "doi": "https://doi.org/10.1109/icdmw69685.2025.00217",
@@ -31,6 +31,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": false,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "norway-1"
         ],
@@ -525,6 +526,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1"
           ],
@@ -550,22 +552,22 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.7207000255584717,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.7207000255584717
+        "display_name": "Industry, innovation and infrastructure"
       },
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.5142999887466431,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.5142999887466431
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 29,

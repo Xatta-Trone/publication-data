@@ -1,6 +1,6 @@
 {
   "doi": "10.1080/19439962.2025.2554099",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W4414340863",
     "doi": "https://doi.org/10.1080/19439962.2025.2554099",
@@ -32,6 +32,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "dongbi-b",
@@ -634,6 +635,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-b",
@@ -667,19 +669,19 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.7646999955177307,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.7646999955177307
+        "display_name": "Sustainable cities and communities"
       },
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.5378999710083008,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.5378999710083008
+        "display_name": "Industry, innovation and infrastructure"
       },
       {
-        "display_name": "Good health and well-being",
+        "score": 0.428600013256073,
         "id": "https://metadata.un.org/sdg/3",
-        "score": 0.428600013256073
+        "display_name": "Good health and well-being"
       }
     ],
     "study_designs": [],
@@ -692,8 +694,8 @@
       }
     ],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 33,

@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 836,
-      "recent": 834
+      "all": 846,
+      "recent": 844
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 193,
-    "2026": 608
+    "2026": 617
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 429,
+      "citations": 431,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -38,7 +38,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "venue": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "year": 2025,
-      "citations": 147,
+      "citations": 149,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
       "scholar_id": "edkjFpwAAAAJ:Se3iqnhoufwC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC"
@@ -58,7 +58,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "venue": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "year": 2026,
-      "citations": 62,
+      "citations": 66,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
       "scholar_id": "edkjFpwAAAAJ:9ZlFYXVOiuMC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC"
@@ -78,7 +78,7 @@
       "authors": "S Somvanshi, S Das, MM Islam, SBB Polock, G Chhetri, D Anderson",
       "venue": "IEEE Transactions on Intelligent Transportation Systems, 2026",
       "year": 2026,
-      "citations": 21,
+      "citations": 22,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3206074776682326707",
       "scholar_id": "edkjFpwAAAAJ:2osOgNQ5qMEC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:2osOgNQ5qMEC"
@@ -184,6 +184,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_FxGoFyzp5QC"
     },
     {
+      "title": "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western US",
+      "authors": "SBB Polock, S Das, S Somvanshi, MM Islam, A Sheykhfard",
+      "venue": "Cities 174, 107038, 2026",
+      "year": 2026,
+      "citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14031740330176009576",
+      "scholar_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC"
+    },
+    {
       "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
       "authors": "MS Mimi, MM Islam, S Barua, TI Chowdhury, AG Tusti, G Chhetri, S Das",
       "venue": "Transport Policy, 104222, 2026",
@@ -274,16 +284,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:RHpTSmoSYBkC"
     },
     {
-      "title": "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western US",
-      "authors": "SBB Polock, S Das, S Somvanshi, MM Islam, A Sheykhfard",
-      "venue": "Cities 174, 107038, 2026",
-      "year": 2026,
-      "citations": null,
-      "cited_by_url": null,
-      "scholar_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC"
-    },
-    {
       "title": "Toward Safer Bicycle Infrastructure: Policy Insights from Temporal Stability and Heterogeneous Crash Severity in Bike Lane-Involved Crashes",
       "authors": "SBB Polock, S Das, MM Islam",
       "venue": null,
@@ -357,5 +357,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-04T15:03:49+00:00"
+  "fetched_at": "2026-12-05T15:46:13+00:00"
 }

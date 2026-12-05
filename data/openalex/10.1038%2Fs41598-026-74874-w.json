@@ -1,6 +1,6 @@
 {
   "doi": "10.1038/s41598-026-74874-w",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7163825218",
     "doi": "https://doi.org/10.1038/s41598-026-74874-w",
@@ -31,6 +31,7 @@
         "is_oa": true,
         "is_in_doaj": true,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "anvur-class-a",
           "anvur-scientific",
@@ -632,6 +633,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -681,6 +683,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -713,6 +716,7 @@
         "is_oa": true,
         "is_in_doaj": true,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "anvur-class-a",
           "anvur-scientific",
@@ -750,27 +754,27 @@
     },
     "sustainable_development_goals": [
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.8787999749183655,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.8787999749183655
+        "display_name": "Sustainable cities and communities"
       },
       {
-        "display_name": "Good health and well-being",
+        "score": 0.6240000128746033,
         "id": "https://metadata.un.org/sdg/3",
-        "score": 0.6240000128746033
+        "display_name": "Good health and well-being"
       },
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.5378999710083008,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.5378999710083008
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7163825218.pdf",
@@ -1450,7 +1454,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163825218",
     "counts_by_year": [],
-    "updated_date": "2026-12-01T09:48:08.866793",
+    "updated_date": "2026-12-05T11:01:43.913822",
     "created_date": "2026-06-08T00:00:00"
   }
 }

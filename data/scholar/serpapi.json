@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 429,
+        "value": 431,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -54,7 +54,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "publication": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "cited_by": {
-        "value": 147,
+        "value": 149,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
         "serpapi_link": "https://serpapi.com/search.json?cites=12968088412087250640&engine=google_scholar&hl=en",
         "cites_id": "12968088412087250640"
@@ -82,7 +82,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "publication": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "cited_by": {
-        "value": 62,
+        "value": 66,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
         "serpapi_link": "https://serpapi.com/search.json?cites=16180889669264754033&engine=google_scholar&hl=en",
         "cites_id": "16180889669264754033"
@@ -110,7 +110,7 @@
       "authors": "S Somvanshi, S Das, MM Islam, SBB Polock, G Chhetri, D Anderson",
       "publication": "IEEE Transactions on Intelligent Transportation Systems, 2026",
       "cited_by": {
-        "value": 21,
+        "value": 22,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3206074776682326707",
         "serpapi_link": "https://serpapi.com/search.json?cites=3206074776682326707&engine=google_scholar&hl=en",
         "cites_id": "3206074776682326707"
@@ -258,6 +258,20 @@
       "year": "2025"
     },
     {
+      "title": "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western US",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC",
+      "citation_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
+      "authors": "SBB Polock, S Das, S Somvanshi, MM Islam, A Sheykhfard",
+      "publication": "Cities 174, 107038, 2026",
+      "cited_by": {
+        "value": 1,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14031740330176009576",
+        "serpapi_link": "https://serpapi.com/search.json?cites=14031740330176009576&engine=google_scholar&hl=en",
+        "cites_id": "14031740330176009576"
+      },
+      "year": "2026"
+    },
+    {
       "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mB3voiENLucC",
       "citation_id": "edkjFpwAAAAJ:mB3voiENLucC",
@@ -362,17 +376,6 @@
       "year": "2026"
     },
     {
-      "title": "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western US",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC",
-      "citation_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
-      "authors": "SBB Polock, S Das, S Somvanshi, MM Islam, A Sheykhfard",
-      "publication": "Cities 174, 107038, 2026",
-      "cited_by": {
-        "value": null
-      },
-      "year": "2026"
-    },
-    {
       "title": "Toward Safer Bicycle Infrastructure: Policy Insights from Temporal Stability and Heterogeneous Crash Severity in Bike Lane-Involved Crashes",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:e5wmG9Sq2KIC",
       "citation_id": "edkjFpwAAAAJ:e5wmG9Sq2KIC",
@@ -431,8 +434,8 @@
     "table": [
       {
         "citations": {
-          "all": 836,
-          "since_2021": 834
+          "all": 846,
+          "since_2021": 844
         }
       },
       {
@@ -459,7 +462,7 @@
       },
       {
         "year": 2026,
-        "citations": 608
+        "citations": 617
       }
     ]
   },

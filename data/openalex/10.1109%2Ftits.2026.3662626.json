@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/tits.2026.3662626",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7128698688",
     "doi": "https://doi.org/10.1109/tits.2026.3662626",
@@ -32,6 +32,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "abdc-a",
           "anvur-scientific",
@@ -392,13 +393,13 @@
       "value_usd": 2645
     },
     "apc_paid": null,
-    "fwci": 7.3354,
+    "fwci": 7.953,
     "is_authors_truncated": false,
     "has_fulltext": false,
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.97280356,
+      "value": 0.9762776,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -721,6 +722,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "abdc-a",
             "anvur-scientific",
@@ -768,6 +770,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -802,6 +805,7 @@
         "is_oa": true,
         "is_in_doaj": false,
         "is_core": false,
+        "is_suspected_hijacked": false,
         "listed_in": [],
         "host_organization": "https://openalex.org/I1318003438",
         "host_organization_name": "RELX Group (Netherlands)",
@@ -821,22 +825,22 @@
     },
     "sustainable_development_goals": [
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 1.0,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 1.0
+        "display_name": "Industry, innovation and infrastructure"
       },
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.5142999887466431,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.5142999887466431
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 76,
@@ -1498,14 +1502,14 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 10
+        "cited_by_count": 11
       },
       {
         "year": 2025,
         "cited_by_count": 3
       }
     ],
-    "updated_date": "2026-11-24T14:10:38.155754",
+    "updated_date": "2026-12-05T11:01:43.913822",
     "created_date": "2026-02-13T00:00:00"
   }
 }

@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -33,6 +33,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "dongbi-a",
@@ -306,13 +307,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 69.2412,
+    "fwci": 68.0565,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 400,
+    "cited_by_count": 399,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99949189,
+      "value": 0.99948838,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -476,6 +477,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -520,6 +522,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I4402554005",
           "host_organization_name": "arXiv",
@@ -555,6 +558,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "dongbi-a",
@@ -594,8 +598,8 @@
       }
     ],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4411095744.pdf",
@@ -1236,14 +1240,14 @@
       },
       {
         "year": 2025,
-        "cited_by_count": 128
+        "cited_by_count": 127
       },
       {
         "year": 2024,
         "cited_by_count": 4
       }
     ],
-    "updated_date": "2026-12-03T09:09:56.398399",
+    "updated_date": "2026-12-05T11:01:43.913822",
     "created_date": "2025-10-10T00:00:00"
   }
 }

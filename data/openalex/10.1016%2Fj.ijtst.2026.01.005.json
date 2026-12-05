@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.ijtst.2026.01.005",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7204443151",
     "doi": "https://doi.org/10.1016/j.ijtst.2026.01.005",
@@ -32,6 +32,7 @@
         "is_oa": true,
         "is_in_doaj": true,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "doaj",
@@ -753,6 +754,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -798,6 +800,7 @@
         "is_oa": true,
         "is_in_doaj": true,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "doaj",
@@ -827,14 +830,14 @@
     },
     "sustainable_development_goals": [
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 1.0,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 1.0
+        "display_name": "Industry, innovation and infrastructure"
       },
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.7250000238418579,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.7250000238418579
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [],
@@ -855,8 +858,8 @@
       }
     ],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7204443151.pdf",

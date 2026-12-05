@@ -1,6 +1,6 @@
 {
   "doi": "10.1080/23249935.2026.2649647",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7143333690",
     "doi": "https://doi.org/10.1080/23249935.2026.2649647",
@@ -32,6 +32,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "abdc-b",
           "cwts-core",
@@ -555,6 +556,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "abdc-b",
             "cwts-core",
@@ -589,14 +591,14 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 1.0,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 1.0
+        "display_name": "Sustainable cities and communities"
       },
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.5378999710083008,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.5378999710083008
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
@@ -609,8 +611,8 @@
       }
     ],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 135,

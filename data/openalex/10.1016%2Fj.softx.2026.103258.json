@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -31,6 +31,7 @@
         "is_oa": true,
         "is_in_doaj": true,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "doaj",
@@ -664,6 +665,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "doaj",
@@ -706,6 +708,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -738,6 +741,7 @@
         "is_oa": true,
         "is_in_doaj": true,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "doaj",
@@ -771,8 +775,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7240040549.pdf",

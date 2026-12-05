@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108229",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W4414166955",
     "doi": "https://doi.org/10.1016/j.aap.2025.108229",
@@ -33,6 +33,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "abdc-a-star",
           "anvur-scientific",
@@ -710,6 +711,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "abdc-a-star",
             "anvur-scientific",
@@ -755,6 +757,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1299303238",
           "host_organization_name": "National Institutes of Health",
@@ -776,22 +779,22 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.875,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.875
+        "display_name": "Sustainable cities and communities"
       },
       {
-        "display_name": "Good health and well-being",
+        "score": 0.6240000128746033,
         "id": "https://metadata.un.org/sdg/3",
-        "score": 0.6240000128746033
+        "display_name": "Good health and well-being"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 55,

@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3764924.3770894",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W4415622881",
     "doi": "https://doi.org/10.1145/3764924.3770894",
@@ -325,18 +325,18 @@
     "corresponding_institution_ids": [],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 0.9986,
+    "fwci": 0.988,
     "is_authors_truncated": false,
     "has_fulltext": true,
     "cited_by_count": 7,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.80814684,
+      "value": 0.8071983,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 93,
+      "min": 92,
       "max": 94
     },
     "biblio": {
@@ -652,6 +652,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I4402554005",
           "host_organization_name": "arXiv",
@@ -686,6 +687,7 @@
         "is_oa": true,
         "is_in_doaj": false,
         "is_core": false,
+        "is_suspected_hijacked": false,
         "listed_in": [],
         "host_organization": "https://openalex.org/I4402554005",
         "host_organization_name": "arXiv",
@@ -705,22 +707,22 @@
     },
     "sustainable_development_goals": [
       {
-        "display_name": "Sustainable cities and communities",
+        "score": 0.9333000183105469,
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.9333000183105469
+        "display_name": "Sustainable cities and communities"
       },
       {
-        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.651199996471405,
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.651199996471405
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4415622881.pdf",

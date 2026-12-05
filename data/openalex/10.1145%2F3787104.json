@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3787104",
-  "fetched_at": "2026-12-04T15:03:46+00:00",
+  "fetched_at": "2026-12-05T15:46:11+00:00",
   "work": {
     "id": "https://openalex.org/W7125584057",
     "doi": "https://doi.org/10.1145/3787104",
@@ -32,6 +32,7 @@
         "is_oa": false,
         "is_in_doaj": false,
         "is_core": true,
+        "is_suspected_hijacked": false,
         "listed_in": [
           "cwts-core",
           "dongbi-a",
@@ -516,13 +517,13 @@
     "corresponding_institution_ids": [],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 58.0142,
+    "fwci": 57.3807,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 60,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99876559,
+      "value": 0.99872876,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -770,6 +771,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "dongbi-a",
@@ -814,6 +816,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/I1318003438",
           "host_organization_name": "RELX Group (Netherlands)",
@@ -848,6 +851,7 @@
         "is_oa": true,
         "is_in_doaj": false,
         "is_core": false,
+        "is_suspected_hijacked": false,
         "listed_in": [],
         "host_organization": "https://openalex.org/I1318003438",
         "host_organization_name": "RELX Group (Netherlands)",
@@ -870,8 +874,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 117,
