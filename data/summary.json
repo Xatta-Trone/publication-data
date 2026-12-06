@@ -70,7 +70,7 @@
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 663,
+      "total": 669,
       "h_index": 6,
       "i10_index": 5
     },
@@ -400,7 +400,7 @@
       "2026": 617
     },
     "article_count": 31,
-    "fetched_at": "2026-12-05T15:46:13+00:00"
+    "fetched_at": "2026-12-06T15:48:00+00:00"
   },
   "scholar_only_works": {
     "total": 8,
@@ -412,26 +412,26 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 46,
+    "total": 47,
     "unique_journals": 18,
     "by_journal": {
+      "Accident Analysis & Prevention": 9,
       "Transportation Research Record Journal of the Transportation Research Board": 9,
-      "Accident Analysis & Prevention": 8,
       "Traffic Injury Prevention": 5,
       "Transportation Engineering": 4,
       "Transportation Research Interdisciplinary Perspectives": 4,
       "Transport Policy": 2,
       "Biosystems": 2,
       "Journal of Transportation Safety & Security": 2,
-      "ACM Computing Surveys": 1,
-      "Scientific Reports": 1,
       "SN Social Sciences": 1,
-      "Engineering Applications of Artificial Intelligence": 1,
       "Transportation Research Part F Traffic Psychology and Behaviour": 1,
       "Results in Engineering": 1,
+      "ACM Computing Surveys": 1,
+      "Scientific Reports": 1,
+      "Engineering Applications of Artificial Intelligence": 1,
       "Australian and New Zealand Journal of Public Health": 1,
-      "Computer Science Review": 1,
       "Journal of Public Transportation": 1,
+      "Computer Science Review": 1,
       "Journal of Transport & Health": 1
     },
     "unresolved_venues": []

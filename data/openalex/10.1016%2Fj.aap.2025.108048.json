@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108048",
-  "fetched_at": "2026-12-05T15:46:11+00:00",
+  "fetched_at": "2026-12-06T15:47:59+00:00",
   "work": {
     "id": "https://openalex.org/W4409574640",
     "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -662,8 +662,8 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.651199996471405,
         "id": "https://metadata.un.org/sdg/9",
+        "score": 0.651199996471405,
         "display_name": "Industry, innovation and infrastructure"
       }
     ],
@@ -671,8 +671,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 30,

@@ -1,11 +1,23 @@
 {
-  "total": 46,
+  "total": 47,
   "unique_journals": 18,
   "by_year": {
     "2025": 11,
-    "2026": 35
+    "2026": 36
   },
   "by_journal": [
+    {
+      "journal": "Accident Analysis & Prevention",
+      "issns": [
+        "0001-4575"
+      ],
+      "publisher": "Elsevier",
+      "reviews": 9,
+      "by_year": {
+        "2026": 9
+      },
+      "cover": "covers/0001-4575.jpg"
+    },
     {
       "journal": "Transportation Research Record Journal of the Transportation Research Board",
       "issns": [
@@ -18,18 +30,6 @@
         "2025": 9
       },
       "cover": "covers/0361-1981.jpg"
-    },
-    {
-      "journal": "Accident Analysis & Prevention",
-      "issns": [
-        "0001-4575"
-      ],
-      "publisher": "Elsevier",
-      "reviews": 8,
-      "by_year": {
-        "2026": 8
-      },
-      "cover": "covers/0001-4575.jpg"
     },
     {
       "journal": "Traffic Injury Prevention",
@@ -225,6 +225,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Accident Analysis & Prevention",
+      "issn": "0001-4575",
+      "publisher": "Elsevier",
+      "date": "2026-12-05",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Australian and New Zealand Journal of Public Health",
       "issn": "1326-0200",

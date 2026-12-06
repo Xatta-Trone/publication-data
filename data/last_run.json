@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-05T15:46:09+00:00",
-  "finished_at": "2026-12-05T15:46:14+00:00",
+  "started_at": "2026-12-06T15:47:58+00:00",
+  "finished_at": "2026-12-06T15:48:01+00:00",
   "ok": true,
   "steps": [
     {
@@ -63,32 +63,11 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 0,
+    "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western U.S.": {
-        "from": 0,
-        "to": 1
-      },
-      "Quantum Computing in Transportation Engineering: A Survey": {
-        "from": 21,
-        "to": 22
-      },
-      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
-        "from": 62,
-        "to": 66
-      },
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 147,
-        "to": 149
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 429,
-        "to": 431
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 836,
+      "from": 846,
       "to": 846
     }
   }

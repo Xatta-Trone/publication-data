@@ -1,6 +1,6 @@
 {
   "doi": "10.1177/03611981261468749",
-  "fetched_at": "2026-12-05T15:46:11+00:00",
+  "fetched_at": "2026-12-06T15:47:59+00:00",
   "work": {
     "id": "https://openalex.org/W7203599571",
     "doi": "https://doi.org/10.1177/03611981261468749",
@@ -639,18 +639,18 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.7646999955177307,
         "id": "https://metadata.un.org/sdg/11",
+        "score": 0.7646999955177307,
         "display_name": "Sustainable cities and communities"
       },
       {
-        "score": 0.5683000087738037,
         "id": "https://metadata.un.org/sdg/3",
+        "score": 0.5683000087738037,
         "display_name": "Good health and well-being"
       },
       {
-        "score": 0.4074000120162964,
         "id": "https://metadata.un.org/sdg/10",
+        "score": 0.4074000120162964,
         "display_name": "Reduced inequalities"
       }
     ],
@@ -658,8 +658,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 32,

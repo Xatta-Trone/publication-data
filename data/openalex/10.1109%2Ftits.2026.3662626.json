@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/tits.2026.3662626",
-  "fetched_at": "2026-12-05T15:46:11+00:00",
+  "fetched_at": "2026-12-06T15:47:59+00:00",
   "work": {
     "id": "https://openalex.org/W7128698688",
     "doi": "https://doi.org/10.1109/tits.2026.3662626",
@@ -113,12 +113,53 @@
         "contributor_roles": [],
         "raw_author_name": "Shriyank Somvanshi",
         "raw_affiliation_strings": [
-          "Texas State University, TX, United States"
+          "Ingram School of Engineering, Texas State University, San Marcos, TX, USA"
         ],
-        "raw_orcid": null,
+        "raw_orcid": "https://orcid.org/0009-0008-3723-0607",
         "affiliations": [
           {
-            "raw_affiliation_string": "Texas State University, TX, United States",
+            "raw_affiliation_string": "Ingram School of Engineering, Texas State University, San Marcos, TX, USA",
+            "institution_ids": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5158290023",
+          "display_name": "Subasish Das",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I13511017",
+            "display_name": "Texas State University",
+            "ror": "https://ror.org/05h9q1g27",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Subasish Das",
+        "raw_affiliation_strings": [
+          "Ingram School of Engineering, Texas State University, San Marcos, TX, USA"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-1671-2753",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Ingram School of Engineering, Texas State University, San Marcos, TX, USA",
             "institution_ids": [
               "https://openalex.org/I13511017"
             ]
@@ -156,12 +197,12 @@
         "contributor_roles": [],
         "raw_author_name": "Md Monzurul Islam",
         "raw_affiliation_strings": [
-          "Texas State University"
+          "Ingram School of Engineering, Texas State University, San Marcos, TX, USA"
         ],
-        "raw_orcid": null,
+        "raw_orcid": "https://orcid.org/0009-0007-3670-6100",
         "affiliations": [
           {
-            "raw_affiliation_string": "Texas State University",
+            "raw_affiliation_string": "Ingram School of Engineering, Texas State University, San Marcos, TX, USA",
             "institution_ids": [
               "https://openalex.org/I13511017"
             ]
@@ -199,12 +240,12 @@
         "contributor_roles": [],
         "raw_author_name": "Sazzad Bin Bashar Polock",
         "raw_affiliation_strings": [
-          "Texas State University"
+          "Ingram School of Engineering, Texas State University, San Marcos, TX, USA"
         ],
-        "raw_orcid": null,
+        "raw_orcid": "https://orcid.org/0009-0005-5505-4174",
         "affiliations": [
           {
-            "raw_affiliation_string": "Texas State University",
+            "raw_affiliation_string": "Ingram School of Engineering, Texas State University, San Marcos, TX, USA",
             "institution_ids": [
               "https://openalex.org/I13511017"
             ]
@@ -242,12 +283,12 @@
         "contributor_roles": [],
         "raw_author_name": "Gaurab Chhetri",
         "raw_affiliation_strings": [
-          "Texas State University"
+          "College of Science and Engineering, Texas State University, San Marcos, TX, USA"
         ],
-        "raw_orcid": null,
+        "raw_orcid": "https://orcid.org/0009-0000-0124-4814",
         "affiliations": [
           {
-            "raw_affiliation_string": "Texas State University",
+            "raw_affiliation_string": "College of Science and Engineering, Texas State University, San Marcos, TX, USA",
             "institution_ids": [
               "https://openalex.org/I13511017"
             ]
@@ -255,7 +296,7 @@
         ]
       },
       {
-        "author_position": "middle",
+        "author_position": "last",
         "author": {
           "id": "https://openalex.org/A5125731591",
           "display_name": "Darrell Anderson",
@@ -283,94 +324,12 @@
         "contributor_roles": [],
         "raw_author_name": "Darrell Anderson",
         "raw_affiliation_strings": [
-          "Texas State University"
+          "Ingram School of Engineering, Texas State University, San Marcos, TX, USA"
         ],
-        "raw_orcid": null,
+        "raw_orcid": "https://orcid.org/0009-0002-0258-505X",
         "affiliations": [
           {
-            "raw_affiliation_string": "Texas State University",
-            "institution_ids": [
-              "https://openalex.org/I13511017"
-            ]
-          }
-        ]
-      },
-      {
-        "author_position": "middle",
-        "author": {
-          "id": "https://openalex.org/A5046434311",
-          "display_name": "Dutta Anandi",
-          "type": null,
-          "orcid": null,
-          "observed_orcids": []
-        },
-        "acted_on_behalf_of": [],
-        "institutions": [
-          {
-            "id": "https://openalex.org/I13511017",
-            "display_name": "Texas State University",
-            "ror": "https://ror.org/05h9q1g27",
-            "country_code": "US",
-            "type": "education",
-            "lineage": [
-              "https://openalex.org/I13511017"
-            ]
-          }
-        ],
-        "countries": [
-          "US"
-        ],
-        "is_corresponding": false,
-        "contributor_roles": [],
-        "raw_author_name": "Anandi Dutta",
-        "raw_affiliation_strings": [
-          "Texas State University"
-        ],
-        "raw_orcid": null,
-        "affiliations": [
-          {
-            "raw_affiliation_string": "Texas State University",
-            "institution_ids": [
-              "https://openalex.org/I13511017"
-            ]
-          }
-        ]
-      },
-      {
-        "author_position": "last",
-        "author": {
-          "id": "https://openalex.org/A5158290023",
-          "display_name": "Subasish Das",
-          "type": null,
-          "orcid": null,
-          "observed_orcids": []
-        },
-        "acted_on_behalf_of": [],
-        "institutions": [
-          {
-            "id": "https://openalex.org/I13511017",
-            "display_name": "Texas State University",
-            "ror": "https://ror.org/05h9q1g27",
-            "country_code": "US",
-            "type": "education",
-            "lineage": [
-              "https://openalex.org/I13511017"
-            ]
-          }
-        ],
-        "countries": [
-          "US"
-        ],
-        "is_corresponding": false,
-        "contributor_roles": [],
-        "raw_author_name": "Subasish Das",
-        "raw_affiliation_strings": [
-          "Texas State University, TX, United States"
-        ],
-        "raw_orcid": null,
-        "affiliations": [
-          {
-            "raw_affiliation_string": "Texas State University, TX, United States",
+            "raw_affiliation_string": "Ingram School of Engineering, Texas State University, San Marcos, TX, USA",
             "institution_ids": [
               "https://openalex.org/I13511017"
             ]
@@ -393,13 +352,13 @@
       "value_usd": 2645
     },
     "apc_paid": null,
-    "fwci": 7.953,
+    "fwci": 7.9334,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 14,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.9762776,
+      "value": 0.97623201,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -825,13 +784,13 @@
     },
     "sustainable_development_goals": [
       {
-        "score": 1.0,
         "id": "https://metadata.un.org/sdg/9",
+        "score": 1.0,
         "display_name": "Industry, innovation and infrastructure"
       },
       {
-        "score": 0.5142999887466431,
         "id": "https://metadata.un.org/sdg/11",
+        "score": 0.5142999887466431,
         "display_name": "Sustainable cities and communities"
       }
     ],
@@ -839,8 +798,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 76,
@@ -1509,7 +1468,7 @@
         "cited_by_count": 3
       }
     ],
-    "updated_date": "2026-12-05T11:01:43.913822",
+    "updated_date": "2026-12-06T13:09:03.798945",
     "created_date": "2026-02-13T00:00:00"
   }
 }
