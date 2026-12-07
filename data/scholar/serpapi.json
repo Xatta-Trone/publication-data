@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 431,
+        "value": 433,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -54,7 +54,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "publication": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "cited_by": {
-        "value": 149,
+        "value": 150,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
         "serpapi_link": "https://serpapi.com/search.json?cites=12968088412087250640&engine=google_scholar&hl=en",
         "cites_id": "12968088412087250640"
@@ -68,7 +68,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "publication": "Neurocomputing, 135736, 2026",
       "cited_by": {
-        "value": 86,
+        "value": 87,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
         "serpapi_link": "https://serpapi.com/search.json?cites=3749797434443778160%2C12017054761158178655%2C6142543338840008355%2C10441399232676666373&engine=google_scholar&hl=en",
         "cites_id": "3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373"
@@ -322,6 +322,16 @@
       "year": "2026"
     },
     {
+      "title": "Self-Reflection and Self-Correction in Agentic AI: A Critical Review of Feedback, Verification, Memory, and Failure Modes",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:NaGl4SEjCO4C",
+      "citation_id": "edkjFpwAAAAJ:NaGl4SEjCO4C",
+      "authors": "MAA Zedni, MM Islam, A Khandakar, MM Islam, MA Ayari",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2026"
+    },
+    {
       "title": "Multidimensional analysis of e-scooter crash severity using cluster correspondence and explainable AI",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:YFjsv_pBGBYC",
       "citation_id": "edkjFpwAAAAJ:YFjsv_pBGBYC",
@@ -434,8 +444,8 @@
     "table": [
       {
         "citations": {
-          "all": 846,
-          "since_2021": 844
+          "all": 850,
+          "since_2021": 848
         }
       },
       {
@@ -462,7 +472,7 @@
       },
       {
         "year": 2026,
-        "citations": 617
+        "citations": 621
       }
     ]
   },

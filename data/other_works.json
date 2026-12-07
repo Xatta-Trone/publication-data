@@ -258,6 +258,53 @@
     "metadata_source": "arxiv"
   },
   {
+    "title": "Self-Reflection and Self-Correction in Agentic AI: A Critical Review of Feedback, Verification, Memory, and Failure Modes",
+    "authors": "MAA Zedni, MM Islam, A Khandakar, MM Islam, MA Ayari",
+    "venue": null,
+    "year": 2026,
+    "citations": null,
+    "cited_by_url": null,
+    "scholar_id": "edkjFpwAAAAJ:NaGl4SEjCO4C",
+    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:NaGl4SEjCO4C",
+    "kind": "preprint",
+    "authors_full": [
+      {
+        "name": "Most. Anamika Akter Zedni",
+        "orcid": null,
+        "is_me": false
+      },
+      {
+        "name": "Md Monzurul Islam",
+        "orcid": "0009-0007-3670-6100",
+        "is_me": true
+      },
+      {
+        "name": "Amith Abdullah Khandakar",
+        "orcid": "0000-0001-7068-9112",
+        "is_me": false
+      },
+      {
+        "name": "Md Minhazul Islam",
+        "orcid": null,
+        "is_me": false
+      },
+      {
+        "name": "Mohamed Arselene Ayari",
+        "orcid": "0000-0002-8663-886X",
+        "is_me": false
+      }
+    ],
+    "my_position": 2,
+    "position_bucket": "second",
+    "doi": "10.21203/rs.3.rs-11144434/v1",
+    "published_doi": null,
+    "url": "https://doi.org/10.21203/rs.3.rs-11144434/v1",
+    "date": "2026-11-19",
+    "venue_resolved": "Research Square",
+    "work_type": "preprint",
+    "metadata_source": "openalex"
+  },
+  {
     "title": "Exploring the Role of Automated Emergency Braking in Traffic Crash Patterns Using Multivariate Data Mining Method",
     "authors": "MM Islam, MS Mimi, SA Rafat, TI Chowdhury, A Chakraborty, S Das",
     "venue": null,

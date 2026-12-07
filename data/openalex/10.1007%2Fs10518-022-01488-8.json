@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s10518-022-01488-8",
-  "fetched_at": "2026-12-06T15:47:59+00:00",
+  "fetched_at": "2026-12-07T19:54:45+00:00",
   "work": {
     "id": "https://openalex.org/W4293216355",
     "doi": "https://doi.org/10.1007/s10518-022-01488-8",
@@ -649,8 +649,8 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.428600013256073,
-        "display_name": "Industry, innovation and infrastructure"
+        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.428600013256073
       }
     ],
     "study_designs": [],

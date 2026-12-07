@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-06T15:47:58+00:00",
-  "finished_at": "2026-12-06T15:48:01+00:00",
+  "started_at": "2026-12-07T19:54:43+00:00",
+  "finished_at": "2026-12-07T19:54:49+00:00",
   "ok": true,
   "steps": [
     {
@@ -61,14 +61,29 @@
   "changes": {
     "new_works": [],
     "removed_works": [],
-    "new_preprints": [],
+    "new_preprints": [
+      "Self-Reflection and Self-Correction in Agentic AI: A Critical Review of Feedback, Verification, Memory, and Failure Modes"
+    ],
     "preprints_moved_off": [],
-    "new_peer_reviews": 1,
+    "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
-    "citation_changes": {},
+    "citation_changes": {
+      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
+        "from": 86,
+        "to": 87
+      },
+      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
+        "from": 149,
+        "to": 150
+      },
+      "A Survey on Kolmogorov-Arnold Network": {
+        "from": 431,
+        "to": 433
+      }
+    },
     "scholar_total": {
       "from": 846,
-      "to": 846
+      "to": 850
     }
   }
 }

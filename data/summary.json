@@ -64,13 +64,13 @@
   "citations": {
     "scholar": {
       "papers_with_data": 23,
-      "total": 811,
+      "total": 815,
       "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 669,
+      "total": 671,
       "h_index": 6,
       "i10_index": 5
     },
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 846,
-        "recent": 844
+        "all": 850,
+        "recent": 848
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -397,16 +397,16 @@
     "citations_per_year": {
       "2024": 13,
       "2025": 193,
-      "2026": 617
+      "2026": 621
     },
-    "article_count": 31,
-    "fetched_at": "2026-12-06T15:48:00+00:00"
+    "article_count": 32,
+    "fetched_at": "2026-12-07T19:54:47+00:00"
   },
   "scholar_only_works": {
-    "total": 8,
-    "preprints": 7
+    "total": 9,
+    "preprints": 8
   },
-  "preprints_excluded": 8,
+  "preprints_excluded": 9,
   "name_variants_matched": [
     "md monzurul islam"
   ],

@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 846,
-      "recent": 844
+      "all": 850,
+      "recent": 848
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 193,
-    "2026": 617
+    "2026": 621
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 431,
+      "citations": 433,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -38,7 +38,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "venue": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "year": 2025,
-      "citations": 149,
+      "citations": 150,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
       "scholar_id": "edkjFpwAAAAJ:Se3iqnhoufwC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC"
@@ -48,7 +48,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "venue": "Neurocomputing, 135736, 2026",
       "year": 2026,
-      "citations": 86,
+      "citations": 87,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
       "scholar_id": "edkjFpwAAAAJ:GnPB-g6toBAC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC"
@@ -234,6 +234,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:isC4tDSrTZIC"
     },
     {
+      "title": "Self-Reflection and Self-Correction in Agentic AI: A Critical Review of Feedback, Verification, Memory, and Failure Modes",
+      "authors": "MAA Zedni, MM Islam, A Khandakar, MM Islam, MA Ayari",
+      "venue": null,
+      "year": 2026,
+      "citations": null,
+      "cited_by_url": null,
+      "scholar_id": "edkjFpwAAAAJ:NaGl4SEjCO4C",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:NaGl4SEjCO4C"
+    },
+    {
       "title": "Multidimensional analysis of e-scooter crash severity using cluster correspondence and explainable AI",
       "authors": "MM Islam, SA Rafat, TI Chowdhury, K Aghabayk, S Das",
       "venue": "Scientific Reports, 2026",
@@ -334,7 +344,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:-f6ydRqryjwC"
     }
   ],
-  "article_count": 31,
+  "article_count": 32,
   "maybe_truncated": false,
   "co_authors": [
     {
@@ -357,5 +367,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-06T15:48:00+00:00"
+  "fetched_at": "2026-12-07T19:54:47+00:00"
 }

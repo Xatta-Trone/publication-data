@@ -1,0 +1,37 @@
+{
+  "scholar_id": "edkjFpwAAAAJ:NaGl4SEjCO4C",
+  "scholar_title": "Self-Reflection and Self-Correction in Agentic AI: A Critical Review of Feedback, Verification, Memory, and Failure Modes",
+  "found": true,
+  "fetched_at": "2026-12-07T19:54:48+00:00",
+  "source": "openalex",
+  "title": "Self-Reflection and Self-Correction in Agentic AI: A Critical Review of Feedback, Verification, Memory, and Failure Modes",
+  "authors": [
+    {
+      "name": "Most. Anamika Akter Zedni",
+      "orcid": null
+    },
+    {
+      "name": "Md Monzurul Islam",
+      "orcid": "0009-0007-3670-6100"
+    },
+    {
+      "name": "Amith Abdullah Khandakar",
+      "orcid": "0000-0001-7068-9112"
+    },
+    {
+      "name": "Md Minhazul Islam",
+      "orcid": null
+    },
+    {
+      "name": "Mohamed Arselene Ayari",
+      "orcid": "0000-0002-8663-886X"
+    }
+  ],
+  "date": "2026-11-19",
+  "doi": "10.21203/rs.3.rs-11144434/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11144434/v1",
+  "venue": "Research Square",
+  "type": "preprint",
+  "openalex_id": "https://openalex.org/W7236844449",
+  "citations_openalex": 0
+}

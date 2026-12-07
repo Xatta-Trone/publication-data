@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/tits.2026.3662626",
-  "fetched_at": "2026-12-06T15:47:59+00:00",
+  "fetched_at": "2026-12-07T19:54:45+00:00",
   "work": {
     "id": "https://openalex.org/W7128698688",
     "doi": "https://doi.org/10.1109/tits.2026.3662626",
@@ -131,8 +131,10 @@
           "id": "https://openalex.org/A5158290023",
           "display_name": "Subasish Das",
           "type": null,
-          "orcid": null,
-          "observed_orcids": []
+          "orcid": "https://orcid.org/0000-0002-1671-2753",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-1671-2753"
+          ]
         },
         "acted_on_behalf_of": [],
         "institutions": [
@@ -301,8 +303,10 @@
           "id": "https://openalex.org/A5125731591",
           "display_name": "Darrell Anderson",
           "type": null,
-          "orcid": null,
-          "observed_orcids": []
+          "orcid": "https://orcid.org/0009-0002-0258-505X",
+          "observed_orcids": [
+            "https://orcid.org/0009-0002-0258-505X"
+          ]
         },
         "acted_on_behalf_of": [],
         "institutions": [
@@ -352,13 +356,13 @@
       "value_usd": 2645
     },
     "apc_paid": null,
-    "fwci": 7.9334,
+    "fwci": 7.9117,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 14,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.97623201,
+      "value": 0.97614265,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -785,13 +789,13 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/9",
-        "score": 1.0,
-        "display_name": "Industry, innovation and infrastructure"
+        "display_name": "Industry, innovation and infrastructure",
+        "score": 1.0
       },
       {
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.5142999887466431,
-        "display_name": "Sustainable cities and communities"
+        "display_name": "Sustainable cities and communities",
+        "score": 0.5142999887466431
       }
     ],
     "study_designs": [],
@@ -1468,7 +1472,7 @@
         "cited_by_count": 3
       }
     ],
-    "updated_date": "2026-12-06T13:09:03.798945",
+    "updated_date": "2026-12-07T08:38:52.554165",
     "created_date": "2026-02-13T00:00:00"
   }
 }

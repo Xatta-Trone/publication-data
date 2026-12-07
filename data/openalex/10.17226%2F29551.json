@@ -1,6 +1,6 @@
 {
   "doi": "10.17226/29551",
-  "fetched_at": "2026-12-06T15:47:59+00:00",
+  "fetched_at": "2026-12-07T19:54:45+00:00",
   "work": {
     "id": "https://openalex.org/W7222639796",
     "doi": "https://doi.org/10.17226/29551",
@@ -366,8 +366,8 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.761900007724762,
-        "display_name": "Sustainable cities and communities"
+        "display_name": "Sustainable cities and communities",
+        "score": 0.761900007724762
       }
     ],
     "study_designs": [],
