@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3776588",
-  "fetched_at": "2026-12-07T19:54:45+00:00",
+  "fetched_at": "2026-12-08T18:45:52+00:00",
   "work": {
     "id": "https://openalex.org/W4415164192",
     "doi": "https://doi.org/10.1145/3776588",
@@ -1029,8 +1029,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4415164192.pdf",

@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108048",
-  "fetched_at": "2026-12-07T19:54:45+00:00",
+  "fetched_at": "2026-12-08T18:45:52+00:00",
   "work": {
     "id": "https://openalex.org/W4409574640",
     "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -268,13 +268,13 @@
       "value_usd": 4150
     },
     "apc_paid": null,
-    "fwci": 8.3749,
+    "fwci": 8.2742,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 22,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.98346015,
+      "value": 0.98336817,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -671,8 +671,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 30,

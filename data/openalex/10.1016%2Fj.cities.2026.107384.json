@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107384",
-  "fetched_at": "2026-12-07T19:54:45+00:00",
+  "fetched_at": "2026-12-08T18:45:52+00:00",
   "work": {
     "id": "https://openalex.org/W7167729637",
     "doi": "https://doi.org/10.1016/j.cities.2026.107384",
@@ -314,19 +314,19 @@
       "value_usd": 3000
     },
     "apc_paid": null,
-    "fwci": 4.4418,
+    "fwci": 6.5843,
     "is_authors_truncated": false,
     "has_fulltext": false,
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.91247944,
+      "value": 0.9526387,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
     "cited_by_percentile_year": {
-      "min": 95,
-      "max": 97
+      "min": 97,
+      "max": 98
     },
     "biblio": {
       "volume": "178",
@@ -718,8 +718,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 48,
@@ -790,10 +790,10 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 2
+        "cited_by_count": 3
       }
     ],
-    "updated_date": "2026-11-16T12:05:36.265796",
+    "updated_date": "2026-12-08T11:01:30.141942",
     "created_date": "2026-07-09T00:00:00"
   }
 }

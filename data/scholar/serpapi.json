@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 433,
+        "value": 436,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -54,7 +54,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "publication": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "cited_by": {
-        "value": 150,
+        "value": 151,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
         "serpapi_link": "https://serpapi.com/search.json?cites=12968088412087250640&engine=google_scholar&hl=en",
         "cites_id": "12968088412087250640"
@@ -444,8 +444,8 @@
     "table": [
       {
         "citations": {
-          "all": 850,
-          "since_2021": 848
+          "all": 854,
+          "since_2021": 852
         }
       },
       {
@@ -472,7 +472,7 @@
       },
       {
         "year": 2026,
-        "citations": 621
+        "citations": 624
       }
     ]
   },

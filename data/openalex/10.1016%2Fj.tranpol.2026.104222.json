@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.tranpol.2026.104222",
-  "fetched_at": "2026-12-07T19:54:45+00:00",
+  "fetched_at": "2026-12-08T18:45:52+00:00",
   "work": {
     "id": "https://openalex.org/W7162290067",
     "doi": "https://doi.org/10.1016/j.tranpol.2026.104222",
@@ -400,13 +400,13 @@
       "value_usd": 2890
     },
     "apc_paid": null,
-    "fwci": 2.2209,
+    "fwci": 2.1948,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 1,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.81292597,
+      "value": 0.81130139,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
@@ -718,8 +718,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 66,

@@ -64,13 +64,13 @@
   "citations": {
     "scholar": {
       "papers_with_data": 23,
-      "total": 815,
+      "total": 819,
       "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 671,
+      "total": 677,
       "h_index": 6,
       "i10_index": 5
     },
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 850,
-        "recent": 848
+        "all": 854,
+        "recent": 852
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -397,10 +397,10 @@
     "citations_per_year": {
       "2024": 13,
       "2025": 193,
-      "2026": 621
+      "2026": 624
     },
     "article_count": 32,
-    "fetched_at": "2026-12-07T19:54:47+00:00"
+    "fetched_at": "2026-12-08T18:45:56+00:00"
   },
   "scholar_only_works": {
     "total": 9,

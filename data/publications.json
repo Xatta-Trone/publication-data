@@ -527,7 +527,7 @@
     "date_issue": "2026-11",
     "date_created": "2026-07-08",
     "my_position": 4,
-    "citations_openalex": 2,
+    "citations_openalex": 3,
     "citations_crossref": 1,
     "is_open_access": false,
     "oa_url": null,
@@ -567,7 +567,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7167729637",
-    "fwci": 4.4418,
+    "fwci": 6.5843,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "electric scooters",
@@ -583,7 +583,7 @@
       "shared mobility"
     ],
     "citations_by_year": {
-      "2026": 2
+      "2026": 3
     },
     "preprint_links": [],
     "citations_scholar": 2,
@@ -651,7 +651,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7162290067",
-    "fwci": 2.2209,
+    "fwci": 2.1948,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "autonomous vehicles",
@@ -765,7 +765,7 @@
     "date_issue": "2026-03-30",
     "date_created": "2026-03-30",
     "my_position": 2,
-    "citations_openalex": 0,
+    "citations_openalex": 1,
     "citations_crossref": 0,
     "is_open_access": false,
     "oa_url": null,
@@ -805,7 +805,7 @@
     "abstract": "Pedestrian safety at urban shared-use path (SUP) crossings is a growing concern in expanding metros, where conflicts occur between motorised and non-motorised users. This study examines pedestrian crossing behaviours at SUP intersections in five Texas cities, Austin, Houston, Dallas, San Antonio, and El Paso, where high urban density and multimodal traffic increase crash risk. Traditional tools such as the Pedestrian and Bicycle Crash Analysis Tool (PBCAT) rely on manual classification, leading to inefficiencies and inconsistencies. To address this, an automated semantic framework using Transformer-based models (BERT, RoBERTa, DistilBERT) is developed to classify pedestrian maneuvers based on PBCAT definitions. Structural Topic Modeling (STM) is applied to crash narratives (2020–2023) to identify latent themes by maneuver type. To mitigate class imbalance, synthetic narratives are generated using Large Language Models. Models are fine-tuned and evaluated using F1-score and AUC. Results show BERT performs best, while STM highlights key risk factors, informing targeted safety interventions.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7143333690",
-    "fwci": 0.0,
+    "fwci": 2.1948,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian crossing behavior",
@@ -816,7 +816,9 @@
       "class imbalance",
       "risk factors"
     ],
-    "citations_by_year": {},
+    "citations_by_year": {
+      "2026": 1
+    },
     "preprint_links": [],
     "citations_scholar": 0,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:IWHjjKOFINEC",
@@ -902,7 +904,7 @@
     "date_issue": "2026-07",
     "date_created": "2026-02-12",
     "my_position": 3,
-    "citations_openalex": 14,
+    "citations_openalex": 16,
     "citations_crossref": 6,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5141686",
@@ -947,7 +949,7 @@
     "abstract": "Quantum computing introduces powerful computational paradigms capable of addressing optimization and machine learning challenges that are increasingly critical in transportation engineering. This paper presents a comprehensive survey of how quantum algorithms and models are being applied across transportation domains, including intelligent transportation systems, traffic management, vehicle routing, logistics, and autonomous systems. Unlike prior reviews that primarily introduce quantum theory, we systematically connect fundamental quantum principles-qubits, superposition, entanglement, and quantum gates-with specific transportation use cases. We synthesize recent findings showing that the Quantum Approximate Optimization Algorithm, Grover’s search, and hybrid quantum–classical solvers can improve performance in combinatorial problems such as vehicle routing and dynamic traffic signal control, while quantum machine learning models (e.g., Quantum Convolutional Neural Networks, Quantum Generative Adversarial Networks, and clustering algorithms) demonstrate promise in traffic prediction, anomaly detection, and autonomous vehicle perception. Our review highlights that although quantum hardware limitations (noise, scalability, connectivity) remain significant, empirical studies already suggest measurable improvements in solution quality and computational efficiency when compared to classical heuristics. The key contribution of this survey is to map the landscape of quantum computing in transportation engineering, identify application-specific advantages and current bottlenecks, and outline future research directions toward scalable, domain-specific quantum algorithms. By doing so, we provide transportation researchers and practitioners with a structured foundation to integrate quantum approaches into emerging mobility systems, with implications for efficiency, safety, sustainability, and equity.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7128698688",
-    "fwci": 7.9117,
+    "fwci": 9.3144,
     "primary_topic": "Quantum Computing Algorithms and Architecture",
     "keywords": [
       "quantum computing",
@@ -969,7 +971,7 @@
       "combinatorial optimization"
     ],
     "citations_by_year": {
-      "2026": 11,
+      "2026": 13,
       "2025": 3
     },
     "preprint_links": [
@@ -993,7 +995,7 @@
     "date_issue": "2026-06-30",
     "date_created": "2026-01-23",
     "my_position": 2,
-    "citations_openalex": 60,
+    "citations_openalex": 62,
     "citations_crossref": 19,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5345552",
@@ -1058,7 +1060,7 @@
     "abstract": "Mechanistic interpretability seeks to reverse-engineer the internal logic of neural networks by uncovering human-understandable circuits, algorithms, and causal structures that drive model behavior. Unlike post hoc explanations that describe what models do, this paradigm focuses on why and how they compute, tracing information flow through neurons, attention heads, and activation pathways. This survey provides a high-level synthesis of the field-highlighting its motivation, conceptual foundations, and methodological taxonomy rather than enumerating individual techniques. We organize mechanistic interpretability across three abstraction layers— neurons , circuits , and algorithms —and three evaluation perspectives: behavioral , counterfactual , and causal . We further discuss representative approaches and toolchains that enable structural analysis of modern AI systems, outlining how mechanistic interpretability bridges theoretical insights with practical transparency. Despite rapid progress, challenges persist in scaling these analyses to frontier models, resolving polysemantic representations, and establishing standardized causal benchmarks. By connecting historical evolution, current methodologies, and emerging research directions, this survey aims to provide an integrative framework for understanding how mechanistic interpretability can support transparency, reliability, and governance in large-scale AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7125584057",
-    "fwci": 57.3807,
+    "fwci": 58.7784,
     "primary_topic": "Explainable Artificial Intelligence (XAI)",
     "keywords": [
       "mechanistic interpretability",
@@ -1072,7 +1074,7 @@
       "model reliability"
     ],
     "citations_by_year": {
-      "2026": 60
+      "2026": 62
     },
     "preprint_links": [
       {
@@ -1140,7 +1142,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7117994958",
-    "fwci": 4.4418,
+    "fwci": 4.3896,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "fatal crashes",
@@ -1271,7 +1273,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 150,
+    "citations_scholar": 151,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC",
     "is_preprint": false
   },
@@ -1399,7 +1401,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4415319677",
-    "fwci": 1.142,
+    "fwci": 1.1283,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "bicycle accidents",
@@ -1536,7 +1538,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414166955",
-    "fwci": 1.142,
+    "fwci": 1.1283,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -1638,7 +1640,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 433,
+    "citations_scholar": 436,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },
@@ -1688,7 +1690,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4409574640",
-    "fwci": 8.3749,
+    "fwci": 8.2742,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "crash risk factors",
