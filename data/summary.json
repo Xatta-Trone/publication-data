@@ -70,7 +70,7 @@
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 677,
+      "total": 684,
       "h_index": 6,
       "i10_index": 5
     },
@@ -400,7 +400,7 @@
       "2026": 624
     },
     "article_count": 32,
-    "fetched_at": "2026-12-08T18:45:56+00:00"
+    "fetched_at": "2026-12-09T21:21:32+00:00"
   },
   "scholar_only_works": {
     "total": 9,

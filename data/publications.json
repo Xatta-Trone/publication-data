@@ -995,7 +995,7 @@
     "date_issue": "2026-06-30",
     "date_created": "2026-01-23",
     "my_position": 2,
-    "citations_openalex": 62,
+    "citations_openalex": 63,
     "citations_crossref": 19,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5345552",
@@ -1060,7 +1060,7 @@
     "abstract": "Mechanistic interpretability seeks to reverse-engineer the internal logic of neural networks by uncovering human-understandable circuits, algorithms, and causal structures that drive model behavior. Unlike post hoc explanations that describe what models do, this paradigm focuses on why and how they compute, tracing information flow through neurons, attention heads, and activation pathways. This survey provides a high-level synthesis of the field-highlighting its motivation, conceptual foundations, and methodological taxonomy rather than enumerating individual techniques. We organize mechanistic interpretability across three abstraction layers— neurons , circuits , and algorithms —and three evaluation perspectives: behavioral , counterfactual , and causal . We further discuss representative approaches and toolchains that enable structural analysis of modern AI systems, outlining how mechanistic interpretability bridges theoretical insights with practical transparency. Despite rapid progress, challenges persist in scaling these analyses to frontier models, resolving polysemantic representations, and establishing standardized causal benchmarks. By connecting historical evolution, current methodologies, and emerging research directions, this survey aims to provide an integrative framework for understanding how mechanistic interpretability can support transparency, reliability, and governance in large-scale AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7125584057",
-    "fwci": 58.7784,
+    "fwci": 59.387,
     "primary_topic": "Explainable Artificial Intelligence (XAI)",
     "keywords": [
       "mechanistic interpretability",
@@ -1074,7 +1074,7 @@
       "model reliability"
     ],
     "citations_by_year": {
-      "2026": 62
+      "2026": 63
     },
     "preprint_links": [
       {
@@ -1097,7 +1097,7 @@
     "date_issue": "2026-03",
     "date_created": "2026-01-02",
     "my_position": 4,
-    "citations_openalex": 2,
+    "citations_openalex": 3,
     "citations_crossref": 2,
     "is_open_access": false,
     "oa_url": null,
@@ -1142,7 +1142,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7117994958",
-    "fwci": 4.3896,
+    "fwci": 6.5587,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "fatal crashes",
@@ -1157,7 +1157,7 @@
       "countermeasure design"
     ],
     "citations_by_year": {
-      "2026": 2
+      "2026": 3
     },
     "preprint_links": [],
     "citations_scholar": 1,
@@ -1175,7 +1175,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 145,
+    "citations_openalex": 146,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1245,7 +1245,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 24.8754,
+    "fwci": 24.9387,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1264,7 +1264,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 130,
+      "2026": 131,
       "2025": 15
     },
     "preprint_links": [
@@ -1503,7 +1503,7 @@
     "date_issue": "2025-11",
     "date_created": "2025-09-13",
     "my_position": 3,
-    "citations_openalex": 3,
+    "citations_openalex": 4,
     "citations_crossref": 3,
     "is_open_access": false,
     "oa_url": null,
@@ -1538,7 +1538,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414166955",
-    "fwci": 1.1283,
+    "fwci": 1.5003,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -1558,7 +1558,7 @@
       "speed management"
     ],
     "citations_by_year": {
-      "2026": 3
+      "2026": 4
     },
     "preprint_links": [],
     "citations_scholar": 3,
@@ -1576,7 +1576,7 @@
     "date_issue": "2026-01-31",
     "date_created": "2025-06-06",
     "my_position": 3,
-    "citations_openalex": 403,
+    "citations_openalex": 405,
     "citations_crossref": 195,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3743128",
@@ -1616,7 +1616,7 @@
     "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4411095744",
-    "fwci": 68.6511,
+    "fwci": 68.7011,
     "primary_topic": "Neural Networks and Applications",
     "keywords": [
       "Kolmogorov-Arnold networks",
@@ -1630,7 +1630,7 @@
       "parameter efficiency"
     ],
     "citations_by_year": {
-      "2026": 272,
+      "2026": 274,
       "2025": 127,
       "2024": 4
     },
@@ -1726,7 +1726,7 @@
     "date_issue": "2022-10",
     "date_created": "2022-08-24",
     "my_position": 4,
-    "citations_openalex": 5,
+    "citations_openalex": 6,
     "citations_crossref": 4,
     "is_open_access": false,
     "oa_url": null,
@@ -1766,7 +1766,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4293216355",
-    "fwci": 0.414,
+    "fwci": 0.4168,
     "primary_topic": "Masonry and Concrete Structural Analysis",
     "keywords": [
       "failure modes",
@@ -1775,7 +1775,7 @@
       "scale model testing"
     ],
     "citations_by_year": {
-      "2026": 1,
+      "2026": 2,
       "2025": 1,
       "2024": 2,
       "2023": 1

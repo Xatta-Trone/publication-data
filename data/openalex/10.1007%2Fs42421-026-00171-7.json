@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s42421-026-00171-7",
-  "fetched_at": "2026-12-08T18:45:52+00:00",
+  "fetched_at": "2026-12-09T21:21:30+00:00",
   "work": {
     "id": "https://openalex.org/W7172492174",
     "doi": "https://doi.org/10.1007/s42421-026-00171-7",
@@ -217,14 +217,14 @@
       "https://openalex.org/I13511017"
     ],
     "apc_list": {
-      "value": 3190,
+      "value": 3290,
       "currency": "USD",
-      "value_usd": 3190
+      "value_usd": 3290
     },
     "apc_paid": {
-      "value": 3190,
+      "value": 3290,
       "currency": "USD",
-      "value_usd": 3190
+      "value_usd": 3290
     },
     "fwci": 0.0,
     "is_authors_truncated": false,
@@ -605,22 +605,22 @@
     },
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
-        "score": 0.7207000255584717
+        "score": 0.7207000255584717,
+        "id": "https://metadata.un.org/sdg/9"
       },
       {
-        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "score": 0.5142999887466431
+        "score": 0.5142999887466431,
+        "id": "https://metadata.un.org/sdg/11"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7172492174.pdf",
@@ -1187,7 +1187,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7172492174",
     "counts_by_year": [],
-    "updated_date": "2026-11-22T12:46:00.618207",
+    "updated_date": "2026-12-09T08:50:49.936800",
     "created_date": "2026-08-06T00:00:00"
   }
 }

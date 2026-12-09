@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-12-08T18:45:52+00:00",
+  "fetched_at": "2026-12-09T21:21:30+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -307,13 +307,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 68.6511,
+    "fwci": 68.7011,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 403,
+    "cited_by_count": 405,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99948916,
+      "value": 0.99949209,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -598,8 +598,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4411095744.pdf",
@@ -1236,7 +1236,7 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 272
+        "cited_by_count": 274
       },
       {
         "year": 2025,
@@ -1247,7 +1247,7 @@
         "cited_by_count": 4
       }
     ],
-    "updated_date": "2026-12-06T13:09:03.798945",
+    "updated_date": "2026-12-09T08:50:49.936800",
     "created_date": "2025-10-10T00:00:00"
   }
 }

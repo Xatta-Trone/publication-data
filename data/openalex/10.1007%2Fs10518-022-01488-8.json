@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s10518-022-01488-8",
-  "fetched_at": "2026-12-08T18:45:52+00:00",
+  "fetched_at": "2026-12-09T21:21:30+00:00",
   "work": {
     "id": "https://openalex.org/W4293216355",
     "doi": "https://doi.org/10.1007/s10518-022-01488-8",
@@ -343,19 +343,19 @@
       "value_usd": 3390
     },
     "apc_paid": null,
-    "fwci": 0.414,
+    "fwci": 0.4168,
     "is_authors_truncated": false,
     "has_fulltext": false,
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.50433194,
+      "value": 0.5063198,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 71,
-      "max": 74
+      "min": 74,
+      "max": 76
     },
     "biblio": {
       "volume": "20",
@@ -648,9 +648,9 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
-        "score": 0.428600013256073
+        "score": 0.428600013256073,
+        "id": "https://metadata.un.org/sdg/9"
       }
     ],
     "study_designs": [],
@@ -681,8 +681,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 41,
@@ -746,7 +746,7 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 1
+        "cited_by_count": 2
       },
       {
         "year": 2025,
@@ -761,7 +761,7 @@
         "cited_by_count": 1
       }
     ],
-    "updated_date": "2026-12-01T09:48:08.866793",
+    "updated_date": "2026-12-09T08:50:49.936800",
     "created_date": "2022-08-27T00:00:00"
   }
 }
