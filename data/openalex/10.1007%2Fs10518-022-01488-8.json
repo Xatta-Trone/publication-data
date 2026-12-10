@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s10518-022-01488-8",
-  "fetched_at": "2026-12-09T21:21:30+00:00",
+  "fetched_at": "2026-12-10T23:06:45+00:00",
   "work": {
     "id": "https://openalex.org/W4293216355",
     "doi": "https://doi.org/10.1007/s10518-022-01488-8",
@@ -343,13 +343,13 @@
       "value_usd": 3390
     },
     "apc_paid": null,
-    "fwci": 0.4168,
+    "fwci": 0.4254,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 6,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.5063198,
+      "value": 0.51678635,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
@@ -648,8 +648,8 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Industry, innovation and infrastructure",
         "score": 0.428600013256073,
+        "display_name": "Industry, innovation and infrastructure",
         "id": "https://metadata.un.org/sdg/9"
       }
     ],

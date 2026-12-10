@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108382",
-  "fetched_at": "2026-12-09T21:21:30+00:00",
+  "fetched_at": "2026-12-10T23:06:45+00:00",
   "work": {
     "id": "https://openalex.org/W7117994958",
     "doi": "https://doi.org/10.1016/j.aap.2025.108382",
@@ -882,8 +882,8 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "display_name": "Good health and well-being",
         "score": 0.9391000270843506,
+        "display_name": "Good health and well-being",
         "id": "https://metadata.un.org/sdg/3"
       }
     ],
