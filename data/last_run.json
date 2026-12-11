@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-10T23:06:43+00:00",
-  "finished_at": "2026-12-10T23:06:51+00:00",
+  "started_at": "2026-12-11T23:44:11+00:00",
+  "finished_at": "2026-12-11T23:44:43+00:00",
   "ok": true,
   "steps": [
     {
@@ -66,18 +66,46 @@
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
     "citation_changes": {
+      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
+        "from": 87,
+        "to": 91
+      },
+      "Toward safer micromobility: Identifying urban e-scooter crash severity factors through automated machine learning and crash narrative analysis": {
+        "from": 2,
+        "to": 3
+      },
+      "Semantic modelling of pedestrian behaviours at shared-use path crossings: insights from BERT-based architectures and structural topic modelling": {
+        "from": 0,
+        "to": 1
+      },
+      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
+        "from": 66,
+        "to": 67
+      },
+      "Uncovering latent structures of crash typology in narcotic-involved fatal crashes for safe system interventions": {
+        "from": 1,
+        "to": 2
+      },
       "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 151,
-        "to": 152
+        "from": 152,
+        "to": 153
+      },
+      "ST-GraphNet: A Spatio-Temporal Graph Neural Network for Understanding and Predicting Automated Vehicle Crash Severity": {
+        "from": 11,
+        "to": 12
+      },
+      "A data-driven approach to child pedestrian crash analysis using dimension reduction, clustering, and explainable AI": {
+        "from": 3,
+        "to": 4
       },
       "A Survey on Kolmogorov-Arnold Network": {
-        "from": 436,
-        "to": 437
+        "from": 437,
+        "to": 440
       }
     },
     "scholar_total": {
-      "from": 854,
-      "to": 856
+      "from": 856,
+      "to": 870
     }
   }
 }

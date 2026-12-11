@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107038",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W4414201927",
     "doi": "https://doi.org/10.1016/j.cities.2026.107038",
@@ -312,13 +312,13 @@
       "value_usd": 3000
     },
     "apc_paid": null,
-    "fwci": 7.0599,
+    "fwci": 6.9017,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 2,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.94669617,
+      "value": 0.94534514,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -746,24 +746,24 @@
     "sustainable_development_goals": [
       {
         "score": 0.5142999887466431,
-        "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "id": "https://metadata.un.org/sdg/11",
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [
       {
-        "display_name": "Observational Study",
-        "id": "https://openalex.org/study-designs/observational-study"
+        "id": "https://openalex.org/study-designs/observational-study",
+        "display_name": "Observational Study"
       }
     ],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
-    "referenced_works_count": 75,
+    "referenced_works_count": 74,
     "referenced_works": [
       "https://openalex.org/W119759966",
       "https://openalex.org/W292317273",
@@ -838,14 +838,12 @@
       "https://openalex.org/W4412889686",
       "https://openalex.org/W6940490054",
       "https://openalex.org/W6967011443",
-      "https://openalex.org/W7030400070",
       "https://openalex.org/W7039365486"
     ],
     "related_works": [
       "https://openalex.org/W7154970663",
       "https://openalex.org/W7214037256",
       "https://openalex.org/W3209729284",
-      "https://openalex.org/W7165650242",
       "https://openalex.org/W7160326840",
       "https://openalex.org/W3021454351",
       "https://openalex.org/W4287691246",
@@ -861,7 +859,7 @@
         "cited_by_count": 2
       }
     ],
-    "updated_date": "2026-12-06T13:09:03.798945",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2025-10-10T00:00:00"
   }
 }

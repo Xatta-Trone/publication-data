@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3776588",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W4415164192",
     "doi": "https://doi.org/10.1145/3776588",
@@ -565,13 +565,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 25.0764,
+    "fwci": 24.8151,
     "is_authors_truncated": false,
     "has_fulltext": true,
     "cited_by_count": 147,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99820401,
+      "value": 0.99819406,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -1029,8 +1029,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4415164192.pdf",
@@ -1043,6 +1043,7 @@
       "https://openalex.org/W2149684715",
       "https://openalex.org/W2423581336",
       "https://openalex.org/W2469490737",
+      "https://openalex.org/W2566079294",
       "https://openalex.org/W2612445135",
       "https://openalex.org/W2613288670",
       "https://openalex.org/W2626113459",
@@ -1060,7 +1061,6 @@
       "https://openalex.org/W2916954108",
       "https://openalex.org/W2945671985",
       "https://openalex.org/W2950027350",
-      "https://openalex.org/W2950220847",
       "https://openalex.org/W2963163009",
       "https://openalex.org/W2969797940",
       "https://openalex.org/W2970601456",
@@ -1194,7 +1194,7 @@
       "https://openalex.org/W7155369115",
       "https://openalex.org/W7171615593",
       "https://openalex.org/W4391759599",
-      "https://openalex.org/W7165024181",
+      "https://openalex.org/W7164508383",
       "https://openalex.org/W7140101744",
       "https://openalex.org/W3126452686",
       "https://openalex.org/W4383751021",
@@ -1695,7 +1695,7 @@
         "cited_by_count": 15
       }
     ],
-    "updated_date": "2026-12-10T08:27:13.731797",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2025-10-14T00:00:00"
   }
 }

@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -307,13 +307,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 69.1637,
+    "fwci": 67.6648,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 409,
+    "cited_by_count": 407,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99948517,
+      "value": 0.99945914,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -598,14 +598,14 @@
       }
     ],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4411095744.pdf",
       "grobid_xml": "https://content.openalex.org/works/W4411095744.grobid-xml"
     },
-    "referenced_works_count": 133,
+    "referenced_works_count": 131,
     "referenced_works": [
       "https://openalex.org/W1498436455",
       "https://openalex.org/W1533861849",
@@ -649,7 +649,6 @@
       "https://openalex.org/W4399424727",
       "https://openalex.org/W4399554406",
       "https://openalex.org/W4399657340",
-      "https://openalex.org/W4399794906",
       "https://openalex.org/W4399912438",
       "https://openalex.org/W4399912982",
       "https://openalex.org/W4399970395",
@@ -692,7 +691,6 @@
       "https://openalex.org/W4403963925",
       "https://openalex.org/W4404088209",
       "https://openalex.org/W4404088219",
-      "https://openalex.org/W4404091869",
       "https://openalex.org/W4404102102",
       "https://openalex.org/W4404285664",
       "https://openalex.org/W4404311638",
@@ -704,14 +702,13 @@
       "https://openalex.org/W4405936758",
       "https://openalex.org/W4406308687",
       "https://openalex.org/W4406388045",
+      "https://openalex.org/W4407012280",
       "https://openalex.org/W4407424234",
       "https://openalex.org/W4408178078",
       "https://openalex.org/W4408354379",
       "https://openalex.org/W4408371400",
-      "https://openalex.org/W4408690830",
       "https://openalex.org/W4408745455",
       "https://openalex.org/W4408779320",
-      "https://openalex.org/W4408787857",
       "https://openalex.org/W4409367393",
       "https://openalex.org/W4409852345",
       "https://openalex.org/W4410087606",
@@ -737,6 +734,7 @@
       "https://openalex.org/W4417268310",
       "https://openalex.org/W6891906571",
       "https://openalex.org/W6948382885",
+      "https://openalex.org/W7117407473",
       "https://openalex.org/W7134184030",
       "https://openalex.org/W7140309870",
       "https://openalex.org/W7165859265"
@@ -1236,18 +1234,18 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 277
+        "cited_by_count": 278
       },
       {
         "year": 2025,
-        "cited_by_count": 127
+        "cited_by_count": 124
       },
       {
         "year": 2024,
         "cited_by_count": 4
       }
     ],
-    "updated_date": "2026-12-10T08:27:13.731797",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2025-10-10T00:00:00"
   }
 }

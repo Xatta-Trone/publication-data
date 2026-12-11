@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108048",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W4409574640",
     "doi": "https://doi.org/10.1016/j.aap.2025.108048",
@@ -268,13 +268,13 @@
       "value_usd": 4150
     },
     "apc_paid": null,
-    "fwci": 8.2742,
+    "fwci": 8.2002,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 22,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.98336817,
+      "value": 0.98301246,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -663,16 +663,16 @@
     "sustainable_development_goals": [
       {
         "score": 0.651199996471405,
-        "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "id": "https://metadata.un.org/sdg/9",
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 30,
@@ -697,7 +697,6 @@
       "https://openalex.org/W2253795368",
       "https://openalex.org/W2407532027",
       "https://openalex.org/W2519892803",
-      "https://openalex.org/W2567070169",
       "https://openalex.org/W2606330674",
       "https://openalex.org/W2768310002",
       "https://openalex.org/W2771141652",
@@ -705,6 +704,7 @@
       "https://openalex.org/W2783765022",
       "https://openalex.org/W2786209943",
       "https://openalex.org/W2963655672",
+      "https://openalex.org/W2963970792",
       "https://openalex.org/W4387150583",
       "https://openalex.org/W4389047974"
     ],
@@ -731,7 +731,7 @@
         "cited_by_count": 5
       }
     ],
-    "updated_date": "2026-11-29T10:15:13.290424",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2025-04-18T00:00:00"
   }
 }

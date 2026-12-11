@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -718,9 +718,9 @@
         },
         "license": null,
         "license_id": null,
-        "version": "submittedVersion",
-        "is_accepted": false,
-        "is_published": false,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
         "raw_source_name": "SoftwareX, Vol 36, Iss , Pp 103258- (2026)",
         "raw_type": "article"
       }
@@ -775,8 +775,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": true,
-      "grobid_xml": true
+      "grobid_xml": true,
+      "pdf": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7240040549.pdf",
@@ -1341,7 +1341,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7240040549",
     "counts_by_year": [],
-    "updated_date": "2026-12-01T09:48:08.866793",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2026-11-27T00:00:00"
   }
 }

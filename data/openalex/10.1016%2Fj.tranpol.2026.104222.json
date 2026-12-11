@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.tranpol.2026.104222",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W7162290067",
     "doi": "https://doi.org/10.1016/j.tranpol.2026.104222",
@@ -400,13 +400,13 @@
       "value_usd": 2890
     },
     "apc_paid": null,
-    "fwci": 2.1948,
+    "fwci": 2.1773,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 1,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.81130139,
+      "value": 0.81123452,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
@@ -705,21 +705,21 @@
     "sustainable_development_goals": [
       {
         "score": 0.8970999717712402,
-        "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "id": "https://metadata.un.org/sdg/9",
+        "display_name": "Industry, innovation and infrastructure"
       },
       {
         "score": 0.5142999887466431,
-        "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "id": "https://metadata.un.org/sdg/11",
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 66,
@@ -793,7 +793,7 @@
     ],
     "related_works": [
       "https://openalex.org/W7172492174",
-      "https://openalex.org/W4409742540",
+      "https://openalex.org/W4409742504",
       "https://openalex.org/W7165857191",
       "https://openalex.org/W3178012085",
       "https://openalex.org/W7167611197",
@@ -811,7 +811,7 @@
         "cited_by_count": 1
       }
     ],
-    "updated_date": "2026-12-05T11:01:43.913822",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2026-05-26T00:00:00"
   }
 }

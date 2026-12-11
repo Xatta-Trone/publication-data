@@ -1,6 +1,6 @@
 {
   "doi": "10.1080/23249935.2026.2649647",
-  "fetched_at": "2026-12-10T23:06:45+00:00",
+  "fetched_at": "2026-12-11T23:44:13+00:00",
   "work": {
     "id": "https://openalex.org/W7143333690",
     "doi": "https://doi.org/10.1080/23249935.2026.2649647",
@@ -308,13 +308,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 4.3689,
+    "fwci": 4.3547,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 2,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.91055866,
+      "value": 0.9105535,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -595,13 +595,13 @@
     "sustainable_development_goals": [
       {
         "score": 1.0,
-        "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "id": "https://metadata.un.org/sdg/11",
+        "display_name": "Sustainable cities and communities"
       },
       {
         "score": 0.5378999710083008,
-        "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "id": "https://metadata.un.org/sdg/9",
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
@@ -614,8 +614,8 @@
       }
     ],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 135,
@@ -624,6 +624,7 @@
       "https://openalex.org/W326892204",
       "https://openalex.org/W565039249",
       "https://openalex.org/W573071242",
+      "https://openalex.org/W603541133",
       "https://openalex.org/W604668372",
       "https://openalex.org/W784462058",
       "https://openalex.org/W1169086685",
@@ -648,6 +649,7 @@
       "https://openalex.org/W2101105183",
       "https://openalex.org/W2114372989",
       "https://openalex.org/W2128290396",
+      "https://openalex.org/W2136495880",
       "https://openalex.org/W2137091634",
       "https://openalex.org/W2154185312",
       "https://openalex.org/W2154585724",
@@ -677,7 +679,6 @@
       "https://openalex.org/W2798476254",
       "https://openalex.org/W2803800377",
       "https://openalex.org/W2804532721",
-      "https://openalex.org/W2896457183",
       "https://openalex.org/W2899400133",
       "https://openalex.org/W2907196130",
       "https://openalex.org/W2918213768",
@@ -685,6 +686,7 @@
       "https://openalex.org/W2936695845",
       "https://openalex.org/W2948164377",
       "https://openalex.org/W2963034284",
+      "https://openalex.org/W2963341956",
       "https://openalex.org/W2965373594",
       "https://openalex.org/W2966228599",
       "https://openalex.org/W2970641574",
@@ -714,7 +716,6 @@
       "https://openalex.org/W4224087484",
       "https://openalex.org/W4226418765",
       "https://openalex.org/W4229011615",
-      "https://openalex.org/W4230303065",
       "https://openalex.org/W4244980629",
       "https://openalex.org/W4254939953",
       "https://openalex.org/W4291700620",
@@ -734,7 +735,6 @@
       "https://openalex.org/W4382498938",
       "https://openalex.org/W4382680318",
       "https://openalex.org/W4386323021",
-      "https://openalex.org/W4391944260",
       "https://openalex.org/W4395677522",
       "https://openalex.org/W4395703369",
       "https://openalex.org/W4396912902",
@@ -742,6 +742,7 @@
       "https://openalex.org/W4399022735",
       "https://openalex.org/W4399146834",
       "https://openalex.org/W4401049622",
+      "https://openalex.org/W4401179020",
       "https://openalex.org/W4401266616",
       "https://openalex.org/W4402071898",
       "https://openalex.org/W4402324656",
@@ -753,8 +754,7 @@
       "https://openalex.org/W4408162736",
       "https://openalex.org/W6926254799",
       "https://openalex.org/W6960314204",
-      "https://openalex.org/W7014403003",
-      "https://openalex.org/W7045559692"
+      "https://openalex.org/W7014403003"
     ],
     "related_works": [
       "https://openalex.org/W4323363472",
@@ -1180,7 +1180,7 @@
         "cited_by_count": 2
       }
     ],
-    "updated_date": "2026-12-10T08:27:13.731797",
+    "updated_date": "2026-12-11T08:11:17.765722",
     "created_date": "2026-03-31T00:00:00"
   }
 }
