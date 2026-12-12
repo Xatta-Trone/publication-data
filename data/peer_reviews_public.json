@@ -1,9 +1,9 @@
 {
-  "total": 47,
+  "total": 48,
   "unique_journals": 18,
   "by_year": {
     "2025": 11,
-    "2026": 36
+    "2026": 37
   },
   "by_journal": [
     {
@@ -12,9 +12,9 @@
         "0001-4575"
       ],
       "publisher": "Elsevier",
-      "reviews": 9,
+      "reviews": 10,
       "by_year": {
-        "2026": 9
+        "2026": 10
       },
       "cover": "covers/0001-4575.jpg"
     },
@@ -225,6 +225,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Accident Analysis & Prevention",
+      "issn": "0001-4575",
+      "publisher": "Elsevier",
+      "date": "2026-12-11",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Accident Analysis & Prevention",
       "issn": "0001-4575",
