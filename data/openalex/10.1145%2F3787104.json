@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3787104",
-  "fetched_at": "2026-12-12T22:28:35+00:00",
+  "fetched_at": "2026-12-13T21:55:46+00:00",
   "work": {
     "id": "https://openalex.org/W7125584057",
     "doi": "https://doi.org/10.1145/3787104",
@@ -539,6 +539,8 @@
     },
     "is_retracted": false,
     "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
     "is_paratext": false,
     "is_xpac": false,
     "primary_topic": {
@@ -874,8 +876,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 117,

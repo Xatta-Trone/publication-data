@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-12-12T22:28:35+00:00",
+  "fetched_at": "2026-12-13T21:55:46+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -326,6 +326,8 @@
     },
     "is_retracted": false,
     "is_pulled": false,
+    "has_ai_disclosure": true,
+    "ai_disclosure": "AI-based tools were used to assist in language editing, clarity improvement, and text organization. The AI-assisted text was carefully reviewed and manually revised. All authors reviewed and approved the final manuscript and take full responsibility for its content.",
     "is_paratext": false,
     "is_xpac": false,
     "primary_topic": {
@@ -775,8 +777,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7240040549.pdf",
@@ -1341,7 +1343,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7240040549",
     "counts_by_year": [],
-    "updated_date": "2026-12-11T08:11:17.765722",
+    "updated_date": "2026-12-13T07:27:06.082647",
     "created_date": "2026-11-27T00:00:00"
   }
 }

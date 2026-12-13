@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 440,
+        "value": 442,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -54,7 +54,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "publication": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "cited_by": {
-        "value": 153,
+        "value": 154,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
         "serpapi_link": "https://serpapi.com/search.json?cites=12968088412087250640&engine=google_scholar&hl=en",
         "cites_id": "12968088412087250640"
@@ -244,6 +244,20 @@
       "year": "2025"
     },
     {
+      "title": "Semantic modelling of pedestrian behaviours at shared-use path crossings: insights from BERT-based architectures and structural topic modelling",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:IWHjjKOFINEC",
+      "citation_id": "edkjFpwAAAAJ:IWHjjKOFINEC",
+      "authors": "MS Mimi, MM Islam, S Das, AK Dutta, B Dadashova",
+      "publication": "Transportmetrica A: Transport Science, 1-53, 2026",
+      "cited_by": {
+        "value": 2,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18359387056948089712",
+        "serpapi_link": "https://serpapi.com/search.json?cites=18359387056948089712&engine=google_scholar&hl=en",
+        "cites_id": "18359387056948089712"
+      },
+      "year": "2026"
+    },
+    {
       "title": "Uncovering latent structures of crash typology in narcotic-involved fatal crashes for safe system interventions",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:aqlVkmm33-oC",
       "citation_id": "edkjFpwAAAAJ:aqlVkmm33-oC",
@@ -296,20 +310,6 @@
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16229453942720319726",
         "serpapi_link": "https://serpapi.com/search.json?cites=16229453942720319726&engine=google_scholar&hl=en",
         "cites_id": "16229453942720319726"
-      },
-      "year": "2026"
-    },
-    {
-      "title": "Semantic modelling of pedestrian behaviours at shared-use path crossings: insights from BERT-based architectures and structural topic modelling",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:IWHjjKOFINEC",
-      "citation_id": "edkjFpwAAAAJ:IWHjjKOFINEC",
-      "authors": "MS Mimi, MM Islam, S Das, AK Dutta, B Dadashova",
-      "publication": "Transportmetrica A: Transport Science, 1-53, 2026",
-      "cited_by": {
-        "value": 1,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18359387056948089712",
-        "serpapi_link": "https://serpapi.com/search.json?cites=18359387056948089712&engine=google_scholar&hl=en",
-        "cites_id": "18359387056948089712"
       },
       "year": "2026"
     },
@@ -447,8 +447,8 @@
     "table": [
       {
         "citations": {
-          "all": 870,
-          "since_2021": 868
+          "all": 874,
+          "since_2021": 872
         }
       },
       {
@@ -475,7 +475,7 @@
       },
       {
         "year": 2026,
-        "citations": 638
+        "citations": 641
       }
     ]
   },

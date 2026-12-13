@@ -646,7 +646,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7162290067",
-    "fwci": 2.1773,
+    "fwci": 2.1536,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "autonomous vehicles",
@@ -722,7 +722,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414201927",
-    "fwci": 6.9017,
+    "fwci": 6.5546,
     "primary_topic": "Disaster Management and Resilience",
     "keywords": [
       "wildfire evacuation",
@@ -800,7 +800,7 @@
     "abstract": "Pedestrian safety at urban shared-use path (SUP) crossings is a growing concern in expanding metros, where conflicts occur between motorised and non-motorised users. This study examines pedestrian crossing behaviours at SUP intersections in five Texas cities, Austin, Houston, Dallas, San Antonio, and El Paso, where high urban density and multimodal traffic increase crash risk. Traditional tools such as the Pedestrian and Bicycle Crash Analysis Tool (PBCAT) rely on manual classification, leading to inefficiencies and inconsistencies. To address this, an automated semantic framework using Transformer-based models (BERT, RoBERTa, DistilBERT) is developed to classify pedestrian maneuvers based on PBCAT definitions. Structural Topic Modeling (STM) is applied to crash narratives (2020–2023) to identify latent themes by maneuver type. To mitigate class imbalance, synthetic narratives are generated using Large Language Models. Models are fine-tuned and evaluated using F1-score and AUC. Results show BERT performs best, while STM highlights key risk factors, informing targeted safety interventions.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7143333690",
-    "fwci": 4.3547,
+    "fwci": 4.3073,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian crossing behavior",
@@ -815,7 +815,7 @@
       "2026": 2
     },
     "preprint_links": [],
-    "citations_scholar": 1,
+    "citations_scholar": 2,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:IWHjjKOFINEC",
     "is_preprint": false
   },
@@ -1137,7 +1137,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7117994958",
-    "fwci": 6.5587,
+    "fwci": 6.4609,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "fatal crashes",
@@ -1170,7 +1170,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 150,
+    "citations_openalex": 151,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1240,7 +1240,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 25.2365,
+    "fwci": 25.2488,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1259,7 +1259,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 135,
+      "2026": 136,
       "2025": 15
     },
     "preprint_links": [
@@ -1268,7 +1268,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 153,
+    "citations_scholar": 154,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC",
     "is_preprint": false
   },
@@ -1635,7 +1635,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 440,
+    "citations_scholar": 442,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },
@@ -1685,7 +1685,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4409574640",
-    "fwci": 8.2002,
+    "fwci": 8.1,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "crash risk factors",
