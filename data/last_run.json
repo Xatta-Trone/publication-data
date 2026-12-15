@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-13T21:55:45+00:00",
-  "finished_at": "2026-12-13T21:55:49+00:00",
+  "started_at": "2026-12-15T02:10:07+00:00",
+  "finished_at": "2026-12-15T02:10:13+00:00",
   "ok": true,
   "steps": [
     {
@@ -65,22 +65,9 @@
     "preprints_moved_off": [],
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "Semantic modelling of pedestrian behaviours at shared-use path crossings: insights from BERT-based architectures and structural topic modelling": {
-        "from": 1,
-        "to": 2
-      },
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 153,
-        "to": 154
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 440,
-        "to": 442
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 870,
+      "from": 874,
       "to": 874
     }
   }

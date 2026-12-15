@@ -1571,7 +1571,7 @@
     "date_issue": "2026-01-31",
     "date_created": "2025-06-06",
     "my_position": 3,
-    "citations_openalex": 407,
+    "citations_openalex": 409,
     "citations_crossref": 195,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3743128",
@@ -1611,7 +1611,7 @@
     "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4411095744",
-    "fwci": 67.6648,
+    "fwci": 67.374,
     "primary_topic": "Neural Networks and Applications",
     "keywords": [
       "Kolmogorov-Arnold networks",
@@ -1625,7 +1625,7 @@
       "parameter efficiency"
     ],
     "citations_by_year": {
-      "2026": 278,
+      "2026": 280,
       "2025": 124,
       "2024": 4
     },
