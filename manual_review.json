@@ -8,5 +8,17 @@
     "A done entry stays so you can change its image_url later. If status says error, use (b) instead:",
     "some publisher sites (Taylor & Francis, SAGE, ACM) block downloads by scripts."
   ],
-  "covers": []
+  "covers": [
+    {
+      "key": "1471-2458",
+      "name": "BMC Public Health",
+      "kind": "journal you review for",
+      "why": "No automatic cover source for this publisher",
+      "image_url": "",
+      "put_file_at": "site/covers/1471-2458.jpg   (or .png / .webp / .gif / .svg)",
+      "status": "needed",
+      "last_tried": "2026-12-16T17:24:35+00:00",
+      "failed_url": null
+    }
+  ]
 }

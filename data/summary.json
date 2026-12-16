@@ -412,8 +412,8 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 48,
-    "unique_journals": 18,
+    "total": 49,
+    "unique_journals": 19,
     "by_journal": {
       "Accident Analysis & Prevention": 10,
       "Transportation Research Record Journal of the Transportation Research Board": 9,
@@ -423,15 +423,16 @@
       "Transport Policy": 2,
       "Biosystems": 2,
       "Journal of Transportation Safety & Security": 2,
-      "SN Social Sciences": 1,
-      "Transportation Research Part F Traffic Psychology and Behaviour": 1,
-      "ACM Computing Surveys": 1,
+      "BMC Public Health": 1,
+      "Results in Engineering": 1,
       "Scientific Reports": 1,
       "Engineering Applications of Artificial Intelligence": 1,
-      "Results in Engineering": 1,
+      "SN Social Sciences": 1,
+      "ACM Computing Surveys": 1,
+      "Transportation Research Part F Traffic Psychology and Behaviour": 1,
       "Australian and New Zealand Journal of Public Health": 1,
-      "Journal of Public Transportation": 1,
       "Computer Science Review": 1,
+      "Journal of Public Transportation": 1,
       "Journal of Transport & Health": 1
     },
     "unresolved_venues": []

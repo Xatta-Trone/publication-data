@@ -1,0 +1,241 @@
+{
+  "issn": "1471-2458",
+  "title": "BMC Public Health",
+  "publisher": "Springer (Biomed Central Ltd.)",
+  "issns": [
+    "1471-2458",
+    "1471-2458"
+  ],
+  "source": "crossref",
+  "record": {
+    "last-status-check-time": 1759277629377,
+    "counts": {
+      "current-dois": 9429,
+      "backfile-dois": 21101,
+      "total-dois": 30530
+    },
+    "breakdowns": {
+      "dois-by-issued-year": [
+        [
+          2024,
+          3622
+        ],
+        [
+          2025,
+          3243
+        ],
+        [
+          2023,
+          2564
+        ],
+        [
+          2022,
+          2463
+        ],
+        [
+          2021,
+          2338
+        ],
+        [
+          2020,
+          1921
+        ],
+        [
+          2019,
+          1763
+        ],
+        [
+          2015,
+          1450
+        ],
+        [
+          2014,
+          1405
+        ],
+        [
+          2018,
+          1318
+        ],
+        [
+          2013,
+          1280
+        ],
+        [
+          2012,
+          1180
+        ],
+        [
+          2016,
+          1119
+        ],
+        [
+          2017,
+          1081
+        ],
+        [
+          2011,
+          1056
+        ],
+        [
+          2010,
+          815
+        ],
+        [
+          2009,
+          509
+        ],
+        [
+          2008,
+          433
+        ],
+        [
+          2007,
+          359
+        ],
+        [
+          2006,
+          314
+        ],
+        [
+          2005,
+          142
+        ],
+        [
+          2004,
+          69
+        ],
+        [
+          2003,
+          42
+        ],
+        [
+          2002,
+          27
+        ],
+        [
+          2001,
+          17
+        ]
+      ]
+    },
+    "publisher": "Springer (Biomed Central Ltd.)",
+    "coverage": {
+      "affiliations-current": 0.0,
+      "similarity-checking-current": 1.0,
+      "descriptions-current": 0.0,
+      "ror-ids-current": 0.0,
+      "funders-backfile": 0.3152457229515189,
+      "licenses-backfile": 0.9057864556182171,
+      "funders-current": 0.5344151023438329,
+      "affiliations-backfile": 0.0,
+      "resource-links-backfile": 0.9057864556182171,
+      "orcids-backfile": 0.2688972086630965,
+      "update-policies-current": 1.0,
+      "ror-ids-backfile": 0.0,
+      "orcids-current": 0.158235231731891,
+      "similarity-checking-backfile": 0.9957347992986114,
+      "references-backfile": 0.992986114402161,
+      "descriptions-backfile": 0.0,
+      "award-numbers-backfile": 0.2445855646651817,
+      "update-policies-backfile": 0.7810056395431496,
+      "licenses-current": 1.0,
+      "award-numbers-current": 0.3991939760313925,
+      "abstracts-backfile": 0.4279891948248898,
+      "resource-links-current": 1.0,
+      "abstracts-current": 0.6206384558277654,
+      "references-current": 0.9872733057588291
+    },
+    "title": "BMC Public Health",
+    "subjects": [],
+    "coverage-type": {
+      "all": {
+        "last-status-check-time": 1759277629377,
+        "affiliations": 0.0,
+        "abstracts": 0.4874877169996725,
+        "orcids": 0.2347199475925319,
+        "licenses": 0.9348837209302326,
+        "references": 0.9912217490992467,
+        "funders": 0.3829348182115952,
+        "similarity-checking": 0.9970520799213888,
+        "award-numbers": 0.2923354077956109,
+        "ror-ids": 0.0,
+        "update-policies": 0.8486406812970848,
+        "resource-links": 0.9348837209302326,
+        "descriptions": 0.0
+      },
+      "backfile": {
+        "last-status-check-time": 1759277629377,
+        "affiliations": 0.0,
+        "abstracts": 0.4279891948248898,
+        "orcids": 0.2688972086630965,
+        "licenses": 0.9057864556182171,
+        "references": 0.992986114402161,
+        "funders": 0.3152457229515189,
+        "similarity-checking": 0.9957347992986114,
+        "award-numbers": 0.2445855646651817,
+        "ror-ids": 0.0,
+        "update-policies": 0.7810056395431496,
+        "resource-links": 0.9057864556182171,
+        "descriptions": 0.0
+      },
+      "current": {
+        "last-status-check-time": 1759277629377,
+        "affiliations": 0.0,
+        "abstracts": 0.6206384558277654,
+        "orcids": 0.158235231731891,
+        "licenses": 1.0,
+        "references": 0.9872733057588291,
+        "funders": 0.5344151023438329,
+        "similarity-checking": 1.0,
+        "award-numbers": 0.3991939760313925,
+        "ror-ids": 0.0,
+        "update-policies": 1.0,
+        "resource-links": 1.0,
+        "descriptions": 0.0
+      }
+    },
+    "flags": {
+      "deposits-abstracts-current": true,
+      "deposits-orcids-current": true,
+      "deposits": true,
+      "deposits-affiliations-backfile": false,
+      "deposits-update-policies-backfile": true,
+      "deposits-similarity-checking-backfile": true,
+      "deposits-award-numbers-current": true,
+      "deposits-resource-links-current": true,
+      "deposits-ror-ids-current": false,
+      "deposits-articles": true,
+      "deposits-affiliations-current": false,
+      "deposits-funders-current": true,
+      "deposits-references-backfile": true,
+      "deposits-ror-ids-backfile": false,
+      "deposits-abstracts-backfile": true,
+      "deposits-licenses-backfile": true,
+      "deposits-award-numbers-backfile": true,
+      "deposits-descriptions-current": false,
+      "deposits-references-current": true,
+      "deposits-resource-links-backfile": true,
+      "deposits-descriptions-backfile": false,
+      "deposits-orcids-backfile": true,
+      "deposits-funders-backfile": true,
+      "deposits-update-policies-current": true,
+      "deposits-similarity-checking-current": true,
+      "deposits-licenses-current": true
+    },
+    "ISSN": [
+      "1471-2458",
+      "1471-2458"
+    ],
+    "issn-type": [
+      {
+        "type": "print",
+        "value": "1471-2458"
+      },
+      {
+        "type": "electronic",
+        "value": "1471-2458"
+      }
+    ]
+  },
+  "fetched_at": "2026-12-16T17:24:35+00:00"
+}

@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-16T02:28:18+00:00",
-  "finished_at": "2026-12-16T02:28:24+00:00",
+  "started_at": "2026-12-16T17:24:32+00:00",
+  "finished_at": "2026-12-16T17:24:39+00:00",
   "ok": true,
   "steps": [
     {
@@ -31,7 +31,7 @@
       "step": "fetch_scholar.py",
       "critical": false,
       "ok": true,
-      "last_line": "}"
+      "last_line": "Cached copy is 14.9 h old (< 20 h); not contacting Scholar. Use --refresh to force."
     },
     {
       "step": "fetch_covers.py",
@@ -63,28 +63,11 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 0,
+    "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
-        "from": 91,
-        "to": 92
-      },
-      "Quantum Computing in Transportation Engineering: A Survey": {
-        "from": 22,
-        "to": 24
-      },
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 154,
-        "to": 155
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 442,
-        "to": 444
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 874,
+      "from": 880,
       "to": 880
     }
   }
