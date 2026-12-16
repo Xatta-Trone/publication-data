@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 874,
-      "recent": 872
+      "all": 880,
+      "recent": 878
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -19,8 +19,8 @@
   },
   "citations_per_year": {
     "2024": 13,
-    "2025": 193,
-    "2026": 641
+    "2025": 182,
+    "2026": 657
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 442,
+      "citations": 444,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -38,7 +38,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "venue": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "year": 2025,
-      "citations": 154,
+      "citations": 155,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
       "scholar_id": "edkjFpwAAAAJ:Se3iqnhoufwC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC"
@@ -48,7 +48,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "venue": "Neurocomputing, 135736, 2026",
       "year": 2026,
-      "citations": 91,
+      "citations": 92,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
       "scholar_id": "edkjFpwAAAAJ:GnPB-g6toBAC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC"
@@ -78,7 +78,7 @@
       "authors": "S Somvanshi, S Das, MM Islam, SBB Polock, G Chhetri, D Anderson",
       "venue": "IEEE Transactions on Intelligent Transportation Systems, 2026",
       "year": 2026,
-      "citations": 22,
+      "citations": 24,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3206074776682326707",
       "scholar_id": "edkjFpwAAAAJ:2osOgNQ5qMEC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:2osOgNQ5qMEC"
@@ -204,6 +204,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_FxGoFyzp5QC"
     },
     {
+      "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
+      "authors": "MS Mimi, MM Islam, S Barua, TI Chowdhury, A GhoshTusti, G Chhetri, ...",
+      "venue": "Transport Policy 185, 104222, 2026",
+      "year": 2026,
+      "citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16229453942720319726",
+      "scholar_id": "edkjFpwAAAAJ:mB3voiENLucC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mB3voiENLucC"
+    },
+    {
       "title": "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western US",
       "authors": "SBB Polock, S Das, S Somvanshi, MM Islam, A Sheykhfard",
       "venue": "Cities 174, 107038, 2026",
@@ -212,16 +222,6 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14031740330176009576",
       "scholar_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC"
-    },
-    {
-      "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
-      "authors": "MS Mimi, MM Islam, S Barua, TI Chowdhury, AG Tusti, G Chhetri, S Das",
-      "venue": "Transport Policy, 104222, 2026",
-      "year": 2026,
-      "citations": 1,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16229453942720319726",
-      "scholar_id": "edkjFpwAAAAJ:mB3voiENLucC",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mB3voiENLucC"
     },
     {
       "title": "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics",
@@ -367,5 +367,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-15T02:10:11+00:00"
+  "fetched_at": "2026-12-16T02:28:23+00:00"
 }

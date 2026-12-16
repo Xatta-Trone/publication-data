@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/icdmw69685.2025.00217",
-  "fetched_at": "2026-12-15T02:10:09+00:00",
+  "fetched_at": "2026-12-16T02:28:20+00:00",
   "work": {
     "id": "https://openalex.org/W7134911408",
     "doi": "https://doi.org/10.1109/icdmw69685.2025.00217",
@@ -26,7 +26,8 @@
         "display_name": "IEEE ... International Conference on Data Mining workshops",
         "issn_l": "2375-9259",
         "issn": [
-          "2375-9259"
+          "2375-9259",
+          "2375-9232"
         ],
         "is_oa": false,
         "is_in_doaj": false,
@@ -522,7 +523,8 @@
           "display_name": "IEEE ... International Conference on Data Mining workshops",
           "issn_l": "2375-9259",
           "issn": [
-            "2375-9259"
+            "2375-9259",
+            "2375-9232"
           ],
           "is_oa": false,
           "is_in_doaj": false,
@@ -553,22 +555,22 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
+        "id": "https://metadata.un.org/sdg/9",
         "display_name": "Industry, innovation and infrastructure",
-        "score": 0.7207000255584717,
-        "id": "https://metadata.un.org/sdg/9"
+        "score": 0.7207000255584717
       },
       {
+        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "score": 0.5142999887466431,
-        "id": "https://metadata.un.org/sdg/11"
+        "score": 0.5142999887466431
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 29,
@@ -1066,7 +1068,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7134911408",
     "counts_by_year": [],
-    "updated_date": "2026-12-07T08:38:52.554165",
+    "updated_date": "2026-12-15T07:48:57.085620",
     "created_date": "2026-03-12T00:00:00"
   }
 }

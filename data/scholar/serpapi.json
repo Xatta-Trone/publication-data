@@ -40,7 +40,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "publication": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "cited_by": {
-        "value": 442,
+        "value": 444,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
         "serpapi_link": "https://serpapi.com/search.json?cites=3685491142183386535&engine=google_scholar&hl=en",
         "cites_id": "3685491142183386535"
@@ -54,7 +54,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "publication": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "cited_by": {
-        "value": 154,
+        "value": 155,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
         "serpapi_link": "https://serpapi.com/search.json?cites=12968088412087250640&engine=google_scholar&hl=en",
         "cites_id": "12968088412087250640"
@@ -68,7 +68,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "publication": "Neurocomputing, 135736, 2026",
       "cited_by": {
-        "value": 91,
+        "value": 92,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
         "serpapi_link": "https://serpapi.com/search.json?cites=3749797434443778160%2C12017054761158178655%2C6142543338840008355%2C10441399232676666373&engine=google_scholar&hl=en",
         "cites_id": "3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373"
@@ -110,7 +110,7 @@
       "authors": "S Somvanshi, S Das, MM Islam, SBB Polock, G Chhetri, D Anderson",
       "publication": "IEEE Transactions on Intelligent Transportation Systems, 2026",
       "cited_by": {
-        "value": 22,
+        "value": 24,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3206074776682326707",
         "serpapi_link": "https://serpapi.com/search.json?cites=3206074776682326707&engine=google_scholar&hl=en",
         "cites_id": "3206074776682326707"
@@ -286,6 +286,20 @@
       "year": "2025"
     },
     {
+      "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mB3voiENLucC",
+      "citation_id": "edkjFpwAAAAJ:mB3voiENLucC",
+      "authors": "MS Mimi, MM Islam, S Barua, TI Chowdhury, A GhoshTusti, G Chhetri, ...",
+      "publication": "Transport Policy 185, 104222, 2026",
+      "cited_by": {
+        "value": 1,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16229453942720319726",
+        "serpapi_link": "https://serpapi.com/search.json?cites=16229453942720319726&engine=google_scholar&hl=en",
+        "cites_id": "16229453942720319726"
+      },
+      "year": "2026"
+    },
+    {
       "title": "Who leaves, when, and how? Dissecting evacuation choices from a survey of at-risk residents in the Western US",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC",
       "citation_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
@@ -296,20 +310,6 @@
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14031740330176009576",
         "serpapi_link": "https://serpapi.com/search.json?cites=14031740330176009576&engine=google_scholar&hl=en",
         "cites_id": "14031740330176009576"
-      },
-      "year": "2026"
-    },
-    {
-      "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mB3voiENLucC",
-      "citation_id": "edkjFpwAAAAJ:mB3voiENLucC",
-      "authors": "MS Mimi, MM Islam, S Barua, TI Chowdhury, AG Tusti, G Chhetri, S Das",
-      "publication": "Transport Policy, 104222, 2026",
-      "cited_by": {
-        "value": 1,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16229453942720319726",
-        "serpapi_link": "https://serpapi.com/search.json?cites=16229453942720319726&engine=google_scholar&hl=en",
-        "cites_id": "16229453942720319726"
       },
       "year": "2026"
     },
@@ -447,8 +447,8 @@
     "table": [
       {
         "citations": {
-          "all": 874,
-          "since_2021": 872
+          "all": 880,
+          "since_2021": 878
         }
       },
       {
@@ -471,11 +471,11 @@
       },
       {
         "year": 2025,
-        "citations": 193
+        "citations": 182
       },
       {
         "year": 2026,
-        "citations": 641
+        "citations": 657
       }
     ]
   },
