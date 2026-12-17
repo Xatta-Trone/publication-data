@@ -1,9 +1,9 @@
 {
-  "total": 49,
+  "total": 51,
   "unique_journals": 19,
   "by_year": {
     "2025": 11,
-    "2026": 38
+    "2026": 40
   },
   "by_journal": [
     {
@@ -37,9 +37,9 @@
         "1538-957X"
       ],
       "publisher": "Informa UK (Taylor & Francis)",
-      "reviews": 5,
+      "reviews": 6,
       "by_year": {
-        "2026": 5
+        "2026": 6
       },
       "cover": "covers/1538-9588.jpg"
     },
@@ -49,9 +49,9 @@
         "2666-691X"
       ],
       "publisher": "Elsevier",
-      "reviews": 4,
+      "reviews": 5,
       "by_year": {
-        "2026": 4
+        "2026": 5
       },
       "cover": "covers/2666-691X.jpg"
     },
@@ -237,6 +237,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Transportation Engineering",
+      "issn": "2666-691X",
+      "publisher": "Elsevier",
+      "date": "2026-12-16",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Accident Analysis & Prevention",
       "issn": "0001-4575",
@@ -506,6 +516,16 @@
       "role": "reviewer",
       "type": "review",
       "verified_by": "Elsevier Editorial"
+    },
+    {
+      "journal": "Traffic Injury Prevention",
+      "issn": "1538-957X",
+      "publisher": "Informa UK (Taylor & Francis)",
+      "date": "2026",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Web of Science Researcher Profiles"
     },
     {
       "journal": "Traffic Injury Prevention",

@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108382",
-  "fetched_at": "2026-12-16T02:28:20+00:00",
+  "fetched_at": "2026-12-17T13:27:17+00:00",
   "work": {
     "id": "https://openalex.org/W7117994958",
     "doi": "https://doi.org/10.1016/j.aap.2025.108382",
@@ -358,13 +358,13 @@
       "value_usd": 4150
     },
     "apc_paid": null,
-    "fwci": 6.4609,
+    "fwci": 6.3624,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 3,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.95116396,
+      "value": 0.95016582,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -884,9 +884,9 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/3",
+        "score": 0.9391000270843506,
         "display_name": "Good health and well-being",
-        "score": 0.9391000270843506
+        "id": "https://metadata.un.org/sdg/3"
       }
     ],
     "study_designs": [],
@@ -899,8 +899,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 72,

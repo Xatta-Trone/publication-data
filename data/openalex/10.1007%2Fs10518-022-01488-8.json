@@ -1,6 +1,6 @@
 {
   "doi": "10.1007/s10518-022-01488-8",
-  "fetched_at": "2026-12-16T02:28:20+00:00",
+  "fetched_at": "2026-12-17T13:27:17+00:00",
   "work": {
     "id": "https://openalex.org/W4293216355",
     "doi": "https://doi.org/10.1007/s10518-022-01488-8",
@@ -650,9 +650,9 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "id": "https://metadata.un.org/sdg/9",
+        "score": 0.428600013256073,
         "display_name": "Industry, innovation and infrastructure",
-        "score": 0.428600013256073
+        "id": "https://metadata.un.org/sdg/9"
       }
     ],
     "study_designs": [],
@@ -683,8 +683,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 41,
