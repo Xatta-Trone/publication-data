@@ -49,6 +49,11 @@
     "name": "Transportation Research Part F Traffic Psychology and Behaviour",
     "source": "elsevier"
   },
+  "1471-2458": {
+    "name": "BMC Public Health",
+    "source": "manual",
+    "sha": "5bb038dc26c86666"
+  },
   "1524-9050": {
     "name": "IEEE Transactions on Intelligent Transportation Systems",
     "source": "ieee"
