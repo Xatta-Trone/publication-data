@@ -200,18 +200,6 @@
       "cover": "covers/2590-1230.jpg"
     },
     {
-      "journal": "SN Social Sciences",
-      "issns": [
-        "2662-9283"
-      ],
-      "publisher": "Springer-Verlag",
-      "reviews": 1,
-      "by_year": {
-        "2026": 1
-      },
-      "cover": "covers/2662-9283.jpg"
-    },
-    {
       "journal": "Scientific Reports",
       "issns": [
         "2045-2322"
@@ -222,6 +210,18 @@
         "2026": 1
       },
       "cover": "covers/2045-2322.jpg"
+    },
+    {
+      "journal": "SN Social Sciences",
+      "issns": [
+        "2662-9283"
+      ],
+      "publisher": "Springer-Verlag",
+      "reviews": 1,
+      "by_year": {
+        "2026": 1
+      },
+      "cover": "covers/2662-9283.jpg"
     },
     {
       "journal": "Transportation Research Part F Traffic Psychology and Behaviour",

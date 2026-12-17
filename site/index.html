@@ -544,7 +544,7 @@ footer ul { padding-left: 18px; margin: 6px 0; }
       o.n += 1; o.cover = o.cover || p.cover; others.set(name, o);
     });
     $("#other-heading").hidden = !others.size;
-    $("#other-grid").innerHTML = [...others.values()].map((o) =>
+    $("#other-grid").innerHTML = [...others.values()].sort((a, b) => b.n - a.n || a.name.localeCompare(b.name)).map((o) =>
       `<figure>${coverHtml(o.cover, o.name)}<figcaption>${esc(o.name)}<span>${esc(typeLabel(o.type))}${o.n > 1 ? ` · ${o.n}` : ""}</span></figcaption></figure>`).join("");
   }
 

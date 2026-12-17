@@ -20,21 +20,21 @@
   },
   "unique_journals": 15,
   "journals": {
-    "ACM Computing Surveys": 3,
     "Accident Analysis & Prevention": 3,
+    "ACM Computing Surveys": 3,
     "Cities": 2,
-    "Neurocomputing": 1,
-    "SoftwareX": 1,
+    "Bulletin of Earthquake Engineering": 1,
     "Data Science for Transportation": 1,
+    "IEEE Transactions on Intelligent Transportation Systems": 1,
+    "International Journal of Transportation Science and Technology": 1,
+    "Journal of Safety Research": 1,
+    "Journal of Transportation Safety & Security": 1,
+    "Neurocomputing": 1,
     "Scientific Reports": 1,
+    "SoftwareX": 1,
     "Transport Policy": 1,
     "Transportation Research Record: Journal of the Transportation Research Board": 1,
-    "International Journal of Transportation Science and Technology": 1,
-    "Transportmetrica A: Transport Science": 1,
-    "Journal of Transportation Safety & Security": 1,
-    "IEEE Transactions on Intelligent Transportation Systems": 1,
-    "Journal of Safety Research": 1,
-    "Bulletin of Earthquake Engineering": 1
+    "Transportmetrica A: Transport Science": 1
   },
   "journal_covers": {
     "Neurocomputing": "covers/0925-2312.jpg",
@@ -57,9 +57,9 @@
     "Bulletin of Earthquake Engineering": "covers/1570-761X.jpg"
   },
   "other_venues": {
+    "2025 IEEE International Conference on Data Mining Workshops (ICDMW) (proceedings-article)": 1,
     "None (edited-book)": 1,
-    "Proceedings of the 1st ACM SIGSPATIAL International Workshop on Spatial Intelligence for Smart and Connected Communities (proceedings-article)": 1,
-    "2025 IEEE International Conference on Data Mining Workshops (ICDMW) (proceedings-article)": 1
+    "Proceedings of the 1st ACM SIGSPATIAL International Workshop on Spatial Intelligence for Smart and Connected Communities (proceedings-article)": 1
   },
   "citations": {
     "scholar": {
@@ -420,20 +420,20 @@
       "Traffic Injury Prevention": 6,
       "Transportation Engineering": 5,
       "Transportation Research Interdisciplinary Perspectives": 4,
-      "Transport Policy": 2,
       "Biosystems": 2,
       "Journal of Transportation Safety & Security": 2,
-      "Engineering Applications of Artificial Intelligence": 1,
-      "BMC Public Health": 1,
-      "Transportation Research Part F Traffic Psychology and Behaviour": 1,
-      "Results in Engineering": 1,
+      "Transport Policy": 2,
       "ACM Computing Surveys": 1,
-      "SN Social Sciences": 1,
-      "Scientific Reports": 1,
       "Australian and New Zealand Journal of Public Health": 1,
-      "Journal of Public Transportation": 1,
+      "BMC Public Health": 1,
       "Computer Science Review": 1,
-      "Journal of Transport & Health": 1
+      "Engineering Applications of Artificial Intelligence": 1,
+      "Journal of Public Transportation": 1,
+      "Journal of Transport & Health": 1,
+      "Results in Engineering": 1,
+      "Scientific Reports": 1,
+      "SN Social Sciences": 1,
+      "Transportation Research Part F Traffic Psychology and Behaviour": 1
     },
     "unresolved_venues": []
   }

@@ -337,6 +337,11 @@ def co_author_counts(pubs: list[dict], scholar_co: list[dict] | None = None) -> 
     }
 
 
+def by_count_then_name(counts: Counter) -> dict:
+    """Most frequent first; same count in alphabetical order (ignoring case)."""
+    return dict(sorted(counts.items(), key=lambda kv: (-kv[1], (kv[0] or "").casefold())))
+
+
 def peer_review_venues() -> tuple[dict, list[str]]:
     """Count peer reviews per journal name (from data/journals/<issn>.json).
 
@@ -360,7 +365,7 @@ def peer_review_venues() -> tuple[dict, list[str]]:
         else:
             counts[f"[unresolved] {gid}"] += 1
             unresolved.append(gid)
-    return dict(counts.most_common()), sorted(set(unresolved))
+    return by_count_then_name(counts), sorted(set(unresolved))
 
 
 def citation_summary(rows: list[dict]) -> dict:
@@ -406,7 +411,7 @@ def peer_reviews_public() -> dict:
             j["all_issns"] |= {issn, *(i.upper() for i in info.get("issns") or [])}
         if items[-1]["year"]:
             j["by_year"][items[-1]["year"]] += 1
-    by_journal = sorted(journals.values(), key=lambda j: (-j["reviews"], j["journal"]))
+    by_journal = sorted(journals.values(), key=lambda j: (-j["reviews"], j["journal"].casefold()))
     for j in by_journal:
         j["issns"] = sorted(j["issns"])
         j["by_year"] = dict(sorted(j["by_year"].items()))
@@ -598,9 +603,9 @@ def main() -> None:
         "author_position_journal_articles": dict(Counter(r["position_bucket"] for r in journals)),
         "by_type": dict(Counter(r["type"] for r in rows)),
         "unique_journals": len({r["venue"] for r in journals if r["venue"]}),
-        "journals": dict(Counter(r["venue"] for r in journals).most_common()),
+        "journals": by_count_then_name(Counter(r["venue"] for r in journals)),
         "journal_covers": {p["venue"]: p["cover"] for p in pubs if p.get("cover")},
-        "other_venues": dict(Counter(f'{r["venue"]} ({r["type"]})' for r in other).most_common()),
+        "other_venues": by_count_then_name(Counter(f'{r["venue"]} ({r["type"]})' for r in other)),
         "citations": citation_summary(rows),
         "co_authors": co_author_counts(pubs, (scholar or {}).get("co_authors")),
         "scholar_profile": {k: scholar[k] for k in ("name", "profile_url", "metrics", "citations_per_year",

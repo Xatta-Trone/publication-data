@@ -151,6 +151,9 @@ uploaded as the Pages artifact in the same job.
   the same single profile request / SerpApi answer, never an extra Scholar page),
   saved at 96×96 and served from `public/photos/`, matched to `co_authors` by
   first + last name. Both are copied into `public/` by `build_public`.
+- **Venue order:** journal, other-venue and peer-review lists are sorted by count,
+  then alphabetically ignoring case (`summarize.by_count_then_name()`); the
+  viewer shows them in that order.
 - **Matching Scholar to ORCID works:** normalized title, `SequenceMatcher`
   ratio ≥ 0.92, each Scholar entry used once.
 - **Peer reviews:** publish journal/date/role/publisher only. The reviewed
