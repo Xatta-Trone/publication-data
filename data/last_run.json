@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-17T21:32:41+00:00",
-  "finished_at": "2026-12-17T21:32:43+00:00",
+  "started_at": "2026-12-17T21:44:35+00:00",
+  "finished_at": "2026-12-17T21:44:36+00:00",
   "ok": true,
   "steps": [
     {
@@ -31,7 +31,7 @@
       "step": "fetch_scholar.py",
       "critical": false,
       "ok": true,
-      "last_line": "Cached copy is 8.1 h old (< 20 h); not contacting Scholar. Use --refresh to force."
+      "last_line": "Cached copy is 8.3 h old (< 20 h); not contacting Scholar. Use --refresh to force."
     },
     {
       "step": "fetch_covers.py",
@@ -43,7 +43,7 @@
       "step": "summarize.py",
       "critical": true,
       "ok": true,
-      "last_line": "    1  Journal of Transport & Health"
+      "last_line": "    1  Transportation Research Part F Traffic Psychology and Behaviour"
     },
     {
       "step": "fetch_other_works.py",
@@ -55,7 +55,7 @@
       "step": "summarize.py",
       "critical": true,
       "ok": true,
-      "last_line": "    1  Journal of Transport & Health"
+      "last_line": "    1  Transportation Research Part F Traffic Psychology and Behaviour"
     }
   ],
   "changes": {
