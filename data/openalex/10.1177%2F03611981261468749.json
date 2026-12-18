@@ -1,6 +1,6 @@
 {
   "doi": "10.1177/03611981261468749",
-  "fetched_at": "2026-12-17T13:27:17+00:00",
+  "fetched_at": "2026-12-18T12:59:51+00:00",
   "work": {
     "id": "https://openalex.org/W7203599571",
     "doi": "https://doi.org/10.1177/03611981261468749",
@@ -304,9 +304,9 @@
       "https://openalex.org/I13511017"
     ],
     "apc_list": {
-      "value": 3650,
+      "value": 3910,
       "currency": "USD",
-      "value_usd": 3650
+      "value_usd": 3910
     },
     "apc_paid": null,
     "fwci": 0.0,
@@ -641,19 +641,19 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.7646999955177307,
+        "id": "https://metadata.un.org/sdg/11",
         "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "score": 0.7646999955177307
       },
       {
-        "score": 0.5683000087738037,
+        "id": "https://metadata.un.org/sdg/3",
         "display_name": "Good health and well-being",
-        "id": "https://metadata.un.org/sdg/3"
+        "score": 0.5683000087738037
       },
       {
-        "score": 0.4074000120162964,
+        "id": "https://metadata.un.org/sdg/10",
         "display_name": "Reduced inequalities",
-        "id": "https://metadata.un.org/sdg/10"
+        "score": 0.4074000120162964
       }
     ],
     "study_designs": [],
@@ -1135,7 +1135,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7203599571",
     "counts_by_year": [],
-    "updated_date": "2026-12-01T09:48:08.866793",
+    "updated_date": "2026-12-18T07:30:05.520858",
     "created_date": "2026-08-18T00:00:00"
   }
 }

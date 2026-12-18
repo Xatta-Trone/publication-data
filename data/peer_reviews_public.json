@@ -1,9 +1,9 @@
 {
-  "total": 51,
-  "unique_journals": 19,
+  "total": 52,
+  "unique_journals": 20,
   "by_year": {
     "2025": 11,
-    "2026": 40
+    "2026": 41
   },
   "by_journal": [
     {
@@ -140,6 +140,18 @@
       "cover": "covers/1471-2458.jpg"
     },
     {
+      "journal": "Cities",
+      "issns": [
+        "0264-2751"
+      ],
+      "publisher": "Elsevier",
+      "reviews": 1,
+      "by_year": {
+        "2026": 1
+      },
+      "cover": "covers/0264-2751.jpg"
+    },
+    {
       "journal": "Computer Science Review",
       "issns": [
         "1574-0137"
@@ -237,6 +249,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Cities",
+      "issn": "0264-2751",
+      "publisher": "Elsevier",
+      "date": "2026-12-17",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Transportation Engineering",
       "issn": "2666-691X",

@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 880,
-      "recent": 878
+      "all": 887,
+      "recent": 885
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -19,8 +19,8 @@
   },
   "citations_per_year": {
     "2024": 13,
-    "2025": 182,
-    "2026": 657
+    "2025": 190,
+    "2026": 656
   },
   "articles": [
     {
@@ -48,7 +48,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "venue": "Neurocomputing, 135736, 2026",
       "year": 2026,
-      "citations": 92,
+      "citations": 93,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,6142543338840008355,10441399232676666373",
       "scholar_id": "edkjFpwAAAAJ:GnPB-g6toBAC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC"
@@ -68,7 +68,7 @@
       "authors": "MM Islam, J Liu, R Chakraborty, S Das",
       "venue": "Accident Analysis & Prevention 217, 108048, 2025",
       "year": 2025,
-      "citations": 26,
+      "citations": 27,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16085420807383821288",
       "scholar_id": "edkjFpwAAAAJ:zYLM7Y9cAGgC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:zYLM7Y9cAGgC"
@@ -78,7 +78,7 @@
       "authors": "S Somvanshi, S Das, MM Islam, SBB Polock, G Chhetri, D Anderson",
       "venue": "IEEE Transactions on Intelligent Transportation Systems, 2026",
       "year": 2026,
-      "citations": 24,
+      "citations": 25,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3206074776682326707",
       "scholar_id": "edkjFpwAAAAJ:2osOgNQ5qMEC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:2osOgNQ5qMEC"
@@ -128,7 +128,7 @@
       "authors": "MS Mimi, MM Islam, A Sheykhfard, S Das",
       "venue": "Journal of Safety Research 95, 301-317, 2025",
       "year": 2025,
-      "citations": 4,
+      "citations": 5,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11775543364264943710",
       "scholar_id": "edkjFpwAAAAJ:_kc_bZDykSQC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_kc_bZDykSQC"
@@ -144,6 +144,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:ULOm3_A8WrAC"
     },
     {
+      "title": "Realism and causality in synthetic data generation: A survey",
+      "authors": "G Chhetri, S Somvanshi, MS Mimi, MW Ansari, MM Islam, S Barua, S Das",
+      "venue": "Available at SSRN 5679762, 2025",
+      "year": 2025,
+      "citations": 4,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8605616093358355557",
+      "scholar_id": "edkjFpwAAAAJ:QIV2ME_5wuYC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:QIV2ME_5wuYC"
+    },
+    {
       "title": "Toward safer micromobility: Identifying urban e-scooter crash severity factors through automated machine learning and crash narrative analysis",
       "authors": "J Liu, S Barua, R Chakraborty, MM Islam, S Das",
       "venue": "Cities 178, 107384, 2026",
@@ -154,16 +164,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_Qo2XoVZTnwC"
     },
     {
-      "title": "Realism and causality in synthetic data generation: A survey",
-      "authors": "G Chhetri, S Somvanshi, MS Mimi, MW Ansari, MM Islam, S Barua, S Das",
-      "venue": "Available at SSRN 5679762, 2025",
-      "year": 2025,
-      "citations": 3,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8605616093358355557",
-      "scholar_id": "edkjFpwAAAAJ:QIV2ME_5wuYC",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:QIV2ME_5wuYC"
-    },
-    {
       "title": "Not Just Another Survey on Physics-Informed Neural Networks (PINNs): Foundations, Advances, and Open Problems",
       "authors": "S Somvanshi, MO Aibinu, R Chakraborty, MM Islam, MS Mimi, D Koirala, ...",
       "venue": "Advances, and Open Problems (August 19, 2025), 2025",
@@ -172,6 +172,16 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4362245111131023579",
       "scholar_id": "edkjFpwAAAAJ:L8Ckcad2t8MC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:L8Ckcad2t8MC"
+    },
+    {
+      "title": "Applying MambaAttention, TabPFN, and TabTransformers to Classify SAE Automation Levels in Crashes",
+      "authors": "S Somvanshi, AG Tusti, MS Mimi, MM Islam, SBB Polock, A Dutta, S Das",
+      "venue": "arXiv preprint arXiv:2506.03160, 2025",
+      "year": 2025,
+      "citations": 3,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6985345037776615375",
+      "scholar_id": "edkjFpwAAAAJ:_FxGoFyzp5QC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_FxGoFyzp5QC"
     },
     {
       "title": "Semantic modelling of pedestrian behaviours at shared-use path crossings: insights from BERT-based architectures and structural topic modelling",
@@ -194,16 +204,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:aqlVkmm33-oC"
     },
     {
-      "title": "Applying MambaAttention, TabPFN, and TabTransformers to Classify SAE Automation Levels in Crashes",
-      "authors": "S Somvanshi, AG Tusti, MS Mimi, MM Islam, SBB Polock, A Dutta, S Das",
-      "venue": "arXiv preprint arXiv:2506.03160, 2025",
-      "year": 2025,
-      "citations": 2,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6985345037776615375",
-      "scholar_id": "edkjFpwAAAAJ:_FxGoFyzp5QC",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_FxGoFyzp5QC"
-    },
-    {
       "title": "Classifying crash severity by SAE automation level using transformer models: Insights for automated vehicle policy",
       "authors": "MS Mimi, MM Islam, S Barua, TI Chowdhury, A GhoshTusti, G Chhetri, ...",
       "venue": "Transport Policy 185, 104222, 2026",
@@ -222,6 +222,16 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14031740330176009576",
       "scholar_id": "edkjFpwAAAAJ:mVmsd5A6BfQC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:mVmsd5A6BfQC"
+    },
+    {
+      "title": "Linking driver fatigue, safety rest area closures, and crash severity using cluster correspondence analysis",
+      "authors": "S Barua, R Chakraborty, MS Mimi, MM Islam, S Das",
+      "venue": "Journal of Transportation Safety & Security 18 (2), 268-302, 2026",
+      "year": 2026,
+      "citations": 1,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2508395176780796721",
+      "scholar_id": "edkjFpwAAAAJ:YOwf2qJgpHMC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:YOwf2qJgpHMC"
     },
     {
       "title": "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics",
@@ -314,16 +324,6 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:e5wmG9Sq2KIC"
     },
     {
-      "title": "Linking driver fatigue, safety rest area closures, and crash severity using cluster correspondence analysis",
-      "authors": "S Barua, R Chakraborty, MS Mimi, MM Islam, S Das",
-      "venue": "Journal of Transportation Safety & Security 18 (2), 268-302, 2026",
-      "year": 2026,
-      "citations": null,
-      "cited_by_url": null,
-      "scholar_id": "edkjFpwAAAAJ:YOwf2qJgpHMC",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:YOwf2qJgpHMC"
-    },
-    {
       "title": "Traffic Analysis Practices for Nonmotorized Modes",
       "authors": "S Das, A Rafe, MS Mimi, S Barua, MM Islam",
       "venue": "NCHRP Synthesis of Highway Practice, 2026",
@@ -367,5 +367,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-17T13:27:22+00:00"
+  "fetched_at": "2026-12-18T12:59:56+00:00"
 }

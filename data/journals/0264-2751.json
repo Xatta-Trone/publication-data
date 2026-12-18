@@ -1,0 +1,329 @@
+{
+  "issn": "0264-2751",
+  "title": "Cities",
+  "publisher": "Elsevier",
+  "issns": [
+    "0264-2751"
+  ],
+  "source": "crossref",
+  "record": {
+    "last-status-check-time": 1797544957796,
+    "counts": {
+      "current-dois": 3019,
+      "backfile-dois": 5371,
+      "total-dois": 8390
+    },
+    "breakdowns": {
+      "dois-by-issued-year": [
+        [
+          2026,
+          1388
+        ],
+        [
+          2025,
+          807
+        ],
+        [
+          2024,
+          776
+        ],
+        [
+          2022,
+          535
+        ],
+        [
+          2023,
+          489
+        ],
+        [
+          2020,
+          434
+        ],
+        [
+          2021,
+          392
+        ],
+        [
+          2019,
+          312
+        ],
+        [
+          2018,
+          257
+        ],
+        [
+          2017,
+          201
+        ],
+        [
+          2013,
+          195
+        ],
+        [
+          2016,
+          177
+        ],
+        [
+          2015,
+          141
+        ],
+        [
+          2014,
+          114
+        ],
+        [
+          1984,
+          109
+        ],
+        [
+          1985,
+          103
+        ],
+        [
+          1996,
+          102
+        ],
+        [
+          1997,
+          99
+        ],
+        [
+          1986,
+          90
+        ],
+        [
+          1995,
+          86
+        ],
+        [
+          1994,
+          84
+        ],
+        [
+          1989,
+          83
+        ],
+        [
+          1990,
+          82
+        ],
+        [
+          1988,
+          82
+        ],
+        [
+          1987,
+          78
+        ],
+        [
+          2004,
+          77
+        ],
+        [
+          2012,
+          76
+        ],
+        [
+          1991,
+          69
+        ],
+        [
+          2011,
+          66
+        ],
+        [
+          2010,
+          65
+        ],
+        [
+          2005,
+          63
+        ],
+        [
+          2003,
+          62
+        ],
+        [
+          2006,
+          59
+        ],
+        [
+          2000,
+          57
+        ],
+        [
+          1998,
+          57
+        ],
+        [
+          2007,
+          56
+        ],
+        [
+          1999,
+          56
+        ],
+        [
+          1992,
+          56
+        ],
+        [
+          2001,
+          54
+        ],
+        [
+          2002,
+          53
+        ],
+        [
+          1993,
+          53
+        ],
+        [
+          2009,
+          52
+        ],
+        [
+          2027,
+          48
+        ],
+        [
+          1983,
+          48
+        ],
+        [
+          2008,
+          47
+        ]
+      ]
+    },
+    "publisher": "Elsevier",
+    "coverage": {
+      "affiliations-current": 0.0,
+      "affiliation-ror-ids-backfile": 0.0,
+      "similarity-checking-current": 0.0,
+      "descriptions-current": 0.0,
+      "ror-ids-current": 0.0009937065253395165,
+      "funders-backfile": 0.2587972444609942,
+      "licenses-backfile": 0.988828895922547,
+      "funders-current": 0.6223915203709838,
+      "affiliations-backfile": 0.0,
+      "resource-links-backfile": 1.0,
+      "orcids-backfile": 0.0983057158815863,
+      "funder-ror-ids-current": 0.0009937065253395165,
+      "update-policies-current": 1.0,
+      "ror-ids-backfile": 0.003165146155278347,
+      "orcids-current": 0.1851606492215966,
+      "similarity-checking-backfile": 0.0,
+      "references-backfile": 0.7959411655185255,
+      "descriptions-backfile": 0.0,
+      "award-numbers-backfile": 0.1597467883075777,
+      "update-policies-backfile": 0.5710296034258053,
+      "licenses-current": 1.0,
+      "award-numbers-current": 0.4315998675057966,
+      "abstracts-backfile": 0.0,
+      "resource-links-current": 1.0,
+      "affiliation-ror-ids-current": 0.0,
+      "funder-ror-ids-backfile": 0.003165146155278347,
+      "abstracts-current": 0.0,
+      "references-current": 0.9821132825438887
+    },
+    "title": "Cities",
+    "subjects": [],
+    "coverage-type": {
+      "all": {
+        "last-status-check-time": 1797544957796,
+        "affiliations": 0.0,
+        "abstracts": 0.0,
+        "orcids": 0.1295589988081049,
+        "affiliation-ror-ids": 0.0,
+        "licenses": 0.9928486293206198,
+        "references": 0.8629320619785459,
+        "funders": 0.3896305125148987,
+        "similarity-checking": 0.0,
+        "funder-ror-ids": 0.002383790226460072,
+        "award-numbers": 0.2575685339690107,
+        "ror-ids": 0.002383790226460072,
+        "update-policies": 0.7253873659117998,
+        "resource-links": 1.0,
+        "descriptions": 0.0
+      },
+      "backfile": {
+        "last-status-check-time": 1797544957796,
+        "affiliations": 0.0,
+        "abstracts": 0.0,
+        "orcids": 0.0983057158815863,
+        "affiliation-ror-ids": 0.0,
+        "licenses": 0.988828895922547,
+        "references": 0.7959411655185255,
+        "funders": 0.2587972444609942,
+        "similarity-checking": 0.0,
+        "funder-ror-ids": 0.003165146155278347,
+        "award-numbers": 0.1597467883075777,
+        "ror-ids": 0.003165146155278347,
+        "update-policies": 0.5710296034258053,
+        "resource-links": 1.0,
+        "descriptions": 0.0
+      },
+      "current": {
+        "last-status-check-time": 1797544957796,
+        "affiliations": 0.0,
+        "abstracts": 0.0,
+        "orcids": 0.1851606492215966,
+        "affiliation-ror-ids": 0.0,
+        "licenses": 1.0,
+        "references": 0.9821132825438887,
+        "funders": 0.6223915203709838,
+        "similarity-checking": 0.0,
+        "funder-ror-ids": 0.0009937065253395165,
+        "award-numbers": 0.4315998675057966,
+        "ror-ids": 0.0009937065253395165,
+        "update-policies": 1.0,
+        "resource-links": 1.0,
+        "descriptions": 0.0
+      }
+    },
+    "flags": {
+      "deposits-abstracts-current": false,
+      "deposits-orcids-current": true,
+      "deposits-affiliation-ror-ids-current": false,
+      "deposits": true,
+      "deposits-affiliations-backfile": false,
+      "deposits-update-policies-backfile": true,
+      "deposits-similarity-checking-backfile": false,
+      "deposits-award-numbers-current": true,
+      "deposits-resource-links-current": true,
+      "deposits-ror-ids-current": true,
+      "deposits-articles": true,
+      "deposits-affiliations-current": false,
+      "deposits-affiliation-ror-ids-backfile": false,
+      "deposits-funders-current": true,
+      "deposits-references-backfile": true,
+      "deposits-funder-ror-ids-current": true,
+      "deposits-ror-ids-backfile": true,
+      "deposits-abstracts-backfile": false,
+      "deposits-licenses-backfile": true,
+      "deposits-award-numbers-backfile": true,
+      "deposits-descriptions-current": false,
+      "deposits-references-current": true,
+      "deposits-resource-links-backfile": true,
+      "deposits-descriptions-backfile": false,
+      "deposits-orcids-backfile": true,
+      "deposits-funders-backfile": true,
+      "deposits-funder-ror-ids-backfile": true,
+      "deposits-update-policies-current": true,
+      "deposits-similarity-checking-current": false,
+      "deposits-licenses-current": true
+    },
+    "ISSN": [
+      "0264-2751"
+    ],
+    "issn-type": [
+      {
+        "type": "print",
+        "value": "0264-2751"
+      }
+    ]
+  },
+  "fetched_at": "2026-12-18T12:59:54+00:00"
+}

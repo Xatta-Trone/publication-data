@@ -64,7 +64,7 @@
   "citations": {
     "scholar": {
       "papers_with_data": 23,
-      "total": 845,
+      "total": 850,
       "h_index": 8,
       "i10_index": 7
     },
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 880,
-        "recent": 878
+        "all": 887,
+        "recent": 885
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -396,11 +396,11 @@
     },
     "citations_per_year": {
       "2024": 13,
-      "2025": 182,
-      "2026": 657
+      "2025": 190,
+      "2026": 656
     },
     "article_count": 32,
-    "fetched_at": "2026-12-17T13:27:22+00:00"
+    "fetched_at": "2026-12-18T12:59:56+00:00"
   },
   "scholar_only_works": {
     "total": 9,
@@ -412,8 +412,8 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 51,
-    "unique_journals": 19,
+    "total": 52,
+    "unique_journals": 20,
     "by_journal": {
       "Accident Analysis & Prevention": 10,
       "Transportation Research Record Journal of the Transportation Research Board": 9,
@@ -426,6 +426,7 @@
       "ACM Computing Surveys": 1,
       "Australian and New Zealand Journal of Public Health": 1,
       "BMC Public Health": 1,
+      "Cities": 1,
       "Computer Science Review": 1,
       "Engineering Applications of Artificial Intelligence": 1,
       "Journal of Public Transportation": 1,

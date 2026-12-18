@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-17T21:44:35+00:00",
-  "finished_at": "2026-12-17T21:44:36+00:00",
+  "started_at": "2026-12-18T12:59:49+00:00",
+  "finished_at": "2026-12-18T12:59:57+00:00",
   "ok": true,
   "steps": [
     {
@@ -31,7 +31,7 @@
       "step": "fetch_scholar.py",
       "critical": false,
       "ok": true,
-      "last_line": "Cached copy is 8.3 h old (< 20 h); not contacting Scholar. Use --refresh to force."
+      "last_line": "}"
     },
     {
       "step": "fetch_covers.py",
@@ -63,12 +63,41 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 0,
+    "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
-    "citation_changes": {},
+    "citation_changes": {
+      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
+        "from": 92,
+        "to": 93
+      },
+      "Quantum Computing in Transportation Engineering: A Survey": {
+        "from": 24,
+        "to": 25
+      },
+      "Crash risk patterns among older bicyclists: Insights from hybrid XGBoost-Cluster Correspondence Analysis": {
+        "from": 4,
+        "to": 5
+      },
+      "Linking driver fatigue, safety rest area closures, and crash severity using cluster correspondence analysis": {
+        "from": 0,
+        "to": 1
+      },
+      "Evaluating crash risk factors of farm equipment vehicles on county and non-county roads using interpretable tabular deep learning (TabNet)": {
+        "from": 26,
+        "to": 27
+      },
+      "Applying MambaAttention, TabPFN, and TabTransformers to Classify SAE Automation Levels in Crashes": {
+        "from": 2,
+        "to": 3
+      },
+      "Realism and causality in synthetic data generation: A survey": {
+        "from": 3,
+        "to": 4
+      }
+    },
     "scholar_total": {
       "from": 880,
-      "to": 880
+      "to": 887
     }
   }
 }
