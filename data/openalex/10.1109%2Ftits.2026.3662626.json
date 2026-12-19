@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/tits.2026.3662626",
-  "fetched_at": "2026-12-18T12:59:51+00:00",
+  "fetched_at": "2026-12-19T12:30:24+00:00",
   "work": {
     "id": "https://openalex.org/W7128698688",
     "doi": "https://doi.org/10.1109/tits.2026.3662626",
@@ -356,13 +356,13 @@
       "value_usd": 2645
     },
     "apc_paid": null,
-    "fwci": 10.2465,
+    "fwci": 9.1395,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 18,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.98492971,
+      "value": 0.98215657,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },

@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 887,
-      "recent": 885
+      "all": 893,
+      "recent": 891
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 190,
-    "2026": 656
+    "2026": 660
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 444,
+      "citations": 448,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -58,7 +58,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "venue": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "year": 2026,
-      "citations": 67,
+      "citations": 68,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
       "scholar_id": "edkjFpwAAAAJ:9ZlFYXVOiuMC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC"
@@ -118,7 +118,7 @@
       "authors": "SMN Adnan, K Matsukawa, Y Haga, MM Islam, Y Nakano",
       "venue": "Bulletin of Earthquake Engineering 20 (13), 7347-7379, 2022",
       "year": 2022,
-      "citations": 8,
+      "citations": 9,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13762133715543525747",
       "scholar_id": "edkjFpwAAAAJ:u5HHmVD_uO8C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:u5HHmVD_uO8C"
@@ -367,5 +367,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-18T12:59:56+00:00"
+  "fetched_at": "2026-12-19T12:30:26+00:00"
 }

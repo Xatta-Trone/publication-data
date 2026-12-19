@@ -389,7 +389,7 @@
     "date_issue": "2026-08-16",
     "date_created": "2026-08-17",
     "my_position": 1,
-    "citations_openalex": 0,
+    "citations_openalex": 1,
     "citations_crossref": 0,
     "is_open_access": false,
     "oa_url": null,
@@ -429,7 +429,7 @@
     "abstract": "The study investigates injury severity patterns among non-motorists (e.g., pedestrians and bicyclists) in Illinois using interpretable machine learning models applied to crash data from 2021 to 2023. The dataset included variables such as roadway design, environmental context, crash characteristics, and driver behavior. To address class imbalance in injury severity labels, synthetic oversampling was employed. Feature selection was performed using Random Forest and XGBoost, followed by training TabNet and FT-Transformer models. TabNet achieved the highest accuracy under the balanced training configuration and showed the strongest performance on the original imbalanced dataset across precision, recall, and F1 score, while also providing intrinsic interpretability through sequential attention-based feature selection. SHAP analysis revealed that temporal and environmental factors significantly influenced early model decisions, with behavioral and infrastructure-related variables impacting subsequent stages. The findings emphasize optimizing lighting, enhancing traffic control, and addressing time-specific crash risks. The study underscores the potential of interpretable tabular deep learning in traffic safety analytics, advocating for integration with contextual, geospatial, and behavioral data for targeted interventions.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7203599571",
-    "fwci": 0.0,
+    "fwci": 2.0096,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -444,7 +444,9 @@
       "traffic management",
       "Illinois"
     ],
-    "citations_by_year": {},
+    "citations_by_year": {
+      "2026": 1
+    },
     "preprint_links": [],
     "citations_scholar": 0,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:JV2RwH3_ST0C",
@@ -562,7 +564,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7167729637",
-    "fwci": 6.3624,
+    "fwci": 6.0289,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "electric scooters",
@@ -646,7 +648,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7162290067",
-    "fwci": 2.1124,
+    "fwci": 2.0096,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "autonomous vehicles",
@@ -722,7 +724,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414201927",
-    "fwci": 6.4425,
+    "fwci": 5.9649,
     "primary_topic": "Disaster Management and Resilience",
     "keywords": [
       "wildfire evacuation",
@@ -800,7 +802,7 @@
     "abstract": "Pedestrian safety at urban shared-use path (SUP) crossings is a growing concern in expanding metros, where conflicts occur between motorised and non-motorised users. This study examines pedestrian crossing behaviours at SUP intersections in five Texas cities, Austin, Houston, Dallas, San Antonio, and El Paso, where high urban density and multimodal traffic increase crash risk. Traditional tools such as the Pedestrian and Bicycle Crash Analysis Tool (PBCAT) rely on manual classification, leading to inefficiencies and inconsistencies. To address this, an automated semantic framework using Transformer-based models (BERT, RoBERTa, DistilBERT) is developed to classify pedestrian maneuvers based on PBCAT definitions. Structural Topic Modeling (STM) is applied to crash narratives (2020–2023) to identify latent themes by maneuver type. To mitigate class imbalance, synthetic narratives are generated using Large Language Models. Models are fine-tuned and evaluated using F1-score and AUC. Results show BERT performs best, while STM highlights key risk factors, informing targeted safety interventions.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7143333690",
-    "fwci": 4.2416,
+    "fwci": 4.0193,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian crossing behavior",
@@ -944,7 +946,7 @@
     "abstract": "Quantum computing introduces powerful computational paradigms capable of addressing optimization and machine learning challenges that are increasingly critical in transportation engineering. This paper presents a comprehensive survey of how quantum algorithms and models are being applied across transportation domains, including intelligent transportation systems, traffic management, vehicle routing, logistics, and autonomous systems. Unlike prior reviews that primarily introduce quantum theory, we systematically connect fundamental quantum principles-qubits, superposition, entanglement, and quantum gates-with specific transportation use cases. We synthesize recent findings showing that the Quantum Approximate Optimization Algorithm, Grover’s search, and hybrid quantum–classical solvers can improve performance in combinatorial problems such as vehicle routing and dynamic traffic signal control, while quantum machine learning models (e.g., Quantum Convolutional Neural Networks, Quantum Generative Adversarial Networks, and clustering algorithms) demonstrate promise in traffic prediction, anomaly detection, and autonomous vehicle perception. Our review highlights that although quantum hardware limitations (noise, scalability, connectivity) remain significant, empirical studies already suggest measurable improvements in solution quality and computational efficiency when compared to classical heuristics. The key contribution of this survey is to map the landscape of quantum computing in transportation engineering, identify application-specific advantages and current bottlenecks, and outline future research directions toward scalable, domain-specific quantum algorithms. By doing so, we provide transportation researchers and practitioners with a structured foundation to integrate quantum approaches into emerging mobility systems, with implications for efficiency, safety, sustainability, and equity.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7128698688",
-    "fwci": 10.2465,
+    "fwci": 9.1395,
     "primary_topic": "Quantum Computing Algorithms and Architecture",
     "keywords": [
       "quantum computing",
@@ -990,7 +992,7 @@
     "date_issue": "2026-06-30",
     "date_created": "2026-01-23",
     "my_position": 2,
-    "citations_openalex": 67,
+    "citations_openalex": 72,
     "citations_crossref": 19,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5345552",
@@ -1055,7 +1057,7 @@
     "abstract": "Mechanistic interpretability seeks to reverse-engineer the internal logic of neural networks by uncovering human-understandable circuits, algorithms, and causal structures that drive model behavior. Unlike post hoc explanations that describe what models do, this paradigm focuses on why and how they compute, tracing information flow through neurons, attention heads, and activation pathways. This survey provides a high-level synthesis of the field-highlighting its motivation, conceptual foundations, and methodological taxonomy rather than enumerating individual techniques. We organize mechanistic interpretability across three abstraction layers— neurons , circuits , and algorithms —and three evaluation perspectives: behavioral , counterfactual , and causal . We further discuss representative approaches and toolchains that enable structural analysis of modern AI systems, outlining how mechanistic interpretability bridges theoretical insights with practical transparency. Despite rapid progress, challenges persist in scaling these analyses to frontier models, resolving polysemantic representations, and establishing standardized causal benchmarks. By connecting historical evolution, current methodologies, and emerging research directions, this survey aims to provide an integrative framework for understanding how mechanistic interpretability can support transparency, reliability, and governance in large-scale AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7125584057",
-    "fwci": 59.6138,
+    "fwci": 57.7079,
     "primary_topic": "Explainable Artificial Intelligence (XAI)",
     "keywords": [
       "mechanistic interpretability",
@@ -1069,7 +1071,7 @@
       "model reliability"
     ],
     "citations_by_year": {
-      "2026": 66
+      "2026": 71
     },
     "preprint_links": [
       {
@@ -1077,7 +1079,7 @@
         "source": "SSRN Electronic Journal"
       }
     ],
-    "citations_scholar": 67,
+    "citations_scholar": 68,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC",
     "is_preprint": false
   },
@@ -1137,7 +1139,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7117994958",
-    "fwci": 6.3372,
+    "fwci": 6.0289,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "fatal crashes",
@@ -1170,7 +1172,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 153,
+    "citations_openalex": 158,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1240,7 +1242,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 25.2659,
+    "fwci": 25.6847,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1259,7 +1261,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 138,
+      "2026": 143,
       "2025": 15
     },
     "preprint_links": [
@@ -1328,7 +1330,7 @@
     "abstract": "Understanding the spatial and temporal dynamics of automated vehicle (AV) crash severity is critical for advancing urban mobility safety and infrastructure planning. In this work, we introduce ST-GraphNet, a spatio-temporal graph neural network framework designed to model and predict AV crash severity by using both finegrained and region-aggregated spatial graphs. Using a balanced dataset of 2,352 real-world AV-related crash reports from Texas (2024), including geospatial coordinates, crash timestamps, SAE automation levels, and narrative descriptions, we construct two complementary graph representations: (1) a fine-grained graph with individual crash events as nodes, where edges are defined via spatio-temporal proximity; and (2) a coarse-grained graph where crashes are aggregated into Hexagonal Hierarchical Spatial Indexing (H3)-based spatial cells, connected through hexagonal adjacency. Each node in the graph is enriched with multimodal data, including semantic, spatial, and temporal attributes, including textual embeddings from crash narratives using a pretrained Sentence-BERT model. We evaluate various graph neural network (GNN) architectures, such as Graph Convolutional Networks (GCN), Graph Attention Networks (GAT), NodeFormer, and Dynamic Hypergraph Neural Networks (DHGNN), to classify crash severity and predict high-risk regions. Our proposed ST-GraphNet, which utilizes a DHGNN backbone on the coarse-grained H3 graph, achieves a test accuracy of 98.81%, substantially outperforming the best finegrained model (61.4% test accuracy). These findings highlight the effectiveness of spatial aggregation, dynamic message passing, and multi-modal feature integration in capturing the complex spatio-temporal patterns underlying AV crash severity.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W4415622881",
-    "fwci": 1.1678,
+    "fwci": 1.1293,
     "primary_topic": "Advanced Graph Neural Networks",
     "keywords": [
       "autonomous vehicles",
@@ -1396,7 +1398,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4415319677",
-    "fwci": 1.0909,
+    "fwci": 1.0638,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "bicycle accidents",
@@ -1533,7 +1535,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414166955",
-    "fwci": 1.4545,
+    "fwci": 1.4184,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -1571,7 +1573,7 @@
     "date_issue": "2026-01-31",
     "date_created": "2025-06-06",
     "my_position": 3,
-    "citations_openalex": 413,
+    "citations_openalex": 420,
     "citations_crossref": 195,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3743128",
@@ -1611,7 +1613,7 @@
     "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4411095744",
-    "fwci": 67.3372,
+    "fwci": 66.0138,
     "primary_topic": "Neural Networks and Applications",
     "keywords": [
       "Kolmogorov-Arnold networks",
@@ -1625,8 +1627,8 @@
       "parameter efficiency"
     ],
     "citations_by_year": {
-      "2026": 283,
-      "2025": 125,
+      "2026": 289,
+      "2025": 126,
       "2024": 4
     },
     "preprint_links": [
@@ -1635,7 +1637,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 444,
+    "citations_scholar": 448,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },
@@ -1685,7 +1687,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4409574640",
-    "fwci": 7.9997,
+    "fwci": 7.8012,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "crash risk factors",
@@ -1721,7 +1723,7 @@
     "date_issue": "2022-10",
     "date_created": "2022-08-24",
     "my_position": 4,
-    "citations_openalex": 6,
+    "citations_openalex": 7,
     "citations_crossref": 4,
     "is_open_access": false,
     "oa_url": null,
@@ -1761,7 +1763,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4293216355",
-    "fwci": 0.422,
+    "fwci": 0.5249,
     "primary_topic": "Masonry and Concrete Structural Analysis",
     "keywords": [
       "failure modes",
@@ -1772,11 +1774,11 @@
     "citations_by_year": {
       "2026": 2,
       "2025": 1,
-      "2024": 2,
+      "2024": 3,
       "2023": 1
     },
     "preprint_links": [],
-    "citations_scholar": 8,
+    "citations_scholar": 9,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:u5HHmVD_uO8C",
     "is_preprint": false
   }
