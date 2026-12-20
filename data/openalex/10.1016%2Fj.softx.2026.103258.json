@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-12-19T12:30:24+00:00",
+  "fetched_at": "2026-12-20T12:36:53+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -302,14 +302,14 @@
       "https://openalex.org/I13511017"
     ],
     "apc_list": {
-      "value": 1200,
+      "value": 1920,
       "currency": "USD",
-      "value_usd": 1200
+      "value_usd": 1920
     },
     "apc_paid": {
-      "value": 1200,
+      "value": 1920,
       "currency": "USD",
-      "value_usd": 1200
+      "value_usd": 1920
     },
     "fwci": null,
     "is_authors_truncated": false,
@@ -1343,7 +1343,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7240040549",
     "counts_by_year": [],
-    "updated_date": "2026-12-13T07:27:06.082647",
+    "updated_date": "2026-12-20T07:20:27.704170",
     "created_date": "2026-11-27T00:00:00"
   }
 }

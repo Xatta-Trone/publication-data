@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-12-19T12:30:24+00:00",
+  "fetched_at": "2026-12-20T12:36:53+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -42,7 +42,8 @@
           "norway-2",
           "poland-200",
           "russia-white-list-1",
-          "vabb-shw"
+          "vabb-shw",
+          "xinrui-top"
         ],
         "host_organization": "https://openalex.org/P4310319798",
         "host_organization_name": "Association for Computing Machinery",
@@ -307,13 +308,13 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 66.0138,
+    "fwci": 66.0304,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 420,
+    "cited_by_count": 421,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.99941935,
+      "value": 0.99941952,
       "is_in_top_1_percent": true,
       "is_in_top_10_percent": true
     },
@@ -488,7 +489,8 @@
             "norway-2",
             "poland-200",
             "russia-white-list-1",
-            "vabb-shw"
+            "vabb-shw",
+            "xinrui-top"
           ],
           "host_organization": "https://openalex.org/P4310319798",
           "host_organization_name": "Association for Computing Machinery",
@@ -569,7 +571,8 @@
           "norway-2",
           "poland-200",
           "russia-white-list-1",
-          "vabb-shw"
+          "vabb-shw",
+          "xinrui-top"
         ],
         "host_organization": "https://openalex.org/P4310319798",
         "host_organization_name": "Association for Computing Machinery",
@@ -1236,7 +1239,7 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 289
+        "cited_by_count": 290
       },
       {
         "year": 2025,
@@ -1247,7 +1250,7 @@
         "cited_by_count": 4
       }
     ],
-    "updated_date": "2026-12-19T07:32:56.254426",
+    "updated_date": "2026-12-20T07:20:27.704170",
     "created_date": "2025-10-10T00:00:00"
   }
 }

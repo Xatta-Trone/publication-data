@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.tranpol.2026.104222",
-  "fetched_at": "2026-12-19T12:30:24+00:00",
+  "fetched_at": "2026-12-20T12:36:53+00:00",
   "work": {
     "id": "https://openalex.org/W7162290067",
     "doi": "https://doi.org/10.1016/j.tranpol.2026.104222",
@@ -45,7 +45,8 @@
           "norway-1",
           "poland-100",
           "russia-white-list-1",
-          "vabb-shw"
+          "vabb-shw",
+          "xinrui-top"
         ],
         "host_organization": "https://openalex.org/P4310320990",
         "host_organization_name": "Elsevier BV",
@@ -400,13 +401,13 @@
       "value_usd": 3190
     },
     "apc_paid": null,
-    "fwci": 2.0096,
+    "fwci": 2.003,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 1,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.80172452,
+      "value": 0.80117037,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
@@ -682,7 +683,8 @@
             "norway-1",
             "poland-100",
             "russia-white-list-1",
-            "vabb-shw"
+            "vabb-shw",
+            "xinrui-top"
           ],
           "host_organization": "https://openalex.org/P4310320990",
           "host_organization_name": "Elsevier BV",
@@ -706,14 +708,14 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
+        "score": 0.8970999717712402,
         "id": "https://metadata.un.org/sdg/9",
-        "display_name": "Industry, innovation and infrastructure",
-        "score": 0.8970999717712402
+        "display_name": "Industry, innovation and infrastructure"
       },
       {
+        "score": 0.5142999887466431,
         "id": "https://metadata.un.org/sdg/11",
-        "display_name": "Sustainable cities and communities",
-        "score": 0.5142999887466431
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [],

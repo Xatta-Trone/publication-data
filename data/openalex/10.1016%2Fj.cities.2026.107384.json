@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107384",
-  "fetched_at": "2026-12-19T12:30:24+00:00",
+  "fetched_at": "2026-12-20T12:36:53+00:00",
   "work": {
     "id": "https://openalex.org/W7167729637",
     "doi": "https://doi.org/10.1016/j.cities.2026.107384",
@@ -45,7 +45,8 @@
           "norway-1",
           "poland-100",
           "russia-white-list-1",
-          "vabb-shw"
+          "vabb-shw",
+          "xinrui-top"
         ],
         "host_organization": "https://openalex.org/P4310320990",
         "host_organization_name": "Elsevier BV",
@@ -309,18 +310,18 @@
       "https://openalex.org/I135237710"
     ],
     "apc_list": {
-      "value": 3000,
+      "value": 3200,
       "currency": "USD",
-      "value_usd": 3000
+      "value_usd": 3200
     },
     "apc_paid": null,
-    "fwci": 6.0289,
+    "fwci": 6.0091,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 3,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.94795324,
+      "value": 0.94768808,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -677,7 +678,8 @@
             "norway-1",
             "poland-100",
             "russia-white-list-1",
-            "vabb-shw"
+            "vabb-shw",
+            "xinrui-top"
           ],
           "host_organization": "https://openalex.org/P4310320990",
           "host_organization_name": "Elsevier BV",
@@ -701,19 +703,19 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
+        "score": 0.8787999749183655,
         "id": "https://metadata.un.org/sdg/11",
-        "display_name": "Sustainable cities and communities",
-        "score": 0.8787999749183655
+        "display_name": "Sustainable cities and communities"
       },
       {
+        "score": 0.8048999905586243,
         "id": "https://metadata.un.org/sdg/3",
-        "display_name": "Good health and well-being",
-        "score": 0.8048999905586243
+        "display_name": "Good health and well-being"
       },
       {
+        "score": 0.5378999710083008,
         "id": "https://metadata.un.org/sdg/9",
-        "display_name": "Industry, innovation and infrastructure",
-        "score": 0.5378999710083008
+        "display_name": "Industry, innovation and infrastructure"
       }
     ],
     "study_designs": [],
@@ -795,7 +797,7 @@
         "cited_by_count": 3
       }
     ],
-    "updated_date": "2026-12-08T11:01:30.141942",
+    "updated_date": "2026-12-20T07:20:27.704170",
     "created_date": "2026-07-09T00:00:00"
   }
 }

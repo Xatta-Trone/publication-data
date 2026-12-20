@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-19T12:30:22+00:00",
-  "finished_at": "2026-12-19T12:30:46+00:00",
+  "started_at": "2026-12-20T12:36:52+00:00",
+  "finished_at": "2026-12-20T12:36:56+00:00",
   "ok": true,
   "steps": [
     {
@@ -65,22 +65,9 @@
     "preprints_moved_off": [],
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
-        "from": 67,
-        "to": 68
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 444,
-        "to": 448
-      },
-      "A nonlinear macromodel for simulating the in-plane behavior of unreinforced masonry (URM) infilled frames": {
-        "from": 8,
-        "to": 9
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 887,
+      "from": 893,
       "to": 893
     }
   }
