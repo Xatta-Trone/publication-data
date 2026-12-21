@@ -132,7 +132,7 @@
     "keywords": [],
     "citations_by_year": {},
     "preprint_links": [],
-    "citations_scholar": 93,
+    "citations_scholar": 94,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC",
     "is_preprint": false
   },
@@ -1079,7 +1079,7 @@
         "source": "SSRN Electronic Journal"
       }
     ],
-    "citations_scholar": 68,
+    "citations_scholar": 69,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC",
     "is_preprint": false
   },
@@ -1270,7 +1270,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 155,
+    "citations_scholar": 157,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC",
     "is_preprint": false
   },
@@ -1285,7 +1285,7 @@
     "date_issue": "2025-11-03",
     "date_created": "2025-10-28",
     "my_position": 2,
-    "citations_openalex": 9,
+    "citations_openalex": 10,
     "citations_crossref": 6,
     "is_open_access": true,
     "oa_url": "https://arxiv.org/pdf/2506.08051",
@@ -1330,7 +1330,7 @@
     "abstract": "Understanding the spatial and temporal dynamics of automated vehicle (AV) crash severity is critical for advancing urban mobility safety and infrastructure planning. In this work, we introduce ST-GraphNet, a spatio-temporal graph neural network framework designed to model and predict AV crash severity by using both finegrained and region-aggregated spatial graphs. Using a balanced dataset of 2,352 real-world AV-related crash reports from Texas (2024), including geospatial coordinates, crash timestamps, SAE automation levels, and narrative descriptions, we construct two complementary graph representations: (1) a fine-grained graph with individual crash events as nodes, where edges are defined via spatio-temporal proximity; and (2) a coarse-grained graph where crashes are aggregated into Hexagonal Hierarchical Spatial Indexing (H3)-based spatial cells, connected through hexagonal adjacency. Each node in the graph is enriched with multimodal data, including semantic, spatial, and temporal attributes, including textual embeddings from crash narratives using a pretrained Sentence-BERT model. We evaluate various graph neural network (GNN) architectures, such as Graph Convolutional Networks (GCN), Graph Attention Networks (GAT), NodeFormer, and Dynamic Hypergraph Neural Networks (DHGNN), to classify crash severity and predict high-risk regions. Our proposed ST-GraphNet, which utilizes a DHGNN backbone on the coarse-grained H3 graph, achieves a test accuracy of 98.81%, substantially outperforming the best finegrained model (61.4% test accuracy). These findings highlight the effectiveness of spatial aggregation, dynamic message passing, and multi-modal feature integration in capturing the complex spatio-temporal patterns underlying AV crash severity.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W4415622881",
-    "fwci": 1.1293,
+    "fwci": 1.2469,
     "primary_topic": "Advanced Graph Neural Networks",
     "keywords": [
       "autonomous vehicles",
@@ -1339,7 +1339,7 @@
       "crash narratives"
     ],
     "citations_by_year": {
-      "2026": 8,
+      "2026": 9,
       "2025": 1
     },
     "preprint_links": [
@@ -1637,7 +1637,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 448,
+    "citations_scholar": 449,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },

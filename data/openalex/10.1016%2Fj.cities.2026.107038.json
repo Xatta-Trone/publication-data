@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107038",
-  "fetched_at": "2026-12-20T12:36:53+00:00",
+  "fetched_at": "2026-12-21T15:46:26+00:00",
   "work": {
     "id": "https://openalex.org/W4414201927",
     "doi": "https://doi.org/10.1016/j.cities.2026.107038",
@@ -749,15 +749,15 @@
     },
     "sustainable_development_goals": [
       {
-        "score": 0.5142999887466431,
+        "display_name": "Sustainable cities and communities",
         "id": "https://metadata.un.org/sdg/11",
-        "display_name": "Sustainable cities and communities"
+        "score": 0.5142999887466431
       }
     ],
     "study_designs": [
       {
-        "id": "https://openalex.org/study-designs/observational-study",
-        "display_name": "Observational Study"
+        "display_name": "Observational Study",
+        "id": "https://openalex.org/study-designs/observational-study"
       }
     ],
     "awards": [],
