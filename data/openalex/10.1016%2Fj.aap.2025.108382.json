@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.aap.2025.108382",
-  "fetched_at": "2026-12-22T14:21:23+00:00",
+  "fetched_at": "2026-12-23T14:00:45+00:00",
   "work": {
     "id": "https://openalex.org/W7117994958",
     "doi": "https://doi.org/10.1016/j.aap.2025.108382",
@@ -303,7 +303,7 @@
       {
         "author_position": "last",
         "author": {
-          "id": "https://openalex.org/A5120938520",
+          "id": "https://openalex.org/A5053621729",
           "display_name": "Subasish Das",
           "type": null,
           "orcid": "https://orcid.org/0000-0002-1671-2753",
@@ -359,13 +359,13 @@
       "value_usd": 4600
     },
     "apc_paid": null,
-    "fwci": 6.0091,
+    "fwci": 5.9442,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 3,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.94768808,
+      "value": 0.94713289,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -887,8 +887,8 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/3",
-        "score": 0.9391000270843506,
-        "display_name": "Good health and well-being"
+        "display_name": "Good health and well-being",
+        "score": 0.9391000270843506
       }
     ],
     "study_designs": [],
@@ -1000,7 +1000,7 @@
         "cited_by_count": 3
       }
     ],
-    "updated_date": "2026-12-18T07:30:05.520858",
+    "updated_date": "2026-12-23T07:11:59.697180",
     "created_date": "2026-01-02T00:00:00"
   }
 }

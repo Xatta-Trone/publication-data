@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-22T14:21:21+00:00",
-  "finished_at": "2026-12-22T14:21:27+00:00",
+  "started_at": "2026-12-23T14:00:43+00:00",
+  "finished_at": "2026-12-23T14:00:48+00:00",
   "ok": true,
   "steps": [
     {
@@ -65,18 +65,9 @@
     "preprints_moved_off": [],
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 157,
-        "to": 158
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 449,
-        "to": 452
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 898,
+      "from": 902,
       "to": 902
     }
   }

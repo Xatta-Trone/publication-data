@@ -1,6 +1,6 @@
 {
   "doi": "10.1177/03611981261468749",
-  "fetched_at": "2026-12-22T14:21:23+00:00",
+  "fetched_at": "2026-12-23T14:00:45+00:00",
   "work": {
     "id": "https://openalex.org/W7203599571",
     "doi": "https://doi.org/10.1177/03611981261468749",
@@ -23,7 +23,7 @@
       "pdf_url": null,
       "source": {
         "id": "https://openalex.org/S145575934",
-        "display_name": "Transportation Research Record Journal of the Transportation Research Board",
+        "display_name": "Transportation Research Record: Journal of the Transportation Research Board",
         "issn_l": "0361-1981",
         "issn": [
           "0361-1981",
@@ -309,13 +309,13 @@
       "value_usd": 3910
     },
     "apc_paid": null,
-    "fwci": 2.0096,
+    "fwci": 1.9814,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 1,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.80172452,
+      "value": 0.79954372,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
@@ -601,7 +601,7 @@
         "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S145575934",
-          "display_name": "Transportation Research Record Journal of the Transportation Research Board",
+          "display_name": "Transportation Research Record: Journal of the Transportation Research Board",
           "issn_l": "0361-1981",
           "issn": [
             "0361-1981",
@@ -645,18 +645,18 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.7646999955177307,
-        "display_name": "Sustainable cities and communities"
+        "display_name": "Sustainable cities and communities",
+        "score": 0.7646999955177307
       },
       {
         "id": "https://metadata.un.org/sdg/3",
-        "score": 0.5683000087738037,
-        "display_name": "Good health and well-being"
+        "display_name": "Good health and well-being",
+        "score": 0.5683000087738037
       },
       {
         "id": "https://metadata.un.org/sdg/10",
-        "score": 0.4074000120162964,
-        "display_name": "Reduced inequalities"
+        "display_name": "Reduced inequalities",
+        "score": 0.4074000120162964
       }
     ],
     "study_designs": [],
@@ -1143,7 +1143,7 @@
         "cited_by_count": 1
       }
     ],
-    "updated_date": "2026-12-19T07:32:56.254426",
+    "updated_date": "2026-12-23T07:11:59.697180",
     "created_date": "2026-08-18T00:00:00"
   }
 }

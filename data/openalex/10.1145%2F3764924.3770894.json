@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3764924.3770894",
-  "fetched_at": "2026-12-22T14:21:23+00:00",
+  "fetched_at": "2026-12-23T14:00:45+00:00",
   "work": {
     "id": "https://openalex.org/W4415622881",
     "doi": "https://doi.org/10.1145/3764924.3770894",
@@ -324,19 +324,19 @@
     "corresponding_institution_ids": [],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 1.2469,
+    "fwci": 1.3606,
     "is_authors_truncated": false,
     "has_fulltext": true,
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.84416056,
+      "value": 0.85548558,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 94,
-      "max": 95
+      "min": 95,
+      "max": 96
     },
     "biblio": {
       "volume": null,
@@ -709,13 +709,13 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.9333000183105469,
-        "display_name": "Sustainable cities and communities"
+        "display_name": "Sustainable cities and communities",
+        "score": 0.9333000183105469
       },
       {
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.651199996471405,
-        "display_name": "Industry, innovation and infrastructure"
+        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.651199996471405
       }
     ],
     "study_designs": [],
@@ -1359,14 +1359,14 @@
     "counts_by_year": [
       {
         "year": 2026,
-        "cited_by_count": 9
+        "cited_by_count": 10
       },
       {
         "year": 2025,
         "cited_by_count": 1
       }
     ],
-    "updated_date": "2026-12-21T08:40:32.006807",
+    "updated_date": "2026-12-23T07:11:59.697180",
     "created_date": "2025-10-28T00:00:00"
   }
 }

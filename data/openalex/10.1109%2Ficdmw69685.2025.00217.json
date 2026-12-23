@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/icdmw69685.2025.00217",
-  "fetched_at": "2026-12-22T14:21:23+00:00",
+  "fetched_at": "2026-12-23T14:00:45+00:00",
   "work": {
     "id": "https://openalex.org/W7134911408",
     "doi": "https://doi.org/10.1109/icdmw69685.2025.00217",
@@ -252,13 +252,11 @@
       {
         "author_position": "last",
         "author": {
-          "id": "https://openalex.org/A5022325487",
-          "display_name": "Sayantan Das",
+          "id": "https://openalex.org/A5170447910",
+          "display_name": "Subasish Das",
           "type": null,
-          "orcid": "https://orcid.org/0000-0001-6696-6076",
-          "observed_orcids": [
-            "https://orcid.org/0000-0001-6696-6076"
-          ]
+          "orcid": null,
+          "observed_orcids": []
         },
         "acted_on_behalf_of": [],
         "institutions": [
@@ -556,13 +554,13 @@
     "sustainable_development_goals": [
       {
         "id": "https://metadata.un.org/sdg/9",
-        "score": 0.7207000255584717,
-        "display_name": "Industry, innovation and infrastructure"
+        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.7207000255584717
       },
       {
         "id": "https://metadata.un.org/sdg/11",
-        "score": 0.5142999887466431,
-        "display_name": "Sustainable cities and communities"
+        "display_name": "Sustainable cities and communities",
+        "score": 0.5142999887466431
       }
     ],
     "study_designs": [],
@@ -1068,7 +1066,7 @@
     },
     "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7134911408",
     "counts_by_year": [],
-    "updated_date": "2026-12-15T07:48:57.085620",
+    "updated_date": "2026-12-23T07:11:59.697180",
     "created_date": "2026-03-12T00:00:00"
   }
 }
