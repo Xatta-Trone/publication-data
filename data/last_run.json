@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-23T14:00:43+00:00",
-  "finished_at": "2026-12-23T14:00:48+00:00",
+  "started_at": "2026-12-24T14:04:16+00:00",
+  "finished_at": "2026-12-24T14:04:20+00:00",
   "ok": true,
   "steps": [
     {
@@ -63,12 +63,21 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 0,
+    "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
-    "citation_changes": {},
+    "citation_changes": {
+      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
+        "from": 69,
+        "to": 70
+      },
+      "A Survey on Kolmogorov-Arnold Network": {
+        "from": 452,
+        "to": 453
+      }
+    },
     "scholar_total": {
       "from": 902,
-      "to": 902
+      "to": 904
     }
   }
 }

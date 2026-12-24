@@ -1,6 +1,6 @@
 {
   "doi": "10.1145/3743128",
-  "fetched_at": "2026-12-23T14:00:45+00:00",
+  "fetched_at": "2026-12-24T14:04:17+00:00",
   "work": {
     "id": "https://openalex.org/W4411095744",
     "doi": "https://doi.org/10.1145/3743128",
@@ -603,8 +603,8 @@
       }
     ],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W4411095744.pdf",

@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 902,
-      "recent": 900
+      "all": 904,
+      "recent": 902
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 190,
-    "2026": 667
+    "2026": 669
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 452,
+      "citations": 453,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -58,7 +58,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "venue": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "year": 2026,
-      "citations": 69,
+      "citations": 70,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
       "scholar_id": "edkjFpwAAAAJ:9ZlFYXVOiuMC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC"
@@ -367,5 +367,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-23T14:00:47+00:00"
+  "fetched_at": "2026-12-24T14:04:19+00:00"
 }

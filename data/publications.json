@@ -429,7 +429,7 @@
     "abstract": "The study investigates injury severity patterns among non-motorists (e.g., pedestrians and bicyclists) in Illinois using interpretable machine learning models applied to crash data from 2021 to 2023. The dataset included variables such as roadway design, environmental context, crash characteristics, and driver behavior. To address class imbalance in injury severity labels, synthetic oversampling was employed. Feature selection was performed using Random Forest and XGBoost, followed by training TabNet and FT-Transformer models. TabNet achieved the highest accuracy under the balanced training configuration and showed the strongest performance on the original imbalanced dataset across precision, recall, and F1 score, while also providing intrinsic interpretability through sequential attention-based feature selection. SHAP analysis revealed that temporal and environmental factors significantly influenced early model decisions, with behavioral and infrastructure-related variables impacting subsequent stages. The findings emphasize optimizing lighting, enhancing traffic control, and addressing time-specific crash risks. The study underscores the potential of interpretable tabular deep learning in traffic safety analytics, advocating for integration with contextual, geospatial, and behavioral data for targeted interventions.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7203599571",
-    "fwci": 1.9814,
+    "fwci": 1.9737,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -946,7 +946,7 @@
     "abstract": "Quantum computing introduces powerful computational paradigms capable of addressing optimization and machine learning challenges that are increasingly critical in transportation engineering. This paper presents a comprehensive survey of how quantum algorithms and models are being applied across transportation domains, including intelligent transportation systems, traffic management, vehicle routing, logistics, and autonomous systems. Unlike prior reviews that primarily introduce quantum theory, we systematically connect fundamental quantum principles-qubits, superposition, entanglement, and quantum gates-with specific transportation use cases. We synthesize recent findings showing that the Quantum Approximate Optimization Algorithm, Grover’s search, and hybrid quantum–classical solvers can improve performance in combinatorial problems such as vehicle routing and dynamic traffic signal control, while quantum machine learning models (e.g., Quantum Convolutional Neural Networks, Quantum Generative Adversarial Networks, and clustering algorithms) demonstrate promise in traffic prediction, anomaly detection, and autonomous vehicle perception. Our review highlights that although quantum hardware limitations (noise, scalability, connectivity) remain significant, empirical studies already suggest measurable improvements in solution quality and computational efficiency when compared to classical heuristics. The key contribution of this survey is to map the landscape of quantum computing in transportation engineering, identify application-specific advantages and current bottlenecks, and outline future research directions toward scalable, domain-specific quantum algorithms. By doing so, we provide transportation researchers and practitioners with a structured foundation to integrate quantum approaches into emerging mobility systems, with implications for efficiency, safety, sustainability, and equity.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7128698688",
-    "fwci": 9.0269,
+    "fwci": 8.933,
     "primary_topic": "Quantum Computing Algorithms and Architecture",
     "keywords": [
       "quantum computing",
@@ -1079,7 +1079,7 @@
         "source": "SSRN Electronic Journal"
       }
     ],
-    "citations_scholar": 69,
+    "citations_scholar": 70,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC",
     "is_preprint": false
   },
@@ -1172,7 +1172,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 161,
+    "citations_openalex": 162,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1242,7 +1242,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 26.0345,
+    "fwci": 26.1192,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1261,7 +1261,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 146,
+      "2026": 147,
       "2025": 15
     },
     "preprint_links": [
@@ -1535,7 +1535,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414166955",
-    "fwci": 1.4156,
+    "fwci": 1.4041,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -1637,7 +1637,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 452,
+    "citations_scholar": 453,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },
@@ -1687,7 +1687,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4409574640",
-    "fwci": 7.7858,
+    "fwci": 7.7228,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "crash risk factors",

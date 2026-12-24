@@ -1,9 +1,9 @@
 {
-  "total": 52,
+  "total": 53,
   "unique_journals": 20,
   "by_year": {
     "2025": 11,
-    "2026": 41
+    "2026": 42
   },
   "by_journal": [
     {
@@ -78,6 +78,18 @@
         "2026": 2
       },
       "cover": "covers/0303-2647.jpg"
+    },
+    {
+      "journal": "Journal of Transport & Health",
+      "issns": [
+        "2214-1405"
+      ],
+      "publisher": "Elsevier",
+      "reviews": 2,
+      "by_year": {
+        "2026": 2
+      },
+      "cover": "covers/2214-1405.jpg"
     },
     {
       "journal": "Journal of Transportation Safety & Security",
@@ -188,18 +200,6 @@
       "cover": "covers/1077-291X.jpg"
     },
     {
-      "journal": "Journal of Transport & Health",
-      "issns": [
-        "2214-1405"
-      ],
-      "publisher": "Elsevier",
-      "reviews": 1,
-      "by_year": {
-        "2026": 1
-      },
-      "cover": "covers/2214-1405.jpg"
-    },
-    {
       "journal": "Results in Engineering",
       "issns": [
         "2590-1230"
@@ -249,6 +249,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Journal of Transport & Health",
+      "issn": "2214-1405",
+      "publisher": "Elsevier",
+      "date": "2026-12-23",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Cities",
       "issn": "0264-2751",

@@ -64,13 +64,13 @@
   "citations": {
     "scholar": {
       "papers_with_data": 23,
-      "total": 865,
+      "total": 867,
       "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 732,
+      "total": 733,
       "h_index": 7,
       "i10_index": 6
     },
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 902,
-        "recent": 900
+        "all": 904,
+        "recent": 902
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -397,10 +397,10 @@
     "citations_per_year": {
       "2024": 13,
       "2025": 190,
-      "2026": 667
+      "2026": 669
     },
     "article_count": 32,
-    "fetched_at": "2026-12-23T14:00:47+00:00"
+    "fetched_at": "2026-12-24T14:04:19+00:00"
   },
   "scholar_only_works": {
     "total": 9,
@@ -412,7 +412,7 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 52,
+    "total": 53,
     "unique_journals": 20,
     "by_journal": {
       "Accident Analysis & Prevention": 10,
@@ -421,6 +421,7 @@
       "Transportation Engineering": 5,
       "Transportation Research Interdisciplinary Perspectives": 4,
       "Biosystems": 2,
+      "Journal of Transport & Health": 2,
       "Journal of Transportation Safety & Security": 2,
       "Transport Policy": 2,
       "ACM Computing Surveys": 1,
@@ -430,7 +431,6 @@
       "Computer Science Review": 1,
       "Engineering Applications of Artificial Intelligence": 1,
       "Journal of Public Transportation": 1,
-      "Journal of Transport & Health": 1,
       "Results in Engineering": 1,
       "Scientific Reports": 1,
       "SN Social Sciences": 1,
