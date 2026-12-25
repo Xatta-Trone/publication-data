@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-24T14:04:16+00:00",
-  "finished_at": "2026-12-24T14:04:20+00:00",
+  "started_at": "2026-12-25T14:01:31+00:00",
+  "finished_at": "2026-12-25T14:01:37+00:00",
   "ok": true,
   "steps": [
     {
@@ -63,21 +63,29 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 1,
+    "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
     "citation_changes": {
+      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
+        "from": 94,
+        "to": 95
+      },
       "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
-        "from": 69,
-        "to": 70
+        "from": 70,
+        "to": 72
+      },
+      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
+        "from": 158,
+        "to": 163
       },
       "A Survey on Kolmogorov-Arnold Network": {
-        "from": 452,
-        "to": 453
+        "from": 453,
+        "to": 452
       }
     },
     "scholar_total": {
-      "from": 902,
-      "to": 904
+      "from": 904,
+      "to": 911
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "doi": "10.1109/icdmw69685.2025.00217",
-  "fetched_at": "2026-12-24T14:04:17+00:00",
+  "fetched_at": "2026-12-25T14:01:33+00:00",
   "work": {
     "id": "https://openalex.org/W7134911408",
     "doi": "https://doi.org/10.1109/icdmw69685.2025.00217",
@@ -553,22 +553,22 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.7207000255584717,
         "display_name": "Industry, innovation and infrastructure",
-        "id": "https://metadata.un.org/sdg/9"
+        "id": "https://metadata.un.org/sdg/9",
+        "score": 0.7207000255584717
       },
       {
-        "score": 0.5142999887466431,
         "display_name": "Sustainable cities and communities",
-        "id": "https://metadata.un.org/sdg/11"
+        "id": "https://metadata.un.org/sdg/11",
+        "score": 0.5142999887466431
       }
     ],
     "study_designs": [],
     "awards": [],
     "funders": [],
     "has_content": {
-      "pdf": false,
-      "grobid_xml": false
+      "grobid_xml": false,
+      "pdf": false
     },
     "content_urls": null,
     "referenced_works_count": 29,
