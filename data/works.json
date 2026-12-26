@@ -73,6 +73,55 @@
     "last_modified": 1795729282067
   },
   {
+    "put_code": 237987362,
+    "all_put_codes": [
+      237987362
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "title": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions",
+    "subtitle": null,
+    "type": "journal-article",
+    "journal": "Cities",
+    "publication_date": "2027-02",
+    "external_ids": {
+      "doi": "10.1016/j.cities.2026.107973"
+    },
+    "url": "https://doi.org/10.1016/j.cities.2026.107973",
+    "contributors": [
+      {
+        "name": "Sharif Ahmed Rafat",
+        "orcid": null,
+        "role": "author",
+        "sequence": null
+      },
+      {
+        "name": "Md Monzurul Islam",
+        "orcid": null,
+        "role": "author",
+        "sequence": null
+      },
+      {
+        "name": "Arka Chakraborty",
+        "orcid": null,
+        "role": "author",
+        "sequence": null
+      },
+      {
+        "name": "Subasish Das",
+        "orcid": null,
+        "role": "author",
+        "sequence": null
+      }
+    ],
+    "short_description": null,
+    "citation": null,
+    "language": null,
+    "country": null,
+    "last_modified": 1798286247968
+  },
+  {
     "put_code": 234715671,
     "all_put_codes": [
       234715671

@@ -1,20 +1,20 @@
 {
   "orcid_id": "0009-0007-3670-6100",
-  "total_publications": 23,
+  "total_publications": 24,
   "author_position": {
     "first": 5,
-    "second": 9,
+    "second": 10,
     "third_or_later": 9,
     "unresolved": 0
   },
   "author_position_journal_articles": {
     "first": 5,
-    "second": 7,
+    "second": 8,
     "third_or_later": 8,
     "unresolved": 0
   },
   "by_type": {
-    "journal-article": 20,
+    "journal-article": 21,
     "edited-book": 1,
     "proceedings-article": 2
   },
@@ -22,7 +22,7 @@
   "journals": {
     "Accident Analysis & Prevention": 3,
     "ACM Computing Surveys": 3,
-    "Cities": 2,
+    "Cities": 3,
     "Bulletin of Earthquake Engineering": 1,
     "Data Science for Transportation": 1,
     "IEEE Transactions on Intelligent Transportation Systems": 1,
@@ -38,9 +38,9 @@
   },
   "journal_covers": {
     "Neurocomputing": "covers/0925-2312.jpg",
+    "Cities": "covers/0264-2751.jpg",
     "SoftwareX": "covers/2352-7110.jpg",
     "Data Science for Transportation": "covers/2948-135X.jpg",
-    "Cities": "covers/0264-2751.jpg",
     "null": "covers/nap-29551.jpg",
     "Scientific Reports": "covers/2045-2322.jpg",
     "Transport Policy": "covers/0967-070X.jpg",
@@ -64,18 +64,18 @@
   "citations": {
     "scholar": {
       "papers_with_data": 23,
-      "total": 874,
+      "total": 876,
       "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 22,
-      "total": 733,
+      "total": 736,
       "h_index": 7,
       "i10_index": 6
     },
     "crossref": {
-      "papers_with_data": 23,
+      "papers_with_data": 24,
       "total": 319,
       "h_index": 6,
       "i10_index": 4
@@ -84,13 +84,13 @@
   "co_authors": {
     "unique": 32,
     "unique_when_i_am_not_first": 28,
-    "papers_i_am_not_first": 18,
+    "papers_i_am_not_first": 19,
     "list": [
       {
         "name": "Subasish Das",
         "orcid": "0000-0002-1671-2753",
-        "papers": 22,
-        "papers_i_am_not_first": 17,
+        "papers": 23,
+        "papers_i_am_not_first": 18,
         "papers_they_are_first": 1,
         "scholar_user": "qK-YgxAAAAAJ",
         "photo": "photos/qK-YgxAAAAAJ.jpg"
@@ -186,8 +186,26 @@
         "photo": null
       },
       {
+        "name": "Sharif Ahmed Rafat",
+        "orcid": "0009-0002-8644-8326",
+        "papers": 3,
+        "papers_i_am_not_first": 2,
+        "papers_they_are_first": 1,
+        "scholar_user": null,
+        "photo": null
+      },
+      {
         "name": "Abbas Sheykhfard",
         "orcid": "0000-0002-9536-3108",
+        "papers": 2,
+        "papers_i_am_not_first": 2,
+        "papers_they_are_first": 0,
+        "scholar_user": null,
+        "photo": null
+      },
+      {
+        "name": "Arka Chakraborty",
+        "orcid": "0000-0002-6315-2277",
         "papers": 2,
         "papers_i_am_not_first": 2,
         "papers_they_are_first": 0,
@@ -213,26 +231,8 @@
         "photo": null
       },
       {
-        "name": "Sharif Ahmed Rafat",
-        "orcid": "0009-0002-8644-8326",
-        "papers": 2,
-        "papers_i_am_not_first": 1,
-        "papers_they_are_first": 0,
-        "scholar_user": null,
-        "photo": null
-      },
-      {
         "name": "Anika Baitullah",
         "orcid": "0009-0004-9714-0196",
-        "papers": 1,
-        "papers_i_am_not_first": 1,
-        "papers_they_are_first": 0,
-        "scholar_user": null,
-        "photo": null
-      },
-      {
-        "name": "Arka Chakraborty",
-        "orcid": "0000-0002-6315-2277",
         "papers": 1,
         "papers_i_am_not_first": 1,
         "papers_they_are_first": 0,
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 911,
-        "recent": 909
+        "all": 913,
+        "recent": 911
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -400,7 +400,7 @@
       "2026": 675
     },
     "article_count": 32,
-    "fetched_at": "2026-12-25T14:01:36+00:00"
+    "fetched_at": "2026-12-26T13:26:23+00:00"
   },
   "scholar_only_works": {
     "total": 9,

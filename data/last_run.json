@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-25T14:01:31+00:00",
-  "finished_at": "2026-12-25T14:01:37+00:00",
+  "started_at": "2026-12-26T13:26:18+00:00",
+  "finished_at": "2026-12-26T13:26:52+00:00",
   "ok": true,
   "steps": [
     {
@@ -59,33 +59,27 @@
     }
   ],
   "changes": {
-    "new_works": [],
+    "new_works": [
+      "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions"
+    ],
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
     "citation_changes": {
-      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
-        "from": 94,
-        "to": 95
-      },
-      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
-        "from": 70,
-        "to": 72
-      },
       "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 158,
-        "to": 163
+        "from": 163,
+        "to": 164
       },
       "A Survey on Kolmogorov-Arnold Network": {
-        "from": 453,
-        "to": 452
+        "from": 452,
+        "to": 453
       }
     },
     "scholar_total": {
-      "from": 904,
-      "to": 911
+      "from": 911,
+      "to": 913
     }
   }
 }

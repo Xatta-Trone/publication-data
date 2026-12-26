@@ -1,6 +1,6 @@
 {
   "last-modified-date": {
-    "value": 1795761483302
+    "value": 1798286247968
   },
   "group": [
     {
@@ -89,6 +89,96 @@
           },
           "visibility": "public",
           "path": "/0009-0007-3670-6100/work/234202301",
+          "display-index": "1"
+        }
+      ]
+    },
+    {
+      "last-modified-date": {
+        "value": 1798286247968
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "doi",
+            "external-id-value": "10.1016/j.cities.2026.107973",
+            "external-id-normalized": {
+              "value": "10.1016/j.cities.2026.107973",
+              "transient": true
+            },
+            "external-id-normalized-error": null,
+            "external-id-url": {
+              "value": "https://doi.org/10.1016/j.cities.2026.107973"
+            },
+            "external-id-relationship": "self"
+          }
+        ]
+      },
+      "work-summary": [
+        {
+          "put-code": 237987362,
+          "created-date": {
+            "value": 1798286247968
+          },
+          "last-modified-date": {
+            "value": 1798286247968
+          },
+          "source": {
+            "source-orcid": null,
+            "source-client-id": {
+              "uri": "https://orcid.org/client/0000-0001-9884-1913",
+              "path": "0000-0001-9884-1913",
+              "host": "orcid.org"
+            },
+            "source-name": {
+              "value": "Crossref"
+            },
+            "assertion-origin-orcid": null,
+            "assertion-origin-client-id": null,
+            "assertion-origin-name": null
+          },
+          "title": {
+            "title": {
+              "value": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions"
+            },
+            "subtitle": null,
+            "translated-title": null
+          },
+          "external-ids": {
+            "external-id": [
+              {
+                "external-id-type": "doi",
+                "external-id-value": "10.1016/j.cities.2026.107973",
+                "external-id-normalized": {
+                  "value": "10.1016/j.cities.2026.107973",
+                  "transient": true
+                },
+                "external-id-normalized-error": null,
+                "external-id-url": {
+                  "value": "https://doi.org/10.1016/j.cities.2026.107973"
+                },
+                "external-id-relationship": "self"
+              }
+            ]
+          },
+          "url": {
+            "value": "https://doi.org/10.1016/j.cities.2026.107973"
+          },
+          "type": "journal-article",
+          "publication-date": {
+            "year": {
+              "value": "2027"
+            },
+            "month": {
+              "value": "02"
+            },
+            "day": null
+          },
+          "journal-title": {
+            "value": "Cities"
+          },
+          "visibility": "public",
+          "path": "/0009-0007-3670-6100/work/237987362",
           "display-index": "1"
         }
       ]

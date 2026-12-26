@@ -1,0 +1,950 @@
+{
+  "doi": "10.1016/j.cities.2026.107973",
+  "fetched_at": "2026-12-26T13:26:19+00:00",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ],
+      "date-time": "2026-12-26T11:00:17Z",
+      "timestamp": 1798282817572,
+      "version": "4.11.3"
+    },
+    "reference-count": 71,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2027-02-01T00:00:00Z",
+          "timestamp": 1801440000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2027,
+              2,
+              1
+            ]
+          ],
+          "date-time": "2027-02-01T00:00:00Z",
+          "timestamp": 1801440000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              12,
+              13
+            ]
+          ],
+          "date-time": "2026-12-13T00:00:00Z",
+          "timestamp": 1797120000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Cities"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2027,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.cities.2026.107973",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ],
+      "date-time": "2026-12-26T10:33:04Z",
+      "timestamp": 1798281184000
+    },
+    "page": "107973",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+      "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions"
+    ],
+    "prefix": "10.1016",
+    "volume": "181",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-8644-8326",
+        "authenticated-orcid": false,
+        "given": "Sharif Ahmed",
+        "family": "Rafat",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0007-3670-6100",
+        "authenticated-orcid": false,
+        "given": "Md Monzurul",
+        "family": "Islam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6315-2277",
+        "authenticated-orcid": false,
+        "given": "Arka",
+        "family": "Chakraborty",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1671-2753",
+        "authenticated-orcid": false,
+        "given": "Subasish",
+        "family": "Das",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "1730",
+        "DOI": "10.1016/j.aap.2011.04.003",
+        "article-title": "A study on crashes related to visibility obstruction due to fog and smoke",
+        "volume": "43",
+        "author": "Abdel-Aty",
+        "year": "2011",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0010",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.sftr.2025.101452",
+        "article-title": "Identifying accident and safety risks in urban micromobility: An analytical approach using machine learning",
+        "volume": "11",
+        "author": "Abdullah",
+        "year": "2026",
+        "journal-title": "Sustainable Futures"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "38",
+        "DOI": "10.1177/0361198196155300106",
+        "article-title": "Effect on vehicle-pedestrian conflicts of “turning traffic must yield to pedestrians” sign",
+        "volume": "1553",
+        "author": "Abdulsattar",
+        "year": "1996",
+        "journal-title": "Transportation Research Record"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0020",
+        "series-title": "Categorical data analysis",
+        "author": "Agresti",
+        "year": "2002"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "2249",
+        "DOI": "10.1016/j.csda.2007.08.015",
+        "article-title": "Empirical characterization of random forest variable importance measures",
+        "volume": "52",
+        "author": "Archer",
+        "year": "2008",
+        "journal-title": "Computational Statistics & Data Analysis"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "107",
+        "DOI": "10.1080/15389588.2022.2030057",
+        "article-title": "Modeling factors contributing to dockless e-scooter injury accidents in Austin, Texas",
+        "volume": "23",
+        "author": "Azimian",
+        "year": "2022",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0035",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.aap.2025.108229",
+        "article-title": "A data-driven approach to child pedestrian crash analysis using dimension reduction, clustering, and explainable AI",
+        "volume": "222",
+        "author": "Barua",
+        "year": "2025",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "710",
+        "DOI": "10.1016/j.trd.2018.10.001",
+        "article-title": "Assessing safety of shared space using cyclist-pedestrian interactions and automated video conflict analysis",
+        "volume": "65",
+        "author": "Beitel",
+        "year": "2018",
+        "journal-title": "Transportation Research Part D: Transport and Environment"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "171",
+        "DOI": "10.1016/j.aap.2017.09.017",
+        "article-title": "The impact of environmental factors on cycling speed on shared paths",
+        "volume": "110",
+        "author": "Boufous",
+        "year": "2018",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "267",
+        "DOI": "10.1080/15389580701272346",
+        "article-title": "Factors leading to older drivers' intersection crashes",
+        "volume": "8",
+        "author": "Braitman",
+        "year": "2007",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "5",
+        "DOI": "10.1023/A:1010933404324",
+        "article-title": "Random forests",
+        "volume": "45",
+        "author": "Breiman",
+        "year": "2001",
+        "journal-title": "Machine Learning"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "32",
+        "DOI": "10.1016/j.ajem.2025.02.045",
+        "article-title": "Comparative analysis of accident mechanisms and injury patterns of e-moped and e-scooter operators",
+        "volume": "92",
+        "author": "Brenner",
+        "year": "2025",
+        "journal-title": "American Journal of Emergency Medicine"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0065",
+        "series-title": "XGBoost: A scalable tree boosting system, in: Proceedings of the 22nd ACM SIGKDD international conference on knowledge discovery and data mining. Presented at the KDD’16",
+        "first-page": "785",
+        "author": "Chen",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0070",
+        "series-title": "Understanding micromobility safety behavior and standardizing safety metrics for transportation system integration",
+        "volume": "No. CSCRS-R26",
+        "author": "Cherry",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0075",
+        "series-title": "Statistical power analysis for the behavioral sciences",
+        "author": "Cohen",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0080",
+        "series-title": "Mathematical methods of statistics",
+        "author": "Cramér",
+        "year": "1999"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "575",
+        "DOI": "10.1177/03611981231185770",
+        "article-title": "Case study on the traffic collision patterns of E-scooter riders",
+        "volume": "2678",
+        "author": "Das",
+        "year": "2024",
+        "journal-title": "Transportation research record: Journal of the Transportation Research Board"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "122",
+        "DOI": "10.1016/j.trf.2019.08.020",
+        "article-title": "The relationship between self and other in aggressive driving and driver behaviors across countries",
+        "volume": "66",
+        "author": "Ersan",
+        "year": "2019",
+        "journal-title": "Transportation Research Part F: Traffic Psychology and Behaviour"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "8",
+        "DOI": "10.3141/2198-02",
+        "article-title": "Empirical Bayesian evaluation of safety effects of high-visibility school (yellow) crosswalks in San Francisco, California",
+        "volume": "2198",
+        "author": "Feldman",
+        "year": "2010",
+        "journal-title": "Transportation Research Record"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0100",
+        "series-title": "Evaluation of pedestrian hybrid beacons on Arizona highways",
+        "author": "Fitzpatrick",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0105",
+        "series-title": "Safety evaluation of protected left-turn phasing and leading pedestrian intervals on pedestrian safety",
+        "author": "Goughnour",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "156",
+        "DOI": "10.1016/j.jsr.2024.08.012",
+        "article-title": "Traffic collisions and micromobility: A comparison between personal mobility devices and bicycles based on police reports",
+        "volume": "91",
+        "author": "Guesneau",
+        "year": "2024",
+        "journal-title": "Journal of Safety Research"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0115",
+        "series-title": "Impacts of speed on Dockless electric scooter crashes",
+        "author": "Hall",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0120",
+        "series-title": "Effectiveness of Safety Countermeasures on Dockless E-Scooter Crashes",
+        "author": "Hall",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1016/j.trf.2016.04.005",
+        "article-title": "An investigation of behaviour and attitudes relevant to the user safety of pedestrian/cyclist shared paths",
+        "volume": "40",
+        "author": "Hatfield",
+        "year": "2016",
+        "journal-title": "Transportation Research Part F: Traffic Psychology and Behaviour"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "258",
+        "DOI": "10.1016/j.csda.2006.11.025",
+        "article-title": "Cluster-wise assessment of cluster stability",
+        "volume": "52",
+        "author": "Hennig",
+        "year": "2007",
+        "journal-title": "Computational Statistics & Data Analysis"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1007/BF01908075",
+        "article-title": "Comparing partitions",
+        "volume": "2",
+        "author": "Hubert",
+        "year": "1985",
+        "journal-title": "Journal of Classification"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0140",
+        "series-title": "Evaluation of safety, design, and operation of shared-use paths (Final Report No. FHWA-HRT-05-137)",
+        "author": "Hummer",
+        "year": "2005"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0145",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1080/15389588.2025.2520915",
+        "article-title": "Vehicle blind zones and pedestrian safety at intersections: Identifying high-risk scenarios using mathematical simulations",
+        "volume": "26",
+        "author": "Jagtap",
+        "year": "2025",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0150",
+        "first-page": "1",
+        "article-title": "An organized review of micromobility factors contributing to accidents, market and service trend, and related mishaps",
+        "volume": "0",
+        "author": "Jima",
+        "year": "2025",
+        "journal-title": "International Journal of Crashworthiness"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "420",
+        "DOI": "10.1177/03611981221095523",
+        "article-title": "Safety analysis for micromobility: Recommendations on risk metrics and data collection",
+        "volume": "2676",
+        "author": "Karpinski",
+        "year": "2022",
+        "journal-title": "Transportation Research Record: Journal of the Transportation Research Board"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "343",
+        "DOI": "10.1016/j.jsr.2026.01.015",
+        "article-title": "A machine learning-supported path analysis to uncover the behavioral pathways in pedestrian-involved traffic crashes",
+        "volume": "96",
+        "author": "Kong",
+        "year": "2026",
+        "journal-title": "Journal of Safety Research"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0165",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1080/19439962.2019.1679306",
+        "article-title": "Evaluation of pedestrian crossing-related crashes at undesignated midblock locations using structured crash data and report narratives",
+        "volume": "14",
+        "author": "Kwayu",
+        "year": "2022",
+        "journal-title": "Journal of Transportation Safety & Security"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0170",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.aap.2021.106279",
+        "article-title": "Development of crash modification factors for roadway illuminance: A matched case-control study",
+        "volume": "159",
+        "author": "Li",
+        "year": "2021",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "292",
+        "DOI": "10.1016/j.jsr.2024.11.026",
+        "article-title": "E-scooter safety under scrutiny: Examining crash patterns and injuries in the UK",
+        "volume": "92",
+        "author": "Li",
+        "year": "2025",
+        "journal-title": "Journal of Safety Research"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "1010",
+        "DOI": "10.1061/(ASCE)TE.1943-5436.0000580",
+        "article-title": "Safety effects of shoulder paving for rural and Urban Interstate, multilane, and two-lane highways",
+        "volume": "139",
+        "author": "Li",
+        "year": "2013",
+        "journal-title": "Journal of Transportation Engineering"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0185",
+        "doi-asserted-by": "crossref",
+        "first-page": "165",
+        "DOI": "10.1080/17457300.2023.2279960",
+        "article-title": "Exploring the heterogeneous effects of riding behaviours and road conditions on delivery rider severities in scooter-style electric bicycle crashes involving vehicles",
+        "volume": "31",
+        "author": "Ma",
+        "year": "2024",
+        "journal-title": "International Journal of Injury Control and Safety Promotion"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "159",
+        "DOI": "10.1080/15389588.2017.1354371",
+        "article-title": "Investigating factors influencing pedestrian injury severity at intersections",
+        "volume": "19",
+        "author": "Ma",
+        "year": "2018",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.18637/jss.v091.i10",
+        "article-title": "Beyond tandem analysis: Joint dimension reduction and clustering in R",
+        "volume": "91",
+        "author": "Markos",
+        "year": "2019",
+        "journal-title": "Journal of Statistical Software"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1080/15389580600636724",
+        "article-title": "Collisions involving senior drivers: High-risk conditions and locations",
+        "volume": "7",
+        "author": "Mayhew",
+        "year": "2006",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "143",
+        "DOI": "10.11613/BM.2013.018",
+        "article-title": "The chi-square test of independence",
+        "volume": "23",
+        "author": "McHugh",
+        "year": "2013",
+        "journal-title": "Biochemia Medica"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0210",
+        "series-title": "Risk factors for pedestrian and bicycle crashes",
+        "author": "Monsere",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "730",
+        "DOI": "10.1177/03611981251362142",
+        "article-title": "Analysis of crashes involving micromobility devices",
+        "volume": "2680",
+        "author": "Mwambeleko",
+        "year": "2026",
+        "journal-title": "Transportation Research Record: Journal of the Transportation Research Board"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0220",
+        "series-title": "Pedestrian safety (text)",
+        "author": "NHTSA",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0225",
+        "series-title": "2023 FARS/CRSS April 2025 Pedestrian bicyclist crash typing manual: A guide for coders using the FARS/CRSS Ped/bike typing tool",
+        "author": "NHTSA",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0230",
+        "series-title": "Micromobility: Data challenges associated with assessing the prevalence and risk of electric scooter and electric bicycle fatalities and injuries",
+        "author": "NTSB",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0235",
+        "doi-asserted-by": "crossref",
+        "first-page": "1089",
+        "DOI": "10.1080/15389588.2024.2363478",
+        "article-title": "The characteristics of e-scooter accidents reported by police in Türkiye",
+        "volume": "25",
+        "author": "Öztürk",
+        "year": "2024",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0240",
+        "first-page": "72",
+        "article-title": "A review on the effectiveness of raised crosswalks",
+        "volume": "4",
+        "author": "Parsuraman",
+        "year": "2023",
+        "journal-title": "Recent Trends in Civil Engineering and Built Environment"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0245",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.trip.2023.100972",
+        "article-title": "A computational investigation of the dynamic factors governing severity of head injury to pedestrians involved in e-scooter collisions",
+        "volume": "22",
+        "author": "Paudel",
+        "year": "2023",
+        "journal-title": "Transportation Research Interdisciplinary Perspectives"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0255",
+        "series-title": "Micromobility analytics in Florida: Usage patterns, public transit synergies, and crash insights (digital)",
+        "author": "Peng",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "168",
+        "DOI": "10.1016/j.jsr.2023.09.014",
+        "article-title": "Analysis of the consequences of car to micromobility user side impact crashes",
+        "volume": "87",
+        "author": "Pérez-Zuriaga",
+        "year": "2023",
+        "journal-title": "Journal of Safety Research"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0265",
+        "series-title": "E-scooter and bicycle accidents: Spatial, temporal, and demographic characteristics in Munich, Germany",
+        "author": "Pobudzei",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0270",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.aap.2024.107827",
+        "article-title": "Heterogeneity in crash patterns of autonomous vehicles: The latent class analysis coupled with multinomial logit model",
+        "volume": "209",
+        "author": "Ren",
+        "year": "2025",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0275",
+        "doi-asserted-by": "crossref",
+        "first-page": "3505",
+        "DOI": "10.1177/00031348231161716",
+        "article-title": "Injury patterns associated with electronic scooter crashes: An institutional observational study",
+        "volume": "89",
+        "author": "Rickelmann",
+        "year": "2023",
+        "journal-title": "American Surgeon"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0280",
+        "doi-asserted-by": "crossref",
+        "first-page": "177708",
+        "DOI": "10.1109/ACCESS.2020.3025553",
+        "article-title": "Prediction model of dementia risk based on XGBoost using derived variable extraction and hyper parameter optimization",
+        "volume": "8",
+        "author": "Ryu",
+        "year": "2020",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0285",
+        "series-title": "In-depth examination of E-scooter safety: A case study of Austin, Texas",
+        "author": "Sener",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0290",
+        "doi-asserted-by": "crossref",
+        "first-page": "638",
+        "DOI": "10.1016/j.jclinepi.2009.08.008",
+        "article-title": "Correspondence analysis is a useful tool to uncover the relationships among categorical variables",
+        "volume": "63",
+        "author": "Sourial",
+        "year": "2010",
+        "journal-title": "Journal of Clinical Epidemiology"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0295",
+        "series-title": "Evaluation of safety strategies at signalized intersections",
+        "author": "Srinivasan",
+        "year": "2011"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0300",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/1471-2105-8-25",
+        "article-title": "Bias in random forest variable importance measures: Illustrations, sources and a solution",
+        "volume": "8",
+        "author": "Strobl",
+        "year": "2007",
+        "journal-title": "BMC Bioinformatics"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0305",
+        "doi-asserted-by": "crossref",
+        "first-page": "443",
+        "DOI": "10.1080/19439962.2023.2230544",
+        "article-title": "Exploring the heterogeneities of factors affecting e-bicyclist severities in delivery e-scooter crashes",
+        "volume": "16",
+        "author": "Sun",
+        "year": "2024",
+        "journal-title": "Journal of Transportation Safety & Security"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0310",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.aap.2025.108072",
+        "article-title": "Pattern recognition in crash clusters involving vehicles with advanced driving technologies",
+        "volume": "218",
+        "author": "Tamakloe",
+        "year": "2025",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0315",
+        "doi-asserted-by": "crossref",
+        "first-page": "158",
+        "DOI": "10.1007/s11336-016-9514-0",
+        "article-title": "Cluster correspondence analysis",
+        "volume": "82",
+        "author": "van de",
+        "year": "2017",
+        "journal-title": "Psychometrika"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0320",
+        "series-title": "Ensuring cooperative driving automation (CDA) and vulnerable road users (VRUs) safety through infrastructure",
+        "author": "Wea",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0325",
+        "doi-asserted-by": "crossref",
+        "first-page": "182",
+        "DOI": "10.1016/j.jsr.2023.02.002",
+        "article-title": "What factors contribute to e-scooter crashes: A first look using a naturalistic riding approach",
+        "volume": "85",
+        "author": "White",
+        "year": "2023",
+        "journal-title": "Journal of Safety Research"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0330",
+        "doi-asserted-by": "crossref",
+        "first-page": "2015",
+        "DOI": "10.1002/atr.1442",
+        "article-title": "Severity of pedestrian injuries due to traffic crashes at signalized intersections in Hong Kong: A Bayesian spatial logit model",
+        "volume": "50",
+        "author": "Xu",
+        "year": "2016",
+        "journal-title": "Journal of advanced transportation"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0335",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.aap.2020.105608",
+        "article-title": "Safety of Micro-mobility: Analysis of E-scooter crashes by mining news reports",
+        "volume": "143",
+        "author": "Yang",
+        "year": "2020",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0340",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.aap.2021.106141",
+        "article-title": "Using SHRP2 NDS data to examine infrastructure and other factors contributing to older driver crashes during left turns at signalized intersections",
+        "volume": "156",
+        "author": "Zafian",
+        "year": "2021",
+        "journal-title": "Accident Analysis & Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0345",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.3141/2636-01",
+        "article-title": "Development of crash modification factors for uncontrolled pedestrian crossing treatments",
+        "volume": "2636",
+        "author": "Zegeer",
+        "year": "2017",
+        "journal-title": "Transportation Research Record"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0350",
+        "doi-asserted-by": "crossref",
+        "first-page": "57",
+        "DOI": "10.1080/15389588.2020.1841899",
+        "article-title": "Examining driver injury severity in left-turn crashes using hierarchical ordered probit models",
+        "volume": "22",
+        "author": "Zhang",
+        "year": "2021",
+        "journal-title": "Traffic Injury Prevention"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0355",
+        "doi-asserted-by": "crossref",
+        "first-page": "503",
+        "DOI": "10.1080/15568318.2019.1575495",
+        "article-title": "Investigating factors that influence pedestrian and cyclist violations on shared use path: An observational study on the Brooklyn bridge promenade",
+        "volume": "14",
+        "author": "Zheng",
+        "year": "2020",
+        "journal-title": "International Journal of Sustainable Transportation"
+      },
+      {
+        "key": "10.1016/j.cities.2026.107973_bb0360",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1016/j.aap.2013.12.015",
+        "article-title": "Pedestrian gestures increase driver yielding at uncontrolled mid-block road crossings",
+        "volume": "70",
+        "author": "Zhuang",
+        "year": "2014",
+        "journal-title": "Accident Analysis & Prevention"
+      }
+    ],
+    "container-title": [
+      "Cities"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0264275126012060?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0264275126012060?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ],
+      "date-time": "2026-12-26T10:33:11Z",
+      "timestamp": 1798281191000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0264275126012060"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          2
+        ]
+      ]
+    },
+    "references-count": 71,
+    "alternative-id": [
+      "S0264275126012060"
+    ],
+    "URL": "https://doi.org/10.1016/j.cities.2026.107973",
+    "relation": {},
+    "ISSN": [
+      "0264-2751"
+    ],
+    "issn-type": [
+      {
+        "value": "0264-2751",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2027,
+          2
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Cities",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.cities.2026.107973",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2026 Published by Elsevier Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "107973"
+  }
+}

@@ -1,5 +1,60 @@
 [
   {
+    "doi": "10.1016/j.cities.2026.107973",
+    "title": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions",
+    "type": "journal-article",
+    "venue": "Cities",
+    "year": 2026,
+    "date_online": "2026-12-26",
+    "date_online_source": "crossref:created (DOI registered)",
+    "date_issue": "2027-02",
+    "date_created": "2026-12-26",
+    "my_position": 2,
+    "citations_openalex": null,
+    "citations_crossref": 0,
+    "is_open_access": null,
+    "oa_url": null,
+    "url": "https://doi.org/10.1016/j.cities.2026.107973",
+    "authors": [
+      {
+        "name": "Sharif Ahmed Rafat",
+        "orcid": "0009-0002-8644-8326",
+        "is_me": false
+      },
+      {
+        "name": "Md Monzurul Islam",
+        "orcid": "0009-0007-3670-6100",
+        "is_me": true
+      },
+      {
+        "name": "Arka Chakraborty",
+        "orcid": "0000-0002-6315-2277",
+        "is_me": false
+      },
+      {
+        "name": "Subasish Das",
+        "orcid": "0000-0002-1671-2753",
+        "is_me": false
+      }
+    ],
+    "volume": "181",
+    "issue": null,
+    "pages": "107973",
+    "publisher": "Elsevier BV",
+    "cover": "covers/0264-2751.jpg",
+    "abstract": null,
+    "abstract_source": null,
+    "openalex_id": null,
+    "fwci": null,
+    "primary_topic": null,
+    "keywords": [],
+    "citations_by_year": {},
+    "preprint_links": [],
+    "citations_scholar": null,
+    "scholar_url": null,
+    "is_preprint": false
+  },
+  {
     "doi": "10.1016/j.softx.2026.103258",
     "title": "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics",
     "type": "journal-article",
@@ -564,7 +619,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7167729637",
-    "fwci": 5.9442,
+    "fwci": 5.879,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "electric scooters",
@@ -648,7 +703,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7162290067",
-    "fwci": 1.9814,
+    "fwci": 1.9597,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "autonomous vehicles",
@@ -802,7 +857,7 @@
     "abstract": "Pedestrian safety at urban shared-use path (SUP) crossings is a growing concern in expanding metros, where conflicts occur between motorised and non-motorised users. This study examines pedestrian crossing behaviours at SUP intersections in five Texas cities, Austin, Houston, Dallas, San Antonio, and El Paso, where high urban density and multimodal traffic increase crash risk. Traditional tools such as the Pedestrian and Bicycle Crash Analysis Tool (PBCAT) rely on manual classification, leading to inefficiencies and inconsistencies. To address this, an automated semantic framework using Transformer-based models (BERT, RoBERTa, DistilBERT) is developed to classify pedestrian maneuvers based on PBCAT definitions. Structural Topic Modeling (STM) is applied to crash narratives (2020–2023) to identify latent themes by maneuver type. To mitigate class imbalance, synthetic narratives are generated using Large Language Models. Models are fine-tuned and evaluated using F1-score and AUC. Results show BERT performs best, while STM highlights key risk factors, informing targeted safety interventions.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W7143333690",
-    "fwci": 3.9628,
+    "fwci": 3.9193,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian crossing behavior",
@@ -992,7 +1047,7 @@
     "date_issue": "2026-06-30",
     "date_created": "2026-01-23",
     "my_position": 2,
-    "citations_openalex": 72,
+    "citations_openalex": 73,
     "citations_crossref": 19,
     "is_open_access": true,
     "oa_url": "https://doi.org/10.2139/ssrn.5345552",
@@ -1057,7 +1112,7 @@
     "abstract": "Mechanistic interpretability seeks to reverse-engineer the internal logic of neural networks by uncovering human-understandable circuits, algorithms, and causal structures that drive model behavior. Unlike post hoc explanations that describe what models do, this paradigm focuses on why and how they compute, tracing information flow through neurons, attention heads, and activation pathways. This survey provides a high-level synthesis of the field-highlighting its motivation, conceptual foundations, and methodological taxonomy rather than enumerating individual techniques. We organize mechanistic interpretability across three abstraction layers— neurons , circuits , and algorithms —and three evaluation perspectives: behavioral , counterfactual , and causal . We further discuss representative approaches and toolchains that enable structural analysis of modern AI systems, outlining how mechanistic interpretability bridges theoretical insights with practical transparency. Despite rapid progress, challenges persist in scaling these analyses to frontier models, resolving polysemantic representations, and establishing standardized causal benchmarks. By connecting historical evolution, current methodologies, and emerging research directions, this survey aims to provide an integrative framework for understanding how mechanistic interpretability can support transparency, reliability, and governance in large-scale AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7125584057",
-    "fwci": 56.9793,
+    "fwci": 57.1253,
     "primary_topic": "Explainable Artificial Intelligence (XAI)",
     "keywords": [
       "mechanistic interpretability",
@@ -1071,7 +1126,7 @@
       "model reliability"
     ],
     "citations_by_year": {
-      "2026": 71
+      "2026": 72
     },
     "preprint_links": [
       {
@@ -1139,7 +1194,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W7117994958",
-    "fwci": 5.9442,
+    "fwci": 5.879,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "fatal crashes",
@@ -1172,7 +1227,7 @@
     "date_issue": "2026-05-31",
     "date_created": "2025-11-13",
     "my_position": 2,
-    "citations_openalex": 162,
+    "citations_openalex": 164,
     "citations_crossref": 60,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3776588",
@@ -1242,7 +1297,7 @@
     "abstract": "The rapid growth of edge devices has driven the demand for deploying artificial intelligence (AI) at the edge, giving rise to Tiny Machine Learning (TinyML) and its evolving counterpart, Tiny Deep Learning (TinyDL). While TinyML initially focused on enabling simple inference tasks on microcontrollers, the emergence of TinyDL marks a paradigm shift toward deploying deep learning models on severely resource-constrained hardware. This survey presents a comprehensive overview of the transition from TinyML to TinyDL, encompassing architectural innovations, hardware platforms, model optimization techniques, and software toolchains. We analyze state-of-the-art methods in quantization, pruning, and neural architecture search (NAS), and examine hardware trends from MCUs to dedicated neural accelerators. Furthermore, we categorize software deployment frameworks, compilers, and AutoML tools enabling practical on-device learning. Applications across domains such as computer vision, audio recognition, healthcare, and industrial monitoring are reviewed to illustrate the real-world impact of TinyDL. Finally, we identify emerging directions including neuromorphic computing, federated TinyDL, edge-native foundation models, and domain-specific co-design approaches. This survey aims to serve as a foundational resource for researchers and practitioners, offering a holistic view of the ecosystem and laying the groundwork for future advancements in edge AI.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4415164192",
-    "fwci": 26.1192,
+    "fwci": 26.2912,
     "primary_topic": "Advanced Neural Network Applications",
     "keywords": [
       "TinyML",
@@ -1261,7 +1316,7 @@
       "hardware-software co-design"
     ],
     "citations_by_year": {
-      "2026": 147,
+      "2026": 149,
       "2025": 15
     },
     "preprint_links": [
@@ -1270,7 +1325,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 163,
+    "citations_scholar": 164,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC",
     "is_preprint": false
   },
@@ -1330,7 +1385,7 @@
     "abstract": "Understanding the spatial and temporal dynamics of automated vehicle (AV) crash severity is critical for advancing urban mobility safety and infrastructure planning. In this work, we introduce ST-GraphNet, a spatio-temporal graph neural network framework designed to model and predict AV crash severity by using both finegrained and region-aggregated spatial graphs. Using a balanced dataset of 2,352 real-world AV-related crash reports from Texas (2024), including geospatial coordinates, crash timestamps, SAE automation levels, and narrative descriptions, we construct two complementary graph representations: (1) a fine-grained graph with individual crash events as nodes, where edges are defined via spatio-temporal proximity; and (2) a coarse-grained graph where crashes are aggregated into Hexagonal Hierarchical Spatial Indexing (H3)-based spatial cells, connected through hexagonal adjacency. Each node in the graph is enriched with multimodal data, including semantic, spatial, and temporal attributes, including textual embeddings from crash narratives using a pretrained Sentence-BERT model. We evaluate various graph neural network (GNN) architectures, such as Graph Convolutional Networks (GCN), Graph Attention Networks (GAT), NodeFormer, and Dynamic Hypergraph Neural Networks (DHGNN), to classify crash severity and predict high-risk regions. Our proposed ST-GraphNet, which utilizes a DHGNN backbone on the coarse-grained H3 graph, achieves a test accuracy of 98.81%, substantially outperforming the best finegrained model (61.4% test accuracy). These findings highlight the effectiveness of spatial aggregation, dynamic message passing, and multi-modal feature integration in capturing the complex spatio-temporal patterns underlying AV crash severity.",
     "abstract_source": "openalex",
     "openalex_id": "https://openalex.org/W4415622881",
-    "fwci": 1.3606,
+    "fwci": 1.3433,
     "primary_topic": "Advanced Graph Neural Networks",
     "keywords": [
       "autonomous vehicles",
@@ -1637,7 +1692,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 452,
+    "citations_scholar": 453,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },
