@@ -10,10 +10,10 @@
     "date_issue": "2027-02",
     "date_created": "2026-12-26",
     "my_position": 2,
-    "citations_openalex": null,
+    "citations_openalex": 0,
     "citations_crossref": 0,
-    "is_open_access": null,
-    "oa_url": null,
+    "is_open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.cities.2026.107973",
     "url": "https://doi.org/10.1016/j.cities.2026.107973",
     "authors": [
       {
@@ -42,12 +42,21 @@
     "pages": "107973",
     "publisher": "Elsevier BV",
     "cover": "covers/0264-2751.jpg",
-    "abstract": null,
-    "abstract_source": null,
-    "openalex_id": null,
-    "fwci": null,
-    "primary_topic": null,
-    "keywords": [],
+    "abstract": "Roadway users with personal conveyances (broadly named as micromobility users) represent a rapidly growing yet highly vulnerable road user group, with fatal crash mechanisms remaining insufficiently understood at the national scale. While lighting conditions are known to influence crash occurrence and severity, systematic analysis of differences in fatal crash patterns and infrastructure-related vulnerabilities between darkness and daylight is lacking. This study investigates 1642 fatal micromobility-related crashes in the United States using FARS records with PBCAT-derived crash-typing information (2016–2023), employing an explainable analytics framework that integrates ensemble-based variable screening (Random Forest and XGBoost) with Cluster Correspondence Analysis stratified by lighting condition. The analysis identified four coherent fatal crash typologies under dark conditions and three under daylight, each defined by distinct combinations of behavioral dynamics and infrastructure context. Dark-condition fatalities are characterized by midblock crossing conflicts without designated infrastructure, sustained travel-lane exposure where sidewalks are absent, and crossing conflicts at designated arterial crossings, whereas daylight crashes exhibit turning-vehicle conflicts at intersections and transitional-zone risks near driveways. Statistical characterization (chi-square tests and Cramer's V) indicated that behavioral dynamics and infrastructure context strongly differentiate crash typologies across lighting conditions. These findings indicate that fatal micromobility-related crash typologies differ between dark and daylight conditions, supporting the consideration of lighting-specific, typology-based interventions aligned with Safe System Approach and Toward Zero Deaths frameworks.",
+    "abstract_source": "openalex",
+    "openalex_id": "https://openalex.org/W7254786936",
+    "fwci": 0.0,
+    "primary_topic": "Traffic and Road Safety",
+    "keywords": [
+      "micromobility",
+      "fatal crashes",
+      "lighting conditions",
+      "dark conditions",
+      "daylight conditions",
+      "pedestrian and cyclist safety",
+      "driveways",
+      "Safe System approach"
+    ],
     "citations_by_year": {},
     "preprint_links": [],
     "citations_scholar": null,
@@ -484,7 +493,7 @@
     "abstract": "The study investigates injury severity patterns among non-motorists (e.g., pedestrians and bicyclists) in Illinois using interpretable machine learning models applied to crash data from 2021 to 2023. The dataset included variables such as roadway design, environmental context, crash characteristics, and driver behavior. To address class imbalance in injury severity labels, synthetic oversampling was employed. Feature selection was performed using Random Forest and XGBoost, followed by training TabNet and FT-Transformer models. TabNet achieved the highest accuracy under the balanced training configuration and showed the strongest performance on the original imbalanced dataset across precision, recall, and F1 score, while also providing intrinsic interpretability through sequential attention-based feature selection. SHAP analysis revealed that temporal and environmental factors significantly influenced early model decisions, with behavioral and infrastructure-related variables impacting subsequent stages. The findings emphasize optimizing lighting, enhancing traffic control, and addressing time-specific crash risks. The study underscores the potential of interpretable tabular deep learning in traffic safety analytics, advocating for integration with contextual, geospatial, and behavioral data for targeted interventions.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W7203599571",
-    "fwci": 1.9737,
+    "fwci": 1.9521,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -779,7 +788,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414201927",
-    "fwci": 5.7804,
+    "fwci": 5.7218,
     "primary_topic": "Disaster Management and Resilience",
     "keywords": [
       "wildfire evacuation",
@@ -1134,7 +1143,7 @@
         "source": "SSRN Electronic Journal"
       }
     ],
-    "citations_scholar": 72,
+    "citations_scholar": 71,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC",
     "is_preprint": false
   },
@@ -1453,7 +1462,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4415319677",
-    "fwci": 1.0559,
+    "fwci": 1.0446,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "bicycle accidents",
@@ -1555,7 +1564,7 @@
     "date_issue": "2025-11",
     "date_created": "2025-09-13",
     "my_position": 3,
-    "citations_openalex": 4,
+    "citations_openalex": 5,
     "citations_crossref": 3,
     "is_open_access": false,
     "oa_url": null,
@@ -1590,7 +1599,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4414166955",
-    "fwci": 1.4041,
+    "fwci": 1.741,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "pedestrian safety",
@@ -1610,7 +1619,7 @@
       "speed management"
     ],
     "citations_by_year": {
-      "2026": 4
+      "2026": 5
     },
     "preprint_links": [],
     "citations_scholar": 4,
@@ -1628,7 +1637,7 @@
     "date_issue": "2026-01-31",
     "date_created": "2025-06-06",
     "my_position": 3,
-    "citations_openalex": 422,
+    "citations_openalex": 423,
     "citations_crossref": 195,
     "is_open_access": true,
     "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3743128",
@@ -1668,7 +1677,7 @@
     "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
     "abstract_source": "crossref",
     "openalex_id": "https://openalex.org/W4411095744",
-    "fwci": 65.7721,
+    "fwci": 65.2151,
     "primary_topic": "Neural Networks and Applications",
     "keywords": [
       "Kolmogorov-Arnold networks",
@@ -1683,7 +1692,7 @@
     ],
     "citations_by_year": {
       "2026": 291,
-      "2025": 126,
+      "2025": 127,
       "2024": 4
     },
     "preprint_links": [
@@ -1692,7 +1701,7 @@
         "source": "arXiv"
       }
     ],
-    "citations_scholar": 453,
+    "citations_scholar": 456,
     "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C",
     "is_preprint": false
   },

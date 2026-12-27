@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-26T13:26:18+00:00",
-  "finished_at": "2026-12-26T13:26:52+00:00",
+  "started_at": "2026-12-27T13:37:30+00:00",
+  "finished_at": "2026-12-27T13:37:36+00:00",
   "ok": true,
   "steps": [
     {
@@ -59,27 +59,29 @@
     }
   ],
   "changes": {
-    "new_works": [
-      "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions"
-    ],
+    "new_works": [],
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
     "citation_changes": {
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 163,
-        "to": 164
+      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
+        "from": 72,
+        "to": 71
       },
       "A Survey on Kolmogorov-Arnold Network": {
-        "from": 452,
-        "to": 453
+        "from": 453,
+        "to": 456
+      },
+      "Realism and causality in synthetic data generation: A survey": {
+        "from": 4,
+        "to": 5
       }
     },
     "scholar_total": {
-      "from": 911,
-      "to": 913
+      "from": 913,
+      "to": 916
     }
   }
 }

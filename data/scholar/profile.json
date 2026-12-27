@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 913,
-      "recent": 911
+      "all": 916,
+      "recent": 914
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -20,7 +20,7 @@
   "citations_per_year": {
     "2024": 13,
     "2025": 190,
-    "2026": 675
+    "2026": 677
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 453,
+      "citations": 456,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -58,7 +58,7 @@
       "authors": "S Somvanshi, MM Islam, A Rafe, AG Tusti, A Chakraborty, A Baitullah, ...",
       "venue": "ACM Computing Surveys 58 (8), 1-35, 2026",
       "year": 2026,
-      "citations": 72,
+      "citations": 71,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16180889669264754033",
       "scholar_id": "edkjFpwAAAAJ:9ZlFYXVOiuMC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:9ZlFYXVOiuMC"
@@ -134,6 +134,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:_kc_bZDykSQC"
     },
     {
+      "title": "Realism and causality in synthetic data generation: A survey",
+      "authors": "G Chhetri, S Somvanshi, MS Mimi, MW Ansari, MM Islam, S Barua, S Das",
+      "venue": "Available at SSRN 5679762, 2025",
+      "year": 2025,
+      "citations": 5,
+      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8605616093358355557",
+      "scholar_id": "edkjFpwAAAAJ:QIV2ME_5wuYC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:QIV2ME_5wuYC"
+    },
+    {
       "title": "A data-driven approach to child pedestrian crash analysis using dimension reduction, clustering, and explainable AI",
       "authors": "S Barua, R Chakraborty, MM Islam, S Das",
       "venue": "Accident Analysis & Prevention 222, 108229, 2025",
@@ -142,16 +152,6 @@
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14189011136504209078",
       "scholar_id": "edkjFpwAAAAJ:ULOm3_A8WrAC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:ULOm3_A8WrAC"
-    },
-    {
-      "title": "Realism and causality in synthetic data generation: A survey",
-      "authors": "G Chhetri, S Somvanshi, MS Mimi, MW Ansari, MM Islam, S Barua, S Das",
-      "venue": "Available at SSRN 5679762, 2025",
-      "year": 2025,
-      "citations": 4,
-      "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8605616093358355557",
-      "scholar_id": "edkjFpwAAAAJ:QIV2ME_5wuYC",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:QIV2ME_5wuYC"
     },
     {
       "title": "Toward safer micromobility: Identifying urban e-scooter crash severity factors through automated machine learning and crash narrative analysis",
@@ -367,5 +367,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-26T13:26:23+00:00"
+  "fetched_at": "2026-12-27T13:37:35+00:00"
 }

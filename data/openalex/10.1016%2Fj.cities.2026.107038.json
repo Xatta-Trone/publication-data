@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107038",
-  "fetched_at": "2026-12-26T13:26:21+00:00",
+  "fetched_at": "2026-12-27T13:37:32+00:00",
   "work": {
     "id": "https://openalex.org/W4414201927",
     "doi": "https://doi.org/10.1016/j.cities.2026.107038",
@@ -313,13 +313,13 @@
       "value_usd": 3200
     },
     "apc_paid": null,
-    "fwci": 5.7804,
+    "fwci": 5.7218,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 2,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.93541704,
+      "value": 0.93485238,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": true
     },
@@ -749,9 +749,9 @@
     },
     "sustainable_development_goals": [
       {
+        "score": 0.5142999887466431,
         "id": "https://metadata.un.org/sdg/11",
-        "display_name": "Sustainable cities and communities",
-        "score": 0.5142999887466431
+        "display_name": "Sustainable cities and communities"
       }
     ],
     "study_designs": [

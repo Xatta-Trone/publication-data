@@ -1,0 +1,1324 @@
+{
+  "doi": "10.1016/j.cities.2026.107973",
+  "fetched_at": "2026-12-27T13:37:32+00:00",
+  "work": {
+    "id": "https://openalex.org/W7254786936",
+    "doi": "https://doi.org/10.1016/j.cities.2026.107973",
+    "title": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions",
+    "display_name": "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions",
+    "alternate_titles": [],
+    "publication_year": 2026,
+    "publication_date": "2026-12-26",
+    "publication_date_precision": "day",
+    "ids": {
+      "openalex": "https://openalex.org/W7254786936",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107973"
+    },
+    "language": "en",
+    "primary_location": {
+      "id": "doi:10.1016/j.cities.2026.107973",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107973",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.cities.2026.107973",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S137445289",
+        "display_name": "Cities",
+        "issn_l": "0264-2751",
+        "issn": [
+          "0264-2751",
+          "1873-6084"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-b",
+          "erih-plus",
+          "fnege-4",
+          "jufo-2",
+          "ki-jl-1",
+          "norway-1",
+          "poland-100",
+          "russia-white-list-1",
+          "vabb-shw",
+          "xinrui-top"
+        ],
+        "host_organization": "https://openalex.org/P4310320990",
+        "host_organization_name": "Elsevier BV",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320990"
+        ],
+        "host_organization_lineage_names": [
+          "Elsevier BV"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Cities",
+      "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+      "https://openalex.org/W7254786936"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+      "crossref"
+    ],
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1016/j.cities.2026.107973",
+      "any_repository_has_fulltext": false
+    },
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5125746079",
+          "display_name": "Sharif Ahmed Rafat",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0002-8644-8326",
+          "observed_orcids": [
+            "https://orcid.org/0009-0002-8644-8326"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I13511017",
+            "display_name": "Texas State University",
+            "ror": "https://ror.org/05h9q1g27",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Sharif Ahmed Rafat",
+        "raw_affiliation_strings": [
+          "Texas State University, 601 University Drive, San Marcos, TX 78666, United States"
+        ],
+        "raw_orcid": "https://orcid.org/0009-0002-8644-8326",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Texas State University, 601 University Drive, San Marcos, TX 78666, United States",
+            "institution_ids": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5121749537",
+          "display_name": "Md Monzurul Islam",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0007-3670-6100",
+          "observed_orcids": [
+            "https://orcid.org/0009-0007-3670-6100"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I13511017",
+            "display_name": "Texas State University",
+            "ror": "https://ror.org/05h9q1g27",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Md Monzurul Islam",
+        "raw_affiliation_strings": [
+          "Texas State University, 601 University Drive, San Marcos, TX 78666, United States"
+        ],
+        "raw_orcid": "https://orcid.org/0009-0007-3670-6100",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Texas State University, 601 University Drive, San Marcos, TX 78666, United States",
+            "institution_ids": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5088649951",
+          "display_name": "Arka Chakraborty",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6315-2277",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6315-2277"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I13511017",
+            "display_name": "Texas State University",
+            "ror": "https://ror.org/05h9q1g27",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Arka Chakraborty",
+        "raw_affiliation_strings": [
+          "Texas State University, 601 University Drive, San Marcos, TX 78666, United States"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-6315-2277",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Texas State University, 601 University Drive, San Marcos, TX 78666, United States",
+            "institution_ids": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5053621729",
+          "display_name": "Subasish Das",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-1671-2753",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-1671-2753"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I13511017",
+            "display_name": "Texas State University",
+            "ror": "https://ror.org/05h9q1g27",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Subasish Das",
+        "raw_affiliation_strings": [
+          "Texas State University, 601 University Drive, San Marcos, TX 78666, United States"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-1671-2753",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Texas State University, 601 University Drive, San Marcos, TX 78666, United States",
+            "institution_ids": [
+              "https://openalex.org/I13511017"
+            ]
+          }
+        ]
+      }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [
+      "https://openalex.org/A5125746079"
+    ],
+    "corresponding_institution_ids": [
+      "https://openalex.org/I13511017"
+    ],
+    "apc_list": {
+      "value": 3200,
+      "currency": "USD",
+      "value_usd": 3200
+    },
+    "apc_paid": {
+      "value": 3200,
+      "currency": "USD",
+      "value_usd": 3200
+    },
+    "fwci": 0.0,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 0,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+      "value": 0.0,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": null,
+    "biblio": {
+      "volume": "181",
+      "issue": null,
+      "first_page": "107973",
+      "last_page": "107973"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "has_ai_disclosure": false,
+    "ai_disclosure": null,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+      "id": "https://openalex.org/T10370",
+      "display_name": "Traffic and Road Safety",
+      "score": 0.9955999851226807,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2213",
+        "display_name": "Safety, Risk, Reliability and Quality"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10370",
+        "display_name": "Traffic and Road Safety",
+        "score": 0.9955999851226807,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2213",
+          "display_name": "Safety, Risk, Reliability and Quality"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10298",
+        "display_name": "Urban Transport and Accessibility",
+        "score": 0.002400000113993883,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3313",
+          "display_name": "Transportation"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10524",
+        "display_name": "Traffic control and management",
+        "score": 0.00019999999494757503,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2207",
+          "display_name": "Control and Systems Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/micromobility",
+        "display_name": "micromobility",
+        "score": 0.847000002861023
+      },
+      {
+        "id": "https://openalex.org/keywords/fatal-crashes",
+        "display_name": "fatal crashes",
+        "score": 0.8080000281333923
+      },
+      {
+        "id": "https://openalex.org/keywords/lighting-conditions",
+        "display_name": "lighting conditions",
+        "score": 0.796999990940094
+      },
+      {
+        "id": "https://openalex.org/keywords/dark-conditions",
+        "display_name": "dark conditions",
+        "score": 0.6449999809265137
+      },
+      {
+        "id": "https://openalex.org/keywords/daylight-conditions",
+        "display_name": "daylight conditions",
+        "score": 0.8019999861717224
+      },
+      {
+        "id": "https://openalex.org/keywords/pedestrian-and-cyclist-safety",
+        "display_name": "pedestrian and cyclist safety",
+        "score": 0.5759999752044678
+      },
+      {
+        "id": "https://openalex.org/keywords/driveways",
+        "display_name": "driveways",
+        "score": 0.8500000238418579
+      },
+      {
+        "id": "https://openalex.org/keywords/safe-system-approach",
+        "display_name": "Safe System approach",
+        "score": 0.890999972820282
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C149277555",
+        "wikidata": "https://www.wikidata.org/wiki/Q16491",
+        "display_name": "Daylight",
+        "level": 2,
+        "score": 0.8328999876976013
+      },
+      {
+        "id": "https://openalex.org/C183469790",
+        "wikidata": "https://www.wikidata.org/wiki/Q333501",
+        "display_name": "Crash",
+        "level": 2,
+        "score": 0.8238999843597412
+      },
+      {
+        "id": "https://openalex.org/C2779343474",
+        "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+        "display_name": "Context (archaeology)",
+        "level": 2,
+        "score": 0.677299976348877
+      },
+      {
+        "id": "https://openalex.org/C205649164",
+        "wikidata": "https://www.wikidata.org/wiki/Q1071",
+        "display_name": "Geography",
+        "level": 0,
+        "score": 0.5077999830245972
+      },
+      {
+        "id": "https://openalex.org/C3017944768",
+        "wikidata": "https://www.wikidata.org/wiki/Q1450463",
+        "display_name": "Poison control",
+        "level": 2,
+        "score": 0.460099995136261
+      },
+      {
+        "id": "https://openalex.org/C22212356",
+        "wikidata": "https://www.wikidata.org/wiki/Q775325",
+        "display_name": "Transport engineering",
+        "level": 1,
+        "score": 0.38370001316070557
+      },
+      {
+        "id": "https://openalex.org/C38652104",
+        "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+        "display_name": "Computer security",
+        "level": 1,
+        "score": 0.3725999891757965
+      },
+      {
+        "id": "https://openalex.org/C2780591428",
+        "wikidata": "https://www.wikidata.org/wiki/Q2493120",
+        "display_name": "Accident analysis",
+        "level": 2,
+        "score": 0.37059998512268066
+      },
+      {
+        "id": "https://openalex.org/C27415008",
+        "wikidata": "https://www.wikidata.org/wiki/Q7256382",
+        "display_name": "Psychological intervention",
+        "level": 2,
+        "score": 0.3666999936103821
+      },
+      {
+        "id": "https://openalex.org/C164866538",
+        "wikidata": "https://www.wikidata.org/wiki/Q367351",
+        "display_name": "Cluster (spacecraft)",
+        "level": 2,
+        "score": 0.3379000127315521
+      },
+      {
+        "id": "https://openalex.org/C79158427",
+        "wikidata": "https://www.wikidata.org/wiki/Q485396",
+        "display_name": "Analytics",
+        "level": 2,
+        "score": 0.3312000036239624
+      },
+      {
+        "id": "https://openalex.org/C2780289543",
+        "wikidata": "https://www.wikidata.org/wiki/Q424630",
+        "display_name": "Accident (philosophy)",
+        "level": 2,
+        "score": 0.3059000074863434
+      },
+      {
+        "id": "https://openalex.org/C190385971",
+        "wikidata": "https://www.wikidata.org/wiki/Q373494",
+        "display_name": "Injury prevention",
+        "level": 3,
+        "score": 0.2992999851703644
+      },
+      {
+        "id": "https://openalex.org/C2909164965",
+        "wikidata": "https://www.wikidata.org/wiki/Q6014597",
+        "display_name": "Incident report",
+        "level": 2,
+        "score": 0.2948000133037567
+      },
+      {
+        "id": "https://openalex.org/C77595967",
+        "wikidata": "https://www.wikidata.org/wiki/Q3151013",
+        "display_name": "Forensic engineering",
+        "level": 1,
+        "score": 0.2946000099182129
+      },
+      {
+        "id": "https://openalex.org/C73555534",
+        "wikidata": "https://www.wikidata.org/wiki/Q622825",
+        "display_name": "Cluster analysis",
+        "level": 2,
+        "score": 0.2897000014781952
+      },
+      {
+        "id": "https://openalex.org/C2986587452",
+        "wikidata": "https://www.wikidata.org/wiki/Q938438",
+        "display_name": "Statistical analysis",
+        "level": 2,
+        "score": 0.2854999899864197
+      },
+      {
+        "id": "https://openalex.org/C58640448",
+        "wikidata": "https://www.wikidata.org/wiki/Q42515",
+        "display_name": "Cartography",
+        "level": 1,
+        "score": 0.2833999991416931
+      },
+      {
+        "id": "https://openalex.org/C107826830",
+        "wikidata": "https://www.wikidata.org/wiki/Q929380",
+        "display_name": "Environmental resource management",
+        "level": 1,
+        "score": 0.27720001339912415
+      },
+      {
+        "id": "https://openalex.org/C127413603",
+        "wikidata": "https://www.wikidata.org/wiki/Q11023",
+        "display_name": "Engineering",
+        "level": 0,
+        "score": 0.2718999981880188
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "wikidata": "https://www.wikidata.org/wiki/Q21198",
+        "display_name": "Computer science",
+        "level": 0,
+        "score": 0.2711000144481659
+      },
+      {
+        "id": "https://openalex.org/C2522767166",
+        "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+        "display_name": "Data science",
+        "level": 1,
+        "score": 0.26649999618530273
+      },
+      {
+        "id": "https://openalex.org/C166735990",
+        "wikidata": "https://www.wikidata.org/wiki/Q1750812",
+        "display_name": "Human factors and ergonomics",
+        "level": 3,
+        "score": 0.26409998536109924
+      }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+      {
+        "id": "doi:10.1016/j.cities.2026.107973",
+        "doi": "https://doi.org/10.1016/j.cities.2026.107973",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.cities.2026.107973",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S137445289",
+          "display_name": "Cities",
+          "issn_l": "0264-2751",
+          "issn": [
+            "0264-2751",
+            "1873-6084"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "erih-plus",
+            "fnege-4",
+            "jufo-2",
+            "ki-jl-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Cities",
+        "raw_type": "journal-article"
+      }
+    ],
+    "best_oa_location": {
+      "id": "doi:10.1016/j.cities.2026.107973",
+      "doi": "https://doi.org/10.1016/j.cities.2026.107973",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.cities.2026.107973",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S137445289",
+        "display_name": "Cities",
+        "issn_l": "0264-2751",
+        "issn": [
+          "0264-2751",
+          "1873-6084"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-b",
+          "erih-plus",
+          "fnege-4",
+          "jufo-2",
+          "ki-jl-1",
+          "norway-1",
+          "poland-100",
+          "russia-white-list-1",
+          "vabb-shw",
+          "xinrui-top"
+        ],
+        "host_organization": "https://openalex.org/P4310320990",
+        "host_organization_name": "Elsevier BV",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320990"
+        ],
+        "host_organization_lineage_names": [
+          "Elsevier BV"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Cities",
+      "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+      {
+        "score": 0.8787999749183655,
+        "id": "https://metadata.un.org/sdg/11",
+        "display_name": "Sustainable cities and communities"
+      },
+      {
+        "score": 0.5378999710083008,
+        "id": "https://metadata.un.org/sdg/9",
+        "display_name": "Industry, innovation and infrastructure"
+      }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+      "pdf": false,
+      "grobid_xml": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 65,
+    "referenced_works": [
+      "https://openalex.org/W232857390",
+      "https://openalex.org/W1875061881",
+      "https://openalex.org/W1996031526",
+      "https://openalex.org/W1997486427",
+      "https://openalex.org/W2013446522",
+      "https://openalex.org/W2029535754",
+      "https://openalex.org/W2030117343",
+      "https://openalex.org/W2042623125",
+      "https://openalex.org/W2059187041",
+      "https://openalex.org/W2071546459",
+      "https://openalex.org/W2076983043",
+      "https://openalex.org/W2083573691",
+      "https://openalex.org/W2151570219",
+      "https://openalex.org/W2157908334",
+      "https://openalex.org/W2170111518",
+      "https://openalex.org/W2295598076",
+      "https://openalex.org/W2345504616",
+      "https://openalex.org/W2557411684",
+      "https://openalex.org/W2586815467",
+      "https://openalex.org/W2736416056",
+      "https://openalex.org/W2759949130",
+      "https://openalex.org/W2898106865",
+      "https://openalex.org/W2911964244",
+      "https://openalex.org/W2918213768",
+      "https://openalex.org/W2935719327",
+      "https://openalex.org/W2950781168",
+      "https://openalex.org/W2966290646",
+      "https://openalex.org/W2972470534",
+      "https://openalex.org/W2985778172",
+      "https://openalex.org/W3030857435",
+      "https://openalex.org/W3088753106",
+      "https://openalex.org/W3098837128",
+      "https://openalex.org/W3153550950",
+      "https://openalex.org/W3180711876",
+      "https://openalex.org/W3183246600",
+      "https://openalex.org/W4210517305",
+      "https://openalex.org/W4235169531",
+      "https://openalex.org/W4281743292",
+      "https://openalex.org/W4299627282",
+      "https://openalex.org/W4319873413",
+      "https://openalex.org/W4323037119",
+      "https://openalex.org/W4383101402",
+      "https://openalex.org/W4385226153",
+      "https://openalex.org/W4387087416",
+      "https://openalex.org/W4388552093",
+      "https://openalex.org/W4388718340",
+      "https://openalex.org/W4400678480",
+      "https://openalex.org/W4402100788",
+      "https://openalex.org/W4403928452",
+      "https://openalex.org/W4405357038",
+      "https://openalex.org/W4407947253",
+      "https://openalex.org/W4409995866",
+      "https://openalex.org/W4410106758",
+      "https://openalex.org/W4412493768",
+      "https://openalex.org/W4414166955",
+      "https://openalex.org/W4414815934",
+      "https://openalex.org/W6907466173",
+      "https://openalex.org/W7055383183",
+      "https://openalex.org/W7118381417",
+      "https://openalex.org/W7126100159",
+      "https://openalex.org/W7215437487",
+      "https://openalex.org/W7233625113",
+      "https://openalex.org/W7233632294",
+      "https://openalex.org/W7233659233",
+      "https://openalex.org/W7252358972"
+    ],
+    "related_works": [
+      "https://openalex.org/W2149704085",
+      "https://openalex.org/W4228998089",
+      "https://openalex.org/W4318269793",
+      "https://openalex.org/W2214443289",
+      "https://openalex.org/W4362640689",
+      "https://openalex.org/W4411024275",
+      "https://openalex.org/W4213139545",
+      "https://openalex.org/W7054858005",
+      "https://openalex.org/W4407874298",
+      "https://openalex.org/W3187531883"
+    ],
+    "abstract_inverted_index": {
+      "Roadway": [
+        0
+      ],
+      "users": [
+        1
+      ],
+      "with": [
+        2,
+        20,
+        73,
+        92,
+        207
+      ],
+      "personal": [
+        3
+      ],
+      "conveyances": [
+        4
+      ],
+      "(broadly": [
+        5
+      ],
+      "named": [
+        6
+      ],
+      "as": [
+        7
+      ],
+      "micromobility": [
+        8
+      ],
+      "users)": [
+        9
+      ],
+      "represent": [
+        10
+      ],
+      "a": [
+        11
+      ],
+      "rapidly": [
+        12
+      ],
+      "growing": [
+        13
+      ],
+      "yet": [
+        14
+      ],
+      "highly": [
+        15
+      ],
+      "vulnerable": [
+        16
+      ],
+      "road": [
+        17
+      ],
+      "user": [
+        18
+      ],
+      "group,": [
+        19
+      ],
+      "fatal": [
+        21,
+        47,
+        63,
+        105,
+        189
+      ],
+      "crash": [
+        22,
+        38,
+        48,
+        106,
+        180,
+        191
+      ],
+      "mechanisms": [
+        23
+      ],
+      "remaining": [
+        24
+      ],
+      "insufficiently": [
+        25
+      ],
+      "understood": [
+        26
+      ],
+      "at": [
+        27,
+        147,
+        157
+      ],
+      "the": [
+        28,
+        67,
+        200
+      ],
+      "national": [
+        29
+      ],
+      "scale.": [
+        30
+      ],
+      "While": [
+        31
+      ],
+      "lighting": [
+        32,
+        98,
+        183
+      ],
+      "conditions": [
+        33,
+        110
+      ],
+      "are": [
+        34,
+        128,
+        142
+      ],
+      "known": [
+        35
+      ],
+      "to": [
+        36
+      ],
+      "influence": [
+        37
+      ],
+      "occurrence": [
+        39
+      ],
+      "and": [
+        40,
+        50,
+        55,
+        90,
+        111,
+        123,
+        144,
+        159,
+        168,
+        175,
+        196,
+        211
+      ],
+      "severity,": [
+        41
+      ],
+      "systematic": [
+        42
+      ],
+      "analysis": [
+        43,
+        101
+      ],
+      "of": [
+        44,
+        120,
+        202
+      ],
+      "differences": [
+        45
+      ],
+      "in": [
+        46,
+        66
+      ],
+      "patterns": [
+        49
+      ],
+      "infrastructure-related": [
+        51
+      ],
+      "vulnerabilities": [
+        52
+      ],
+      "between": [
+        53,
+        194
+      ],
+      "darkness": [
+        54
+      ],
+      "daylight": [
+        56,
+        152,
+        197
+      ],
+      "is": [
+        57
+      ],
+      "lacking.": [
+        58
+      ],
+      "This": [
+        59
+      ],
+      "study": [
+        60
+      ],
+      "investigates": [
+        61
+      ],
+      "1642": [
+        62
+      ],
+      "micromobility-related": [
+        64,
+        190
+      ],
+      "crashes": [
+        65,
+        153
+      ],
+      "United": [
+        68
+      ],
+      "States": [
+        69
+      ],
+      "using": [
+        70
+      ],
+      "FARS": [
+        71
+      ],
+      "records": [
+        72
+      ],
+      "PBCAT-derived": [
+        74
+      ],
+      "crash-typing": [
+        75
+      ],
+      "information": [
+        76
+      ],
+      "(2016–2023),": [
+        77
+      ],
+      "employing": [
+        78
+      ],
+      "an": [
+        79
+      ],
+      "explainable": [
+        80
+      ],
+      "analytics": [
+        81
+      ],
+      "framework": [
+        82
+      ],
+      "that": [
+        83,
+        172,
+        188
+      ],
+      "integrates": [
+        84
+      ],
+      "ensemble-based": [
+        85
+      ],
+      "variable": [
+        86
+      ],
+      "screening": [
+        87
+      ],
+      "(Random": [
+        88
+      ],
+      "Forest": [
+        89
+      ],
+      "XGBoost)": [
+        91
+      ],
+      "Cluster": [
+        93
+      ],
+      "Correspondence": [
+        94
+      ],
+      "Analysis": [
+        95
+      ],
+      "stratified": [
+        96
+      ],
+      "by": [
+        97,
+        117,
+        130
+      ],
+      "condition.": [
+        99
+      ],
+      "The": [
+        100
+      ],
+      "identified": [
+        102
+      ],
+      "four": [
+        103
+      ],
+      "coherent": [
+        104
+      ],
+      "typologies": [
+        107,
+        181,
+        192
+      ],
+      "under": [
+        108,
+        113
+      ],
+      "dark": [
+        109,
+        195
+      ],
+      "three": [
+        112
+      ],
+      "daylight,": [
+        114
+      ],
+      "each": [
+        115
+      ],
+      "defined": [
+        116
+      ],
+      "distinct": [
+        118
+      ],
+      "combinations": [
+        119
+      ],
+      "behavioral": [
+        121,
+        173
+      ],
+      "dynamics": [
+        122,
+        174
+      ],
+      "infrastructure": [
+        124,
+        176
+      ],
+      "context.": [
+        125
+      ],
+      "Dark-condition": [
+        126
+      ],
+      "fatalities": [
+        127
+      ],
+      "characterized": [
+        129
+      ],
+      "midblock": [
+        131
+      ],
+      "crossing": [
+        132,
+        145
+      ],
+      "conflicts": [
+        133,
+        146,
+        156
+      ],
+      "without": [
+        134
+      ],
+      "designated": [
+        135,
+        148
+      ],
+      "infrastructure,": [
+        136
+      ],
+      "sustained": [
+        137
+      ],
+      "travel-lane": [
+        138
+      ],
+      "exposure": [
+        139
+      ],
+      "where": [
+        140
+      ],
+      "sidewalks": [
+        141
+      ],
+      "absent,": [
+        143
+      ],
+      "arterial": [
+        149
+      ],
+      "crossings,": [
+        150
+      ],
+      "whereas": [
+        151
+      ],
+      "exhibit": [
+        154
+      ],
+      "turning-vehicle": [
+        155
+      ],
+      "intersections": [
+        158
+      ],
+      "transitional-zone": [
+        160
+      ],
+      "risks": [
+        161
+      ],
+      "near": [
+        162
+      ],
+      "driveways.": [
+        163
+      ],
+      "Statistical": [
+        164
+      ],
+      "characterization": [
+        165
+      ],
+      "(chi-square": [
+        166
+      ],
+      "tests": [
+        167
+      ],
+      "Cramer's": [
+        169
+      ],
+      "V)": [
+        170
+      ],
+      "indicated": [
+        171
+      ],
+      "context": [
+        177
+      ],
+      "strongly": [
+        178
+      ],
+      "differentiate": [
+        179
+      ],
+      "across": [
+        182
+      ],
+      "conditions.": [
+        184
+      ],
+      "These": [
+        185
+      ],
+      "findings": [
+        186
+      ],
+      "indicate": [
+        187
+      ],
+      "differ": [
+        193
+      ],
+      "conditions,": [
+        198
+      ],
+      "supporting": [
+        199
+      ],
+      "consideration": [
+        201
+      ],
+      "lighting-specific,": [
+        203
+      ],
+      "typology-based": [
+        204
+      ],
+      "interventions": [
+        205
+      ],
+      "aligned": [
+        206
+      ],
+      "Safe": [
+        208
+      ],
+      "System": [
+        209
+      ],
+      "Approach": [
+        210
+      ],
+      "Toward": [
+        212
+      ],
+      "Zero": [
+        213
+      ],
+      "Deaths": [
+        214
+      ],
+      "frameworks.": [
+        215
+      ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7254786936",
+    "counts_by_year": [],
+    "updated_date": "2026-12-27T07:03:48.950111",
+    "created_date": "2026-12-27T00:00:00"
+  }
+}

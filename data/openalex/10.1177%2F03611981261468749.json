@@ -1,6 +1,6 @@
 {
   "doi": "10.1177/03611981261468749",
-  "fetched_at": "2026-12-26T13:26:21+00:00",
+  "fetched_at": "2026-12-27T13:37:32+00:00",
   "work": {
     "id": "https://openalex.org/W7203599571",
     "doi": "https://doi.org/10.1177/03611981261468749",
@@ -309,13 +309,13 @@
       "value_usd": 3910
     },
     "apc_paid": null,
-    "fwci": 1.9737,
+    "fwci": 1.9521,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 1,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.7988707,
+      "value": 0.79755717,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
@@ -644,19 +644,19 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
+        "score": 0.875,
         "id": "https://metadata.un.org/sdg/11",
-        "display_name": "Sustainable cities and communities",
-        "score": 0.875
+        "display_name": "Sustainable cities and communities"
       },
       {
+        "score": 0.5683000087738037,
         "id": "https://metadata.un.org/sdg/3",
-        "display_name": "Good health and well-being",
-        "score": 0.5683000087738037
+        "display_name": "Good health and well-being"
       },
       {
+        "score": 0.4074000120162964,
         "id": "https://metadata.un.org/sdg/10",
-        "display_name": "Reduced inequalities",
-        "score": 0.4074000120162964
+        "display_name": "Reduced inequalities"
       }
     ],
     "study_designs": [],
