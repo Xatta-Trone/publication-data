@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-27T13:37:30+00:00",
-  "finished_at": "2026-12-27T13:37:36+00:00",
+  "started_at": "2026-12-28T16:56:43+00:00",
+  "finished_at": "2026-12-28T16:56:47+00:00",
   "ok": true,
   "steps": [
     {
@@ -66,21 +66,17 @@
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
     "citation_changes": {
-      "Bridging the Black Box: A Survey on Mechanistic Interpretability in AI": {
-        "from": 72,
-        "to": 71
+      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
+        "from": 164,
+        "to": 165
       },
       "A Survey on Kolmogorov-Arnold Network": {
-        "from": 453,
-        "to": 456
-      },
-      "Realism and causality in synthetic data generation: A survey": {
-        "from": 4,
-        "to": 5
+        "from": 456,
+        "to": 455
       }
     },
     "scholar_total": {
-      "from": 913,
+      "from": 916,
       "to": 916
     }
   }
