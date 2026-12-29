@@ -234,6 +234,16 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:YOwf2qJgpHMC"
     },
     {
+      "title": "Pattern mining of fatal micromobility-related crashes in the US: Comparative typologies under dark and daylight conditions",
+      "authors": "SA Rafat, MM Islam, A Chakraborty, S Das",
+      "venue": "Cities 181, 107973, 2027",
+      "year": 2027,
+      "citations": null,
+      "cited_by_url": null,
+      "scholar_id": "edkjFpwAAAAJ:J_g5lzvAfSwC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:J_g5lzvAfSwC"
+    },
+    {
       "title": "AVISTA: An extensible desktop platform for reproducible tabular machine learning and deep learning analytics",
       "authors": "MM Islam, S Somvanshi, S Das",
       "venue": "SoftwareX 36, 103258, 2026",
@@ -344,7 +354,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:-f6ydRqryjwC"
     }
   ],
-  "article_count": 32,
+  "article_count": 33,
   "maybe_truncated": false,
   "co_authors": [
     {
@@ -367,5 +377,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-28T16:56:47+00:00"
+  "fetched_at": "2026-12-29T15:13:28+00:00"
 }

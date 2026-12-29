@@ -59,8 +59,8 @@
     ],
     "citations_by_year": {},
     "preprint_links": [],
-    "citations_scholar": null,
-    "scholar_url": null,
+    "citations_scholar": 0,
+    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:J_g5lzvAfSwC",
     "is_preprint": false
   },
   {
@@ -1751,7 +1751,7 @@
     "abstract": null,
     "abstract_source": null,
     "openalex_id": "https://openalex.org/W4409574640",
-    "fwci": 7.7228,
+    "fwci": 7.6442,
     "primary_topic": "Traffic and Road Safety",
     "keywords": [
       "crash risk factors",
