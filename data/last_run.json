@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-29T15:13:25+00:00",
-  "finished_at": "2026-12-29T15:13:30+00:00",
+  "started_at": "2026-12-30T14:31:36+00:00",
+  "finished_at": "2026-12-30T14:31:44+00:00",
   "ok": true,
   "steps": [
     {
@@ -66,14 +66,18 @@
     "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
     "citation_changes": {
-      "Pattern mining of fatal micromobility-related crashes in the U.S.: Comparative typologies under dark and daylight conditions": {
-        "from": null,
-        "to": 0
+      "A data-driven approach to child pedestrian crash analysis using dimension reduction, clustering, and explainable AI": {
+        "from": 4,
+        "to": 5
+      },
+      "A Survey on Kolmogorov-Arnold Network": {
+        "from": 455,
+        "to": 456
       }
     },
     "scholar_total": {
       "from": 916,
-      "to": 916
+      "to": 918
     }
   }
 }
