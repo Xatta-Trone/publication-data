@@ -64,13 +64,13 @@
   "citations": {
     "scholar": {
       "papers_with_data": 24,
-      "total": 880,
+      "total": 881,
       "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 23,
-      "total": 742,
+      "total": 744,
       "h_index": 7,
       "i10_index": 6
     },
@@ -381,8 +381,8 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 918,
-        "recent": 916
+        "all": 920,
+        "recent": 918
       },
       "recent_label": "Since 2021",
       "h_index": {
@@ -396,11 +396,11 @@
     },
     "citations_per_year": {
       "2024": 13,
-      "2025": 190,
-      "2026": 677
+      "2025": 189,
+      "2026": 679
     },
     "article_count": 33,
-    "fetched_at": "2026-12-30T14:31:43+00:00"
+    "fetched_at": "2026-12-31T14:43:27+00:00"
   },
   "scholar_only_works": {
     "total": 9,
@@ -412,10 +412,10 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 53,
+    "total": 54,
     "unique_journals": 20,
     "by_journal": {
-      "Accident Analysis & Prevention": 10,
+      "Accident Analysis & Prevention": 11,
       "Transportation Research Record Journal of the Transportation Research Board": 9,
       "Traffic Injury Prevention": 6,
       "Transportation Engineering": 5,

@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.cities.2026.107038",
-  "fetched_at": "2026-12-30T14:31:37+00:00",
+  "fetched_at": "2026-12-31T14:43:24+00:00",
   "work": {
     "id": "https://openalex.org/W4414201927",
     "doi": "https://doi.org/10.1016/j.cities.2026.107038",
@@ -749,8 +749,8 @@
     },
     "sustainable_development_goals": [
       {
-        "display_name": "Sustainable cities and communities",
         "score": 0.5142999887466431,
+        "display_name": "Sustainable cities and communities",
         "id": "https://metadata.un.org/sdg/11"
       }
     ],
@@ -763,8 +763,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": false,
-      "pdf": false
+      "pdf": false,
+      "grobid_xml": false
     },
     "content_urls": null,
     "referenced_works_count": 74,

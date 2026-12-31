@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-30T14:31:36+00:00",
-  "finished_at": "2026-12-30T14:31:44+00:00",
+  "started_at": "2026-12-31T14:43:22+00:00",
+  "finished_at": "2026-12-31T14:43:28+00:00",
   "ok": true,
   "steps": [
     {
@@ -63,21 +63,21 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 0,
+    "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
     "citation_changes": {
-      "A data-driven approach to child pedestrian crash analysis using dimension reduction, clustering, and explainable AI": {
-        "from": 4,
-        "to": 5
+      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
+        "from": 165,
+        "to": 166
       },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 455,
-        "to": 456
+      "A Review on Influx of Bio-Inspired Algorithms: Critique and Improvement Needs": {
+        "from": 16,
+        "to": 17
       }
     },
     "scholar_total": {
-      "from": 916,
-      "to": 918
+      "from": 918,
+      "to": 920
     }
   }
 }

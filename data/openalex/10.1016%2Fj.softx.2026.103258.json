@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.softx.2026.103258",
-  "fetched_at": "2026-12-30T14:31:37+00:00",
+  "fetched_at": "2026-12-31T14:43:24+00:00",
   "work": {
     "id": "https://openalex.org/W7240040549",
     "doi": "https://doi.org/10.1016/j.softx.2026.103258",
@@ -39,6 +39,7 @@
           "jufo-1",
           "ki-jl-1",
           "norway-1",
+          "oaj",
           "poland-200",
           "vabb-shw"
         ],
@@ -675,6 +676,7 @@
             "jufo-1",
             "ki-jl-1",
             "norway-1",
+            "oaj",
             "poland-200",
             "vabb-shw"
           ],
@@ -751,6 +753,7 @@
           "jufo-1",
           "ki-jl-1",
           "norway-1",
+          "oaj",
           "poland-200",
           "vabb-shw"
         ],
@@ -777,8 +780,8 @@
     "awards": [],
     "funders": [],
     "has_content": {
-      "grobid_xml": true,
-      "pdf": true
+      "pdf": true,
+      "grobid_xml": true
     },
     "content_urls": {
       "pdf": "https://content.openalex.org/works/W7240040549.pdf",

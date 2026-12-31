@@ -4,8 +4,8 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 918,
-      "recent": 916
+      "all": 920,
+      "recent": 918
     },
     "recent_label": "Since 2021",
     "h_index": {
@@ -19,8 +19,8 @@
   },
   "citations_per_year": {
     "2024": 13,
-    "2025": 190,
-    "2026": 677
+    "2025": 189,
+    "2026": 679
   },
   "articles": [
     {
@@ -38,7 +38,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "venue": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "year": 2025,
-      "citations": 165,
+      "citations": 166,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
       "scholar_id": "edkjFpwAAAAJ:Se3iqnhoufwC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC"
@@ -88,7 +88,7 @@
       "authors": "S Somvanshi, MM Islam, SA Javed, G Chhetri, KS Islam, TI Chowdhury, ...",
       "venue": "arXiv preprint arXiv:2506.04238, 2025",
       "year": 2025,
-      "citations": 16,
+      "citations": 17,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14444917354076055547,8813858719760492761",
       "scholar_id": "edkjFpwAAAAJ:hC7cP41nSMkC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:hC7cP41nSMkC"
@@ -256,7 +256,7 @@
     {
       "title": "Crash Severity in Automated Vehicle Collisions: A Texas-Based Investigation Across Automation Levels",
       "authors": "G Chhetri, MM Islam, S Das",
-      "venue": "Data Science for Transportation 8 (3), 28, 2026",
+      "venue": "Data Science for Transportation 8 (3), 2026",
       "year": 2026,
       "citations": null,
       "cited_by_url": null,
@@ -377,5 +377,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-30T14:31:43+00:00"
+  "fetched_at": "2026-12-31T14:43:27+00:00"
 }

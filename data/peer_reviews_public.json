@@ -1,9 +1,9 @@
 {
-  "total": 53,
+  "total": 54,
   "unique_journals": 20,
   "by_year": {
     "2025": 11,
-    "2026": 42
+    "2026": 43
   },
   "by_journal": [
     {
@@ -12,9 +12,9 @@
         "0001-4575"
       ],
       "publisher": "Elsevier",
-      "reviews": 10,
+      "reviews": 11,
       "by_year": {
-        "2026": 10
+        "2026": 11
       },
       "cover": "covers/0001-4575.jpg"
     },
@@ -249,6 +249,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Accident Analysis & Prevention",
+      "issn": "0001-4575",
+      "publisher": "Elsevier",
+      "date": "2026-12-31",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Journal of Transport & Health",
       "issn": "2214-1405",
