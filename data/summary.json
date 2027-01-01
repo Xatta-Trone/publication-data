@@ -64,13 +64,13 @@
   "citations": {
     "scholar": {
       "papers_with_data": 24,
-      "total": 881,
+      "total": 886,
       "h_index": 8,
       "i10_index": 7
     },
     "openalex": {
       "papers_with_data": 23,
-      "total": 744,
+      "total": 749,
       "h_index": 7,
       "i10_index": 6
     },
@@ -381,10 +381,10 @@
     "profile_url": "https://scholar.google.com/citations?user=edkjFpwAAAAJ&hl=en",
     "metrics": {
       "citations": {
-        "all": 920,
-        "recent": 918
+        "all": 925,
+        "recent": 922
       },
-      "recent_label": "Since 2021",
+      "recent_label": "Since 2022",
       "h_index": {
         "all": 9,
         "recent": 9
@@ -396,11 +396,11 @@
     },
     "citations_per_year": {
       "2024": 13,
-      "2025": 189,
-      "2026": 679
+      "2025": 190,
+      "2026": 682
     },
     "article_count": 33,
-    "fetched_at": "2026-12-31T14:43:27+00:00"
+    "fetched_at": "2027-01-01T15:09:03+00:00"
   },
   "scholar_only_works": {
     "total": 9,
@@ -412,7 +412,7 @@
   ],
   "unresolved": [],
   "peer_reviews": {
-    "total": 54,
+    "total": 55,
     "unique_journals": 20,
     "by_journal": {
       "Accident Analysis & Prevention": 11,
@@ -420,8 +420,8 @@
       "Traffic Injury Prevention": 6,
       "Transportation Engineering": 5,
       "Transportation Research Interdisciplinary Perspectives": 4,
+      "Journal of Transport & Health": 3,
       "Biosystems": 2,
-      "Journal of Transport & Health": 2,
       "Journal of Transportation Safety & Security": 2,
       "Transport Policy": 2,
       "ACM Computing Surveys": 1,

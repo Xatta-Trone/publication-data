@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-31T14:43:22+00:00",
-  "finished_at": "2026-12-31T14:43:28+00:00",
+  "started_at": "2027-01-01T15:08:59+00:00",
+  "finished_at": "2027-01-01T15:09:05+00:00",
   "ok": true,
   "steps": [
     {
@@ -66,18 +66,22 @@
     "new_peer_reviews": 1,
     "removed_peer_reviews": 0,
     "citation_changes": {
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 165,
-        "to": 166
+      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
+        "from": 95,
+        "to": 96
       },
-      "A Review on Influx of Bio-Inspired Algorithms: Critique and Improvement Needs": {
-        "from": 16,
-        "to": 17
+      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
+        "from": 166,
+        "to": 167
+      },
+      "A Survey on Kolmogorov-Arnold Network": {
+        "from": 456,
+        "to": 459
       }
     },
     "scholar_total": {
-      "from": 918,
-      "to": 920
+      "from": 920,
+      "to": 925
     }
   }
 }

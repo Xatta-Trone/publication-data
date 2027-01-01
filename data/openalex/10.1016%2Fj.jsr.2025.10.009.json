@@ -1,6 +1,6 @@
 {
   "doi": "10.1016/j.jsr.2025.10.009",
-  "fetched_at": "2026-12-31T14:43:24+00:00",
+  "fetched_at": "2027-01-01T15:09:01+00:00",
   "work": {
     "id": "https://openalex.org/W4415319677",
     "doi": "https://doi.org/10.1016/j.jsr.2025.10.009",
@@ -273,18 +273,18 @@
       "value_usd": 3220
     },
     "apc_paid": null,
-    "fwci": 1.0446,
+    "fwci": 1.0281,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 3,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.72070968,
+      "value": 0.71792782,
       "is_in_top_1_percent": false,
       "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
-      "min": 83,
+      "min": 82,
       "max": 86
     },
     "biblio": {
@@ -795,18 +795,18 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 0.8787999749183655,
         "display_name": "Sustainable cities and communities",
+        "score": 0.8787999749183655,
         "id": "https://metadata.un.org/sdg/11"
       },
       {
-        "score": 0.8048999905586243,
         "display_name": "Good health and well-being",
+        "score": 0.8048999905586243,
         "id": "https://metadata.un.org/sdg/3"
       },
       {
-        "score": 0.7207000255584717,
         "display_name": "Industry, innovation and infrastructure",
+        "score": 0.7207000255584717,
         "id": "https://metadata.un.org/sdg/9"
       }
     ],

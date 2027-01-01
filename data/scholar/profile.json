@@ -4,10 +4,10 @@
   "name": "Md Monzurul Islam",
   "metrics": {
     "citations": {
-      "all": 920,
-      "recent": 918
+      "all": 925,
+      "recent": 922
     },
-    "recent_label": "Since 2021",
+    "recent_label": "Since 2022",
     "h_index": {
       "all": 9,
       "recent": 9
@@ -19,8 +19,8 @@
   },
   "citations_per_year": {
     "2024": 13,
-    "2025": 189,
-    "2026": 679
+    "2025": 190,
+    "2026": 682
   },
   "articles": [
     {
@@ -28,7 +28,7 @@
       "authors": "S Somvanshi, SA Javed, MM Islam, D Pandit, S Das",
       "venue": "ACM Computing Surveys 58 (2), 1-35, 2025",
       "year": 2025,
-      "citations": 456,
+      "citations": 459,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3685491142183386535",
       "scholar_id": "edkjFpwAAAAJ:d1gkVwhDpl0C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:d1gkVwhDpl0C"
@@ -38,7 +38,7 @@
       "authors": "S Somvanshi, MM Islam, G Chhetri, R Chakraborty, MS Mimi, SA Shuvo, ...",
       "venue": "ACM Computing Surveys 58 (7), 1-33, 2025",
       "year": 2025,
-      "citations": 166,
+      "citations": 167,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12968088412087250640",
       "scholar_id": "edkjFpwAAAAJ:Se3iqnhoufwC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:Se3iqnhoufwC"
@@ -48,7 +48,7 @@
       "authors": "S Somvanshi, MM Islam, MS Mimi, SBB Polock, G Chhetri, A Dutta, A Rafe, ...",
       "venue": "Neurocomputing, 135736, 2026",
       "year": 2026,
-      "citations": 95,
+      "citations": 96,
       "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3749797434443778160,12017054761158178655,10441399232676666373,6142543338840008355",
       "scholar_id": "edkjFpwAAAAJ:GnPB-g6toBAC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=edkjFpwAAAAJ&pagesize=100&citation_for_view=edkjFpwAAAAJ:GnPB-g6toBAC"
@@ -377,5 +377,5 @@
     }
   ],
   "source": "serpapi",
-  "fetched_at": "2026-12-31T14:43:27+00:00"
+  "fetched_at": "2027-01-01T15:09:03+00:00"
 }

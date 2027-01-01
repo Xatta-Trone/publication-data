@@ -1,6 +1,6 @@
 {
   "doi": "10.1080/23249935.2026.2649647",
-  "fetched_at": "2026-12-31T14:43:24+00:00",
+  "fetched_at": "2027-01-01T15:09:01+00:00",
   "work": {
     "id": "https://openalex.org/W7143333690",
     "doi": "https://doi.org/10.1080/23249935.2026.2649647",
@@ -308,15 +308,15 @@
     ],
     "apc_list": null,
     "apc_paid": null,
-    "fwci": 3.8531,
+    "fwci": 3.8107,
     "is_authors_truncated": false,
     "has_fulltext": false,
     "cited_by_count": 2,
     "reviewed_by_count": 0,
     "citation_normalized_percentile": {
-      "value": 0.90073123,
+      "value": 0.89968705,
       "is_in_top_1_percent": false,
-      "is_in_top_10_percent": true
+      "is_in_top_10_percent": false
     },
     "cited_by_percentile_year": {
       "min": 94,
@@ -596,13 +596,13 @@
     "best_oa_location": null,
     "sustainable_development_goals": [
       {
-        "score": 1.0,
         "display_name": "Sustainable cities and communities",
+        "score": 1.0,
         "id": "https://metadata.un.org/sdg/11"
       },
       {
-        "score": 0.5378999710083008,
         "display_name": "Industry, innovation and infrastructure",
+        "score": 0.5378999710083008,
         "id": "https://metadata.un.org/sdg/9"
       }
     ],
@@ -1182,7 +1182,7 @@
         "cited_by_count": 2
       }
     ],
-    "updated_date": "2026-12-17T07:06:39.104651",
+    "updated_date": "2027-01-01T07:08:09.838822",
     "created_date": "2026-03-31T00:00:00"
   }
 }

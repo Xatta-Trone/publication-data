@@ -1,9 +1,9 @@
 {
-  "total": 54,
+  "total": 55,
   "unique_journals": 20,
   "by_year": {
     "2025": 11,
-    "2026": 43
+    "2026": 44
   },
   "by_journal": [
     {
@@ -68,6 +68,18 @@
       "cover": "covers/2590-1982.jpg"
     },
     {
+      "journal": "Journal of Transport & Health",
+      "issns": [
+        "2214-1405"
+      ],
+      "publisher": "Elsevier",
+      "reviews": 3,
+      "by_year": {
+        "2026": 3
+      },
+      "cover": "covers/2214-1405.jpg"
+    },
+    {
       "journal": "Biosystems",
       "issns": [
         "0303-2647"
@@ -78,18 +90,6 @@
         "2026": 2
       },
       "cover": "covers/0303-2647.jpg"
-    },
-    {
-      "journal": "Journal of Transport & Health",
-      "issns": [
-        "2214-1405"
-      ],
-      "publisher": "Elsevier",
-      "reviews": 2,
-      "by_year": {
-        "2026": 2
-      },
-      "cover": "covers/2214-1405.jpg"
     },
     {
       "journal": "Journal of Transportation Safety & Security",
@@ -249,6 +249,16 @@
     }
   ],
   "reviews": [
+    {
+      "journal": "Journal of Transport & Health",
+      "issn": "2214-1405",
+      "publisher": "Elsevier",
+      "date": "2026-12-31",
+      "year": 2026,
+      "role": "reviewer",
+      "type": "review",
+      "verified_by": "Elsevier Editorial"
+    },
     {
       "journal": "Accident Analysis & Prevention",
       "issn": "0001-4575",
