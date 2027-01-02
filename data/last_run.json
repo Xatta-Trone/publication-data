@@ -1,6 +1,6 @@
 {
-  "started_at": "2027-01-01T15:08:59+00:00",
-  "finished_at": "2027-01-01T15:09:05+00:00",
+  "started_at": "2027-01-02T13:54:19+00:00",
+  "finished_at": "2027-01-02T13:54:48+00:00",
   "ok": true,
   "steps": [
     {
@@ -63,24 +63,11 @@
     "removed_works": [],
     "new_preprints": [],
     "preprints_moved_off": [],
-    "new_peer_reviews": 1,
+    "new_peer_reviews": 0,
     "removed_peer_reviews": 0,
-    "citation_changes": {
-      "Advancing intelligent sequence modeling: Evolution, trade-offs, and applications of state-space architectures from S4 to Mamba—A survey": {
-        "from": 95,
-        "to": 96
-      },
-      "From Tiny Machine Learning to Tiny Deep Learning: A Survey": {
-        "from": 166,
-        "to": 167
-      },
-      "A Survey on Kolmogorov-Arnold Network": {
-        "from": 456,
-        "to": 459
-      }
-    },
+    "citation_changes": {},
     "scholar_total": {
-      "from": 920,
+      "from": 925,
       "to": 925
     }
   }
